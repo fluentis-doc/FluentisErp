@@ -89,9 +89,7 @@ Nell'expander sono presenti:
 Nell'expander del Prezzo sono presenti: 
 **Prezzo Unità di misura alternativa**: flag che indica se il prezzo è riferito alla Unità di misura alternativa;  
 **Prezzo manuale**: in caso di modifica manuale del prezzo, si abilita in automatico questo flag;   
-**Listino**: listino di riferimento proposto secondo le logiche business standard;   
-**Tipo Scaglione**: nel caso di scontistiche, indica lo scaglione utilizzato;  
-**Griglia sconti**: permette di configurare la griglia relativa agli sconti;   
+
 **Costo materiale/Costo totale**: campi calcolati in automatico in funzione dei dati inseriti all'interno della tab Materiali, se abilitata; Il campo Costo totale riporta invece la somma dei costi indicati nei campi Costo Materiale e Costo risorse. I valori proposti sono liberamente modificabili dall'utente.  
 **Costo risorse**: campo calcolato in automatico in funzione dei dati inseriti all'interno della tab Risorse se abilitata; il valore proposto è modificabile liberamente;             
 **IVA**: indica l’IVA da applicare;             
@@ -99,6 +97,11 @@ Nell'expander del Prezzo sono presenti:
 **Livello non visibile**: con questo flag il livello non viene più mostrato nella struttura gerarchica. Per visualizzare tutti i livelli nascosti, utilizzare il pulsante nella Ribbon Bar "Mostra/Nascondi"; si utilizza generalmente per non rendere più visibile e quindi associabile ad altri documenti uno specifico ramo del progetto;  
 **Categoria di attività**: indica l’eventuale categoria di attività che verrà proposta nei documenti dell'area progetti collegati alla riga di progetto. Le categorie attività sono impostabili da [Categoria](/docs/configurations/tables/project-management/task-category).  
 
+### Tab Sconti/Listini
+Nella tab sconti e listini sono presenti i dati relativi al listino ed alle scontistiche. 
+**Listino**: listino di riferimento proposto secondo le logiche business standard;   
+**Tipo Scaglione**: nel caso di scontistiche, indica lo scaglione utilizzato;  
+**Griglia sconti**: permette di configurare la griglia relativa agli sconti;   
 
 ### Tab Pianificazione servizio
 
