@@ -15,7 +15,9 @@ Prozor se sastoji od dugmadi i tri kartice: *Opšte*, *Ulaz* i *Analitika*.
 
 **Nulta cena ako ne postoji cenovnik**: ako je opcija omogućena, u slučaju da ne postoji važeći cenovnik, cena se postavlja na nulu. Ako opcija nije označena, u polje se unosi poslednji trošak artikla, ako postoji.
 
-**Dozvoli primke sa istim brojem i dobavljačem**: ako je opcija omogućena, dozvoljava unos dve primke sa istim brojem za istog dobavljača. Preporučuje se da ova opcija ostane onemogućena kako bi sistem mogao da proverava jedinstvenost broja dokumenta.
+**Dozvoli primke sa istim brojem i dobavljačem**: ako je opcija omogućena, dozvoljava unos dve primke sa istim brojem za istog dobavljača. Preporučuje se da ova opcija ostane onemogućena kako bi sistem mogao da proverava jedinstvenost broja dokumenta. Kontrola se izvršava prilikom čuvanja dokumenta, a korisnik dobija obaveštenje da za tog dobavljača već postoji dokument sa istim brojem. Ako je oznaka aktivirana, moguće je nastaviti sa čuvanjem dokumenta uprkos upozorenju.
+
+Kod automatskog unosa, na primer, prilikom dupliranja ili uvoza putem Web API-ja, unos će uvek biti uspešno izvršen, ali će se prilikom prve izmene (na primer, radi označavanja dokumenta kao proverenog) pojaviti upozorenje, odnosno blokada.
 
 **Obavezni lotovi i serijski brojevi (S.N.)**: ako je opcija omogućena, korisnik mora na nivou reda artikla da unese lot i serijski broj za sve artikle za koje je predviđeno takvo upravljanje. Ako opcija nije omogućena, lot i serijski broj nisu obavezni podaci, pa je dokument moguće sačuvati i bez njihovog unosa. Preporučuje se omogućavanje ove opcije ako se koristi upravljanje artiklima prema lotovima.
 
