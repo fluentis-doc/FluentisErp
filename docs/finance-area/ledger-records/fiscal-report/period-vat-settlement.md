@@ -37,8 +37,6 @@ Il campo specifico per lo scomputo dell'acconto è il rigo VP20-Acconto Versato 
 
 Stampa **definitiva**: il flag attivo renderà definitiva la stampa bloccando il periodo iva di riferimento ed aggiornando i contatori di pagina del registro sul quale si sta stampando. Permette inoltre di abilitare la sezione sottostante per i giroconti automatici. Inoltre andrà a modificare il periodo di riferimento per farlo corrispondere a quello successivo all'ultimo stampato in definitivo e sarà disabilitato il numero di copie da stampare. 
 
-![](/img/it-it/finance-area/ledger-records/fiscal-report/period-vat-settlement/image01.png)
-
  
 
 L'esecuzione dell'anteprima di stampa in definitivo non basta per bloccare il periodo e aggiornare i contatori: solo l'esecuzione del processo di stampa fisica andrà ad operare il blocco del periodo in contabilità e ad aggiornare il contatore delle pagine della tabella Registri iva (e non è rilevante che il processo di stampa vada a buon fine o meno, potrebbe essere anche una stampa su file).
@@ -47,6 +45,10 @@ La stampa definitiva abiliterà l'opzione di **contabilizzazione liquidazione** 
 
 ![](/img/it-it/finance-area/ledger-records/fiscal-report/period-vat-settlement/image02.png)
 
+- Il conto **Contropartita interessi trimestrali liquidazione iva**: è visibile soo se la società è stata impostata come Trimestrale nei parametri di contabilità generale ed è utilizzato per contabilizzare a costo gli interessi sulla liquidazione.
+
+- Il flag **Usa sottoconti di dettaglio iva**: con questa opzione Fluentis non utilizzerà i sottoconti di acquisti e vendite dei due campi successivi per valorizzare in modo fisso tutta l’iva acquisti e vendite su questi, ma andrà a suddividere tra acquisti e vendite leggendo direttamente il [**nuovo campo Sottoconto IVA**](/docs/configurations/parameters/finance/accounting-parameters#griglia-dei-tipi-movimento-delle-causali-contabili) dalle righe iva/tasse delle registrazioni contabili (solo per le righe con questo nuovo campo null vengono utilizzati i sottoconti di default dei due campi ella form). 
+ 
 
 ## Sblocco liquidazione periodica stampata in definitivo.
 

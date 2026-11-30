@@ -125,38 +125,81 @@ I criteri possibili contenuti nella sezione possono essere spostati con pulsanti
 
 In questa tab si impostano nel dettaglio i conti del piano dei conti che saranno utilizzati nelle varie procedure automatiche di contabilizzazione eseguite dal gestionale.
 
+### Gruppo Conti IVA
+
 - **Sottoconto IVA acquisti**: consente di impostare il sottoconto da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.  
 - **Sottoconto IVA vendite**: consente di impostare il sottoconto da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.  
+- **Debiti v/erario**: consente di impostare il sottoconto da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.  
+- **Crediti v/erario**: consente di impostare il sottoconto di credito verso l'Erario da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.
+- **Costo IVA indetraibile pro-rata:** consente di impostare il conto di costo sul quale si vuole che venga contabilizzata automaticamente la quota parte di iva indetraibile, per effetto del pro-rata di indetraibilità IVA, in fase di liquidazione periodica.
+- **Contropartita interessi trimestrali liquidazione iva:**  consente di automatizzare la contabilizzazione degli interessi passivi derivanti da liquidazione iva trimestrale inserendo il conto di contropartita (costo) desiderato.
+
+### Gruppo Conti di chiusura
+
 - **Stato patrimoniale iniziale**: consente di impostare il sottoconto da proporre per le operazioni di apertura automatica conti.  
 - **Utile d'esercizio corrente**: consente di impostare il sottoconto da proporre per le operazioni di chiusura/apertura automatica conti.  
 - **Perdita d'esercizio corrente**: consente di impostare il sottoconto da proporre per le operazioni di chiusura/apertura automatica conti.  
 - **Utile d'esercizio precedente**: consente di impostare il sottoconto da proporre per le operazioni di chiusura/apertura automatica conti.  
 - **Perdita d'esercizio precedente**: consente di impostare il sottoconto da proporre per le operazioni di chiusura/apertura automatica conti.  
 - **Conto economico**: consente di impostare il sottoconto da proporre per le operazioni di chiusura automatica conti.  
+
+### Gruppo Conti Straordinari
+
 - **Minusvalenze**: consente di impostare il sottoconto da utilizzare nella rilevazione delle differenze economiche negative da cessione cespiti.  
 - **Plusvalenze**: consente di impostare il sottoconto da utilizzare nella rilevazione delle differenze economiche positive  da cessione cespiti.  
 - **Sopravvenienze attive**: consente di impostare il sottoconto da utilizzare nella rilevazione delle sopravvenienze attive (utilizzato anche nella gestione sconti e abbuoni).  
 - **Sopravvenienze passive**: consente di impostare il sottoconto da utilizzare nella rilevazione delle sopravvenienze passive (utilizzato anche nella gestione sconti e abbuoni).  
 - **Insussistenze attive**: consente di impostare il sottoconto da utilizzare nella rilevazione delle insussistenze attive.  
 - **Insussistenze passive**: consente di impostare il sottoconto da utilizzare nella rilevazione delle insussistenze passive.  
-- **Debiti v/erario**: consente di impostare il sottoconto da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.  
-- **Crediti v/erario**: consente di impostare il sottoconto di credito verso l'Erario da proporre nella rilevazione automatica del giro IVA al momento della stampa definitiva della liquidazione IVA periodica.  
+  
+### Altri campi per i conti
+
 - **Conto corrispettivi**: consente di impostare il sottoconto del cliente fittizio di rilevazione patrimoniale dei corrispettivi.  
 - **Contropartita corrispettivi**: attivo se il precedente conto corrispettivi è attivato, consente di impostare il sottoconto di contropartita economica dei corrispettivi da ventilare.  
 - **Aliquota IVA corrispettivi**: attivo se il precedente conto corrispettivi è attivato, consente di impostare l'aliquota IVA di rilevazione dei corrispettivi da ventilare.  
-**Fatture da ricevere**: consente di impostare il sottoconto generico da utilizzare nella procedura di 'Contabilizzazione fatture da ricevere' presente nel modulo 'Fatture d'acquisto', oppure nella contabilizzazione delle fatture di acquisto di un [tipo](/docs/configurations/tables/purchase/purchase-invoices-type) che preveda la gestione della competenza.  
-**Fatture da emettere**: consente di impostare il sottoconto generico da utilizzare nella contabilizzazione delle fatture di vendita di un [tipo](/docs/configurations/tables/sales/invoices-type) che preveda la gestione della competenza.
+
+- **Fatture da ricevere**: consente di impostare il sottoconto generico da utilizzare nella procedura di 'Contabilizzazione fatture da ricevere' presente nel modulo 'Fatture d'acquisto', oppure nella contabilizzazione delle fatture di acquisto di un [tipo](/docs/configurations/tables/purchase/purchase-invoices-type) che preveda la gestione della competenza.  
+- **Fatture da emettere**: consente di impostare il sottoconto generico da utilizzare nella contabilizzazione delle fatture di vendita di un [tipo](/docs/configurations/tables/sales/invoices-type) che preveda la gestione della competenza.
 **Note di accredito da ricevere**: consente di impostare il sottoconto generico da utilizzare nella procedura di 'Contabilizzazione fatture da ricevere' presente nel modulo 'Fatture d'acquisto', oppure nella contabilizzazione delle Note di accredito ricevute dal fornitore di un [tipo](/docs/configurations/tables/purchase/purchase-invoices-type) che preveda la gestione della competenza.  
-**Note di accredito da emettere**: consente di impostare il sottoconto generico da utilizzare nella contabilizzazione delle Note di accredito a clienti di un [tipo](/docs/configurations/tables/sales/invoices-type) che preveda la gestione della competenza.
-**Risconti attivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
-**Ratei attivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
-**Risconti passivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
-**Ratei passivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
-**Conto INAIL**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
-**Conto INPS / Previdenza sociale**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
-**Conto altre imposte**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
-**SottoConto autofattura**: consente di impostare il sottoconto per la creazione dell'autofattura dalle registrazioni contabili per la comunicazione dati sugli acquisti allo SDI. [**Cfr. Parametri specifici** ](/docs/finance-area/e-invoice/auto-invoice/parameters).
-**Contropartita interessi trimestrali liquidazione iva:**  consente di automatizzare la contabilizzazione degli interessi passivi derivanti da liquidazione iva trimestrale inserendo il conto di contropartita (costo) desiderato.
+- **Note di accredito da emettere**: consente di impostare il sottoconto generico da utilizzare nella contabilizzazione delle Note di accredito a clienti di un [tipo](/docs/configurations/tables/sales/invoices-type) che preveda la gestione della competenza.
+- **Risconti attivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
+- **Ratei attivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
+- **Risconti passivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
+- **Ratei passivi**: consente di impostare il sottoconto generico da utilizzare nella procedura delle rettifiche automatiche del modulo 'Chiusure infrannuali'.  
+- **Conto INAIL**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
+- **Conto INPS / Previdenza sociale**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
+- **Conto altre imposte**: consente di impostare il sottoconto generico da utilizzare nella procedura di contabilizzazione del Modello F24.  
+- **SottoConto autofattura**: consente di impostare il sottoconto per la creazione dell'autofattura dalle registrazioni contabili per la comunicazione dati sugli acquisti allo SDI. [**Cfr. Parametri specifici** ](/docs/finance-area/e-invoice/auto-invoice/parameters).
+
+## Griglia dei Tipi movimento delle causali contabili
+
+Questa sezione (la griglia sulla destra) permette di associare dove per ogni **Tipo di movimento** (delle causali contabili) ed eventualmente **Tipo transazione iva** un sottoconto iva particolare.
+
+L'abbinamento con il **Tipo movimento** consente, oltre ad un migliore e più preciso pilotaggio ei conti di attribuzione dell'iva, ad esempio, di differenziare il conto dell'iva a debito per i corrispettivi, rispetto alle fatture.
+
+ATTENZIONE: tutte le causali che hanno lo stesso tipo movimento dovranno avere lo stesso sottoconto iva.
+
+L'associazione con il *Tipo Transazione IVA*, ha come obiettivo gestire le casistiche dell’imposta monofase quali ad esempio nella localizzazione di S.Marino, dove c'è la necessità di poter valorizzare un sottoconto specifico per ogni tipo merce.
+
+ATTENZIONE: I tipi transazione iva variano a seconda della localizzazione, dunque l'esempio di cui sopra vale per la localizzazione di San Marino, per l'Italia saranno visibili altre voci, e l'esempio potrebbe essere di contabilizzare l'iva sui servizi, oppure l'iva agricola, o ancora l'iva dei beni rientranti nel regime iva del *margine* (beni usati), su conti specifici.
+
+<details>
+
+  <summary>**Dettaglio della logica di attribuzione del conto IVA** Click to expand!</summary>
+
+Negli oggetti FSPostingVat e FSPostingTax è stato aggiunto un campo **VatAccount**  che viene valorizzato secondo questa logica:
+-	dal sottoconto iva/tasse associato alla singola aliquota secondo il *Tipo contabilizzazione iva* applicato alla registrazione (tipicamente il Tipo inserito nei **parametri di contabilità**)
+-	se il precedente è null, allora leggendolo dalla **nuova impostazione del sottoconto iva legato al tipo movimento della causale utilizzata** nella registrazione e al **tipo transazione iva** 
+-	se il precedente è null, allora leggendolo dalla nuova impostazione del sottoconto iva legato al tipo movimento della causale utilizzata nella registrazione con tipo transazione iva vuoto
+-	se è ancora null, dal sottoconto iva acquisti/vendite standard inserito nei parametri di contabilità.
+
+È stata cambiata leggermente anche la logica di valorizzazione delle righe di giornale che hanno tipo importo *Imposta detraibile e sottoconto iva*, per il quale ora si usa la seguente logica:
+-	dal sottoconto iva/tasse associato alla singola aliquota secondo il *Tipo contabilizzazione iva* applicato alla registrazione (tipicamente il Tipo inserito nei parametri di contabilità)
+-	se il precedente è null, allora leggendolo dalla nuova impostazione del sottoconto iva legato al tipo movimento della causale utilizzata nella registrazione e al tipo transazione iva 
+-	se il precedente è null, allora leggendolo dalla nuova impostazione del sottoconto iva legato al tipo movimento della causale utilizzata nella registrazione con tipo transazione iva vuoto
+-	se è ancora null si usa il sottoconto della riga della causale.
+
+</details>
 
 ## **3. Blocco Periodi di competenza**
 
