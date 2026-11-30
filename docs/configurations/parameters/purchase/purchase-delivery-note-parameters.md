@@ -15,7 +15,7 @@ La finestra si compone di pulsanti e tre diversi tab: *Generale*, *Carico* e 
 
 **Costo zero in assenza di listini**: se attivo, in assenza di un listino valido popola il prezzo con il valore zero. Nel caso in cui questa voce non fosse spuntata, il campo sarebbe valorizzato con il costo ultimo dell'articolo, se presente.
 
-**Permetti DDT con stesso numero e fornitore:** se attivo, permette l'inserimento di due DDT per lo stesso fornitore con lo stesso numero. È consigliato lasciare disattivato questo flag per permettere al sistema di fare il controllo di univocità.
+**Permetti DDT con stesso numero e fornitore:** se attivo, permette l'inserimento di due DDT per lo stesso fornitore con lo stesso numero. È consigliato lasciare disattivato questo flag per permettere al sistema di fare il controllo di univocità. Il controllo viene eseguito al salvataggio del documento e l'utente viene avvisato che esiste già un documento per quel fornitore con quel numero, se il flag è attivo permette di procedere ugualmente salvando il documento. Negli inserimenti automatici come la duplicazione o l'importazione con WebApi l'inserimento andrà sempre a buon fine ma alla prima modifica (ad esempio per mettere il flag controllato) comparirà l'avviso/blocco.
 
 **Lotti e S.N. (Serial Number) obbligatori:** se attivo obbliga l'utente ad inserire a livello di riga articolo il lotto ed il serial number per tutti gli articoli per cui è prevista questa gestione. Se non attivo, il lotto ed il serial number non risultano dati obbligatori e sarà possibile salvare il documento anche senza averli inseriti. Si consiglia l'accensione di questo flag qualora si utilizzi la gestione articoli con lotto.
 
