@@ -10,7 +10,25 @@ sidebar_position: 1.2
 Questa release include le attività preparatorie per l'entrata in vigore del nuovo Testo Unico IVA dal 01/01/2027. Verranno generati automaticamente i nuovi codici IVA interessati dalle variazioni dei riferimenti normativi. I codici resteranno disattivati fino alla loro effettiva adozione. Fino al 31/12/2026 è necessario continuare a utilizzare i codici IVA attualmente in vigore.
 :::
 
-
+> -	CO - elaborazione periodi e procedura ‘Storico ammortamenti’ revisione calcolo residui e revisioni casi di vendita totale (#TT04824/26)
+> -	FI - Corretta la stampa Lista Partite: attivando il raggruppamento per scadenza, le partite vengono ora ordinate correttamente in ordine cronologico crescente (#TT05021/26)
+> -	FI - Movimenti contabili: migliorata la gestione dei filtri nella griglia dei risultati della ricerca dei movimenti contabili. Modifications inside form can have impact on profiles (#TT05038/26).
+> -	FI, PR - la data chiusura partita ora è impostata sulla base dell’ultima data registrazione dei pagamenti che hanno chiuso la partita, tranne che per le partite legate al giro del portafoglio effetti dove la data chiusura è impostata uguale alla data scadenza (#TT04623/26)
+> -	MES - Manufacturing Execution System: Corretta anomalia che causava l'errata evasione totale di una commessa di produzione a seguito della dichiarazione di produzione di un singolo semilavorato (#TT4807/26)
+> -	MES - Manufacturing Execution System: Risolta anomalia che impediva il corretto rollback parziale di un singolo articolo quando più articoli venivano raggruppati in un unico ordine di conto lavoro (#TT04660/26)
+> -	MS - Schedulazione a capacità finita: corretta l’anomalia per cui il valore zero della “% di minimo livello occupazionale” veniva erroneamente interpretato come 100%. Questo comportamento determinava l’avvio della fase successiva di lavorazione, per il Centro di lavoro interessato, soltanto a partire dal primo giorno disponibile successivo, senza sfruttare la disponibilità di tempo residua nella giornata in cui si concludeva la fase precedente (#TT04637/26)
+> -	MS - Tutte le procedure di creazione Ordini pianificati: corretta la proposta di Magazzino e Causale di prelievo dei materiali per Ordini pianificati di Conto lavoro. Magazzino e Causale viene proposta dai Parametri del Conto lavoro (#TT04848/26)
+> -	SCM - Creazione automatica OF da RDA: ottimizzata procedura in presenza di anagrafica con dichiarazione d’intento (#TT04626/26).
+> -	SCS - Listini di conto lavoro: Ottimizzata procedura di aggiornamento listini fornitore per fase (#TT04697/26).
+> -	SD - Evasione ordini clienti: ottimizzato schema di visualizzazione griglia evasione (#TT04838/26)
+> -	SD - San Marino Fatturazione Elettronica - Note nel file XML: le righe di tipo Nota vengono riportate nel file XML senza il tag AltriDatiGestionale per il Tipo Merce (#TT05159/26)
+> -	SD - Creazione fatture elettroniche, inserito blocco alla creazione quando l'aliquota iva non è valida alla data fattura (#TT004356/26)
+> -	SH - Fix BI module loading for PivotGrid entry point commands (#TT04319/26)
+> -	SH - Modificata la ricerca nell'Anagrafica contatti per i filtri Conto e Sotto Conto. Ora è possibile effettuare la ricerca utilizzando il codice conto/sottoconto esatto, limitando i risultati al tipo conto selezionato. Modifications inside form nomenclature filter can have impact on profiles (#TT04639/26)
+> -	SH - rilascio nuove aliquote iva con riferimenti normativi al DLgs 10 / 2026. La lista ha data fine validità 31/12/2000 per non essere subito visibile nei documenti, sarà quindi da attivare nel 2027 bloccando contestualmente le vecchie codifiche.
+> -	WM - Calcolo pesi tab confezioni: ottimizzato calcolo peso totale considerando peso lordo, quantità e peso UDC anche in caso di variazioni di riga (#TT04795/26).
+> -	WM - Nuova UDC: Corretto mancato arrotondamento quantità alternativa ai decimali dell’unità di misura. (#TT04611/26)
+> -	WM- Ottimizzata valorizzazione dell’utente di creazione da importazione WebApi in Warehouse Posting (#TT04860/26)
 
 ### Patch 803.0040 - 06/11/2026
 
