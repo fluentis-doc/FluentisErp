@@ -1,44 +1,69 @@
 ---
-title: Obrazac PDV
+title: Periodični obračun PDV-a (obrazac)
 sidebar_position: 5
 ---
 
-Ovim postupkom ispisa nastavlja se s izračunom PDV-a referentnog razdoblja: za ovo izvješće nije obavezno da su registri PDV-a razdoblja već ispisani, ali kako bi se prijavilo bilo kakvo stanje prethodnog razdoblja, mora postojati konačan ispis plaćanja PDV-a za prethodno razdoblje (ili ručno učitavanje u tablicu **[Plaćanja PDV-a](/docs/finance-area/declarations/declarations/vat-payment)** što daje isti rezultat blokiranja PDV razdoblja u računovodstvu). U suprotnom, ispis se još uvijek može izvršiti, ali bez prijenosa iznosa iz prethodnog mjeseca ili kvartala.
+Ovim postupkom ispisa izračunava se pretporez i obveza PDV-a za referentno razdoblje. Za ovaj izvještaj nije obavezno da su PDV registri za to razdoblje već ispisani. Međutim, kako bi se prenio eventualni porezni kredit iz prethodnog razdoblja, potrebno je da je periodični obračun PDV-a za prethodno razdoblje već konačno ispisan (ili da je izvršen ručni unos u tablicu [**Uplate PDV-a**](/docs/finance-area/declarations/declarations/vat-payment), čime se postiže isti rezultat kao i blokiranjem PDV razdoblja u računovodstvu). U suprotnom se ispis i dalje može izvršiti, ali bez prijenosa poreznog kredita iz prethodnog mjeseca ili tromjesečja.
 
-Postavi se referentno razdoblje i godina (pri čemu će razdoblje biti mjesečno ili tromjesečno ovisno o periodičnosti plaćanja PDV-a određenoj u **[parametrima knjiženja](/docs/configurations/parameters/finance/accounting-parameters)**); 
+Potrebno je postaviti referentno razdoblje i godinu (razdoblje može biti mjesečno ili tromjesečno, ovisno o učestalosti periodičnog obračuna PDV-a definiranoj u [**računovodstvenim parametrima (knjiženja)**](/docs/configurations/parameters/finance/accounting-parameters));
 
-Odabere se Knjiga PDV-a na koju se želi ispisati uplata iz kombiniranog okvira: 
+iz padajućeg izbornika odabrati PDV registar u koji će se ispisati obračun:
 
-Ispis se može izvršiti u  pregledu ili odmah.
+Ispis se može izvršiti na kraju prodajnog registra ili u zasebnom zbirnom registru (preporučena opcija).
 
-Ukoliko je odabrano zadnje razdoblje u godini, bit će omogućena mogućnost ispisa **izračunavanja zaduženja** PDV-a, na temelju čega će se u izvješću prikazati prijave do datuma 20.12.gggg.  
+:::tip[Upravljanje godišnjim predujmom PDV-a]
+Ako je odabrano posljednje razdoblje u godini, omogućit će se ispis aktiviranjem oznake **Izračun predujma PDV-a**. U tom će slučaju izvještaj obuhvatiti samo knjiženja do datuma 20/12/gggg.
 
-**Datum uplate/Modalitet uplate**: ova polja (datum koji se zatim prijavljuje u tekstualnom nizu) dopuštaju da se tekst koji se odnosi na datum i način plaćanja poreza pojavi u ispisu (ili, njihovom izmjenom, dodatna napomena).
+Ovaj način izračuna predujma odnosi se na takozvanu **analitičku metodu**, koja je jedina od triju metoda predviđenih propisima podržana u sustavu.
 
-**Prikaži zaglavlje**: flag predložen prema zadanim postavkama: treba je ukloniti samo ako tvrtka i dalje ispisuje na starim obrascima.
+Ako upotrebljavate oznaku Izračun predujma, preporučuje se da NE aktivirate i oznaku *Konačno*. Naime, osobito kod mjesečnih obveznika, bit će potrebno ispisati i cjeloviti obračun za mjesec prosinac.
 
-**Definitivno**: Aktivna oznaka učinit će ispis konačnim, zaključavajući odgovarajuće PDV razdoblje i ažurirajući brojače stranica registra koji se ispisuje. Također omogućuje aktiviranje donje sekcije za automatska prijenosna knjiženja. Osim toga, promijenit će referentno razdoblje tako da odgovara razdoblju nakon posljednjeg konačno ispisanog, a broj kopija za ispis bit će onemogućen.
+Stoga oznaku Konačno (koja blokira izmjene podataka za razdoblje) treba aktivirati prilikom ispisa cjelovitog obračuna za prosinac.
 
-![](/img/it-it/finance-area/ledger-records/fiscal-report/period-vat-settlement/image01.png)
+Prilikom ispisa cjelovitog obračuna za prosinac moguće je i **ručno unijeti iznos uplaćenog predujma** kako bi se on odbio od eventualne obveze za prosinac.
 
+Polje predviđeno za odbitak predujma jest redak VP20 – Uplaćeni predujam, dostupan u obrascu [**Periodična prijava PDV-a**](/docs/finance-area/declarations/declarations/periodical-vat-declaration).
+:::
 
-Izvršavanje pregleda ispisa u konačnici nije dovoljno za zatvaranje razdoblja i ažuriranje brojača. Samo će izvršenje procesa fizičkog ispisa zatvoriti razdoblje u računovodstvu i ažurirati brojač stranica tablice knjiga PDV-a (i nije relevantno je li postupak uspješan ili ne, to također može biti ispis u datoteku).
+**Datum uplate / Način uplate:** Ova polja (datum koji se zatim prikazuje u tekstualnom nizu) omogućuju prikaz napomene o datumu i načinu uplate poreza na ispisu. Mogu se i izmijeniti kako bi se prikazala proizvoljna napomena.
 
-Konačni ispis omogućit će opciju **knjiženje namirenja** (stanja razdoblja): postavljanjem ove opcije aplikacija će aktivirati popis konta koji će se koristiti (preuzimajući ih iz računovodstvenih parametara) te će korisnik samo morati potvrditi razlog i referentni datum. Nakon što je proces ispisa proveden, dva knjiženja prijenosa PDV-a za dugovnu i potražnu stranu bit će dodana na konta na PDV dugovnim/potražni stranama podkonta.
+**Prikaži zaglavlje:** Oznaka je prema zadanim postavkama aktivirana. Deaktivira se samo ako poduzeće još uvijek ispisuje na obrasce DDTti.
+
+**Konačni ispis:** Aktiviranjem ove oznake ispis postaje konačan, čime se blokira odgovarajuće PDV razdoblje i ažuriraju brojači stranica registra u koji se ispisuje obračun. Osim toga, omogućuje se aktivacija donjeg odjeljka za automatska prijenosna knjiženja. Referentno razdoblje također se mijenja tako da odgovara razdoblju koje slijedi nakon posljednjeg konačno ispisanog razdoblja, a mogućnost odabira broja primjeraka za ispis bit će onemogućena.
+
+Izvršavanje pretpregleda konačnog ispisa nije dovoljno za blokiranje razdoblja i ažuriranje brojača. Tek izvršavanjem fizičkog postupka ispisa blokira se razdoblje u računovodstvu i ažurira brojač stranica u tablici PDV registri. Pritom nije važno hoće li postupak ispisa biti uspješno dovršen ili ne; ispis se može izvršiti i u datoteku.
+
+Konačni ispis omogućuje aktivaciju opcije **Knjiženje obračuna PDV-a** (salda za razdoblje). Aktiviranjem ove opcije aplikacija prikazuje popis konta koja će se upotrijebiti (preuzimaju se iz računovodstvenih parametara), a korisnik treba samo potvrditi računovodstveni predložak i referentne datume. Nakon izvršavanja postupka ispisa u računovodstvu će se dodati dva prijenosna knjiženja: za ulazni i izlazni PDV, na analitička konta obveze/potraživanja za PDV u okviru konta države za PDV.
 
 ![](/img/it-it/finance-area/ledger-records/fiscal-report/period-vat-settlement/image02.png)
 
+- **Konto Protustavka kamata na tromjesečni obračun PDV-a:** Vidljiv je samo ako je poduzeće u općim računovodstvenim parametrima definirano kao tromjesečni obveznik. Upotrebljava se za knjiženje kamata na trošak.
 
-| Funkcija | Značenje |
-| --- | --- |
-| Prethodni pregled | Tipka za pregled ispisa. |
-| Ispiši | Tipka za fizički ispis. |
+- **Oznaka Upotrijebi analitička konta PDV-a:** Ako je ova opcija aktivirana, Fluentis neće upotrebljavati analitička konta ulaznog i izlaznog PDV-a iz sljedeća dva polja za objedinjeno knjiženje cjelokupnog ulaznog i izlaznog PDV-a na ta konta. Umjesto toga, rasporedit će iznose ulaznog i izlaznog PDV-a izravno prema [**novom polju Analitički konto PDV-a**](/docs/configurations/parameters/finance/accounting-parameters#griglia-dei-tipi-movimento-delle-causali-contabili) iz redaka PDV-a/poreza računovodstvenih knjiženja. Samo za retke u kojima je ovo novo polje prazno upotrebljavat će se zadana analitička konta iz dvaju polja obrasca.
 
+## Poništavanje konačno ispisanog periodičnog obračuna PDV-a
 
-:::important VIDI TAKOĐER
-[**VIDEO TUTORIJALI O TISKU POREZA**](/docs/video/finance/intro)
+<details>
+<summary>**Kako mogu deblokirati konačno ispisani periodični obračun PDV-a?** Kliknite za proširenje.</summary>
+
+1. U obrascu Administracija > PRIJAVE > **Uplate PDV-a**, u kojem su prikazana sva razdoblja za koja postoji konačno ispisani obračun, odaberite razdoblje (možete odabrati i više njih) koje želite deblokirati i kliknite gumb **Izbriši obračune PDV-a**.
+
+2. Ako je prilikom konačnog obračuna bila aktivirana opcija za automatska prijenosna knjiženja, uobičajeno će se prikazati poruka koja potvrđuje njihovo automatsko brisanje. Također će se prikazati upozorenje da je potrebno ručno izbrisati zapis za odgovarajuće razdoblje u obrascu [**Periodična prijava PDV-a**](/docs/finance-area/declarations/declarations/periodical-vat-declaration), koji je automatski izrađen prilikom pokretanja konačnog obračuna.
+
+3. Kao što je navedeno u prethodnoj točki, ručno izbrišite zapis za odgovarajuće razdoblje u obrascu **Periodična prijava PDV-a**. Napominjemo da se u ovoj tablici pohranjuju podaci za upravljanje ručnim poljima obračuna (prijenos poreznog kredita, prijeboj itd.).
+
+4. Vratite brojač stranica i datum posljednjeg ispisa za PDV zapis u koji se ispisuju periodični obračuni (u bazi podataka FastStart to je obično registar s oznakom *RIE*). Otvorite tablicu [**PDV registri**](/docs/configurations/tables/finance/vat-books), pronađite zapis koji želite vratiti u prethodno stanje (npr. *RIE*) i ručno ispravite sljedeća polja za tekuću godinu u donjoj tablici s detaljima: **Posljednja ispisana stranica** i **Datum posljednjeg ispisa**.
+
+5. Ako se periodični obračuni PDV-a ispisuju na kraju redovnog PDV zapisa (primjerice, prodajnog ili nabavnog), kao i u svim slučajevima kada je potrebno izmijeniti PDV kretanja za koja su, osim obračuna PDV-a, i zapisi već konačno ispisani, u tablici **PDV registri** kliknite gumb **Poništi konačne ispise** na vrpci izbornika.
+
+   Prikazat će se skočni prozor u kojem je potrebno odabrati i potvrditi razdoblje koje želite deblokirati te PDV zapis koji želite deblokirati.
+
+   Ako je potrebno deblokirati više razdoblja za određeni zapis, preporučuje se postupno deblokiranje svih razdoblja, uključujući eventualna međurazdoblja, počevši od najnovijeg prema najstarijem.
+
+   Zatim ručno vratite prethodne vrijednosti sljedećih podataka: *posljednja ispisana stranica, datum posljednjeg ispisa i posljednji PDV protokol*.
+
+</details>
+
+:::important Vidi također
+[**VIDEO UPUTE ZA FISKALNE ISPise**](/docs/video/finance/intro)
 :::
-
-
-
-
