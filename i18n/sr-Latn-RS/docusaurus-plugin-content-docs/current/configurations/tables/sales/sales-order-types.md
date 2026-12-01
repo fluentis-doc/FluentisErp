@@ -35,7 +35,7 @@ Za unos novih zapisa potrebno je kliknuti na prvi prazan red u tabeli ili pritis
 
 **Blokiraj odštampani dokument:** ako je ova opcija uključena, nije dozvoljena izmena narudžbine kupca čija je opcija „Odštampano” uključena u zaglavlju.
 
-**Kredit (limit):** ako je ova opcija uključena, narudžbine ovog tipa uzimaju se u obzir pri obračunu prekoračenja kreditnog limita.
+**Kredit (limit):** ako je ova opcija uključena, narudžbine ovog tipa uzimaju se u obzir pri obračunu prekoračenja kreditnog limita. Za detaljan opis polja i podešavanja pogledajte: [Plaćanja – Donji odeljak i podešavanje kreditnog limita](https://docs.fluentis.com/FluentisErp/docs/erp-home/registers/contacts/create-new-contact/accounting-data/customer-vendors-data/payments/#sezione-inferiore);
 
 **Novčani tok:** ako je ova opcija uključena, ovaj tip narudžbine uzima se u obzir pri obračunu [novčanog toka](/docs/treasury/cash-flow/cash-flow/search-cash-flow).
 

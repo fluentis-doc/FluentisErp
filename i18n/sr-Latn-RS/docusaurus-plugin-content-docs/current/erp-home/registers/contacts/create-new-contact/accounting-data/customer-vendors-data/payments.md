@@ -124,7 +124,9 @@ U slučaju *multicompany* instalacije postoji mogućnost postavljanja **grupnog 
 
 **Grupna blokada / grupni nadzor kupca** proverava stanje za grupu kompanija i zato pregledava polje matičnog konta (čita odobreni kredit glavne kompanije). Uvek sabira vrednosti svih kompanija u grupi na kredit matične kompanije. Ignoriše vrednost odobrenog kredita upisanu u podacima povezanih društava.
 
-U modulu Kreditni rizik postoji postupak za [upravljanje odobrenjima](/docs/treasury/customer-risk/credit-management) koji omogućava pregled liste postavljenih odobrenja za sve šifre kupaca bez potrebe za ulaskom u pojedinačne matične podatke.
+Kada kontrola kreditnog limita predviđa blokadu, dokument koji premašuje odobreni limit mora da bude odobren. Korisnik sa ovlašćenjima za deblokiranje može da odobri dokument putem postupka [Lock Manager](https://docs.fluentis.com/FluentisErp/docs/treasury/customer-risk/procedures/lock-manager/) u modulu [Rizik kupca](https://docs.fluentis.com/FluentisErp/docs/configurations/parameters/treasury/customer-risk-parameters/?highlight=rischio&highlight=cliente).
+
+Nakon odobrenja deblokiranja kreditnog limita, dokument može dalje da se obrađuje.
 
 **Kredit osiguran**: informativno polje o iznosu pokrivenom osiguranjem; ne utiče na obračune rizika.
 

@@ -117,7 +117,9 @@ Ako je aktivirana opcija za grupiranje po datumu dospijeća, stavka (ili stavke)
 
 **Vrsta kreditnog limita**: moguće je definirati da li je kupac podložan samo jednom **praćenju kreditnog limita** (tj. dobit će samo jedno upozorenje o prekoračenju kredita) ili **blokada dokumenta i praćenje dozvoljenog kreditnog limita** pri čemu će dokument koji prelazi dobni kredit biti blokiran i morat će biti odobren unutar modula Rizik kupca (procedura [Upravljanje zaključavanjem](/docs/treasury/customer-risk/procedures/lock-manager). U slučaju *multicompany* instalacije, postoji mogućnost postavljanja **grupnog nadzora** ili **blokiranje grupe**, procjenjujući tako ukupnu situaciju subjekta u odnosu na sve tvrtke upravljane u bazi podataka i zatim zbrajanjem iznosa dokumenata (preporučuje se postavljanje jednakih i aktivnih iznosa kredita za sve tvrtke). **Blokada / grupni nadzor kupca** provjerava stanje za grupu tvrtki i stoga pregledava polje matičnog konta (čita dozvoljeni minus glavnog poduzeća). Uvijek zbraja vrijednosti svih tvrtki u grupi na kredit matične tvrtke. Ignorira vrijednost odobrenog minusa zapisanu u podacima o podružnicama.
 
-U modulu kreditni Rizik postoji postupak za [upravljanje dozvolama](/docs/treasury/customer-risk/credit-management) koji omogućuje pregled popisa postavljenih dozvola za sve klijentske kodove, bez potrebe ulaska u pojedinačni unos;
+Kada kontrola kreditnog limita predviđa blokadu, dokument koji premašuje odobreni limit mora biti odobren. Korisnik s ovlastima za deblokiranje može odobriti dokument putem postupka [Lock Manager](https://docs.fluentis.com/FluentisErp/docs/treasury/customer-risk/procedures/lock-manager/) u modulu [Rizik kupca](https://docs.fluentis.com/FluentisErp/docs/configurations/parameters/treasury/customer-risk-parameters/?highlight=rischio&highlight=cliente).
+
+Nakon odobrenja deblokiranja kreditnog limita, dokument se može dalje obraditi.
 
 **Kredit osiguran**: ovo je jednostavno informativno polje o iznosu koji pokriva osiguranje, ne utječe na izračune rizika;
 

@@ -35,7 +35,7 @@ Za unos novih zapisa potrebno je kliknuti prvi prazni redak u tablici ili pritis
 
 **Blokiraj ispisani dokument:** ako je ova opcija uključena, nije dopuštena izmjena narudžbe kupca čija je opcija „Ispisano” uključena u zaglavlju.
 
-**Kredi (limit):** ako je ova opcija uključena, narudžbe ove vrste uzimaju se u obzir pri izračunu prekoračenja kreditnog limita.
+**Kredit (limit):** ako je ova opcija uključena, narudžbe ove vrste uzimaju se u obzir pri izračunu prekoračenja kreditnog limita. Za detaljan opis polja i postavki pogledajte: [Plaćanja – Donji odjeljak i postavljanje kreditnog limita](https://docs.fluentis.com/FluentisErp/docs/erp-home/registers/contacts/create-new-contact/accounting-data/customer-vendors-data/payments/#sezione-inferiore);
 
 **Novčani tijek:** ako je ova opcija uključena, ova vrsta narudžbe uzima se u obzir pri izračunu [novčanog toka](/docs/treasury/cash-flow/cash-flow/search-cash-flow).
 
