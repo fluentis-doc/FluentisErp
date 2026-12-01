@@ -35,7 +35,7 @@ Per inserire nuovi record è necessario cliccare nella griglia sulla prima riga 
 
 **Blocca Doc. Stampato**: se attivo, non permette la modifica dell'ordine cliente che abbia il flag “Stampato” attivo in testata; 
 
-**Fido**: se attivo, l'ordine con questo tipo viene considerato per il calcolo del superamento del fido; 
+**Fido**: se attivo, l'ordine con questo tipo viene considerato per il calcolo del superamento del fido. Per il dettaglio dei campi e delle impostazioni consultare: [Pagamenti – Sezione inferiore e impostazione del fido](https://docs.fluentis.com/FluentisErp/docs/erp-home/registers/contacts/create-new-contact/accounting-data/customer-vendors-data/payments/#sezione-inferiore);
 
 **Cash flow**: se attivo, il tipo ordine concorre al calcolo del [cash flow](/docs/treasury/cash-flow/cash-flow/search-cash-flow); 
 
