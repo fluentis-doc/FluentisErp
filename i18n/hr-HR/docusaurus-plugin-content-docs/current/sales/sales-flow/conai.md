@@ -28,7 +28,7 @@ Upravljanje vrstama ambalažnih materijala vrši se u logističkoj tablici [Tipo
 
 Moguće je koristiti jedan jedini kod artikla za sve materijale ili specificirati jedan za svaku vrstu, ovisno o razini detalja koja se želi u fiskalnim dokumentima.
 
-**Tarife i Jedinice Mjere**: Mreža ispod omogućuje definiranje tarifa koje se primjenjuju na svaki materijal na temelju različitih vremenskih intervala. Jedinica mjere, obično u tonama, mora biti usklađena s onom koja se koristi u prodajnim artiklima i u fiktivnim artiklima CONAI.
+**Tarife i Jedinice Mjere**: Tablica ispod omogućuje definiranje tarifa koje se primjenjuju na svaki materijal na temelju različitih vremenskih intervala. Jedinica mjere, obično u tonama, mora biti usklađena s onom koja se koristi u prodajnim artiklima i u fiktivnim artiklima CONAI.
 
 ## Definicije u kartici Artikala
 
@@ -44,7 +44,7 @@ U kartici [Težine/Dimenzije](/docs/erp-home/registers/items/create-new-item) u 
 Za ispravno obračunavanje CONAI naknada u dokumentima kupnje ili prodaje, potrebno je pravilno konfigurirati karticu klijenta ili dobavljača u kartici [Postavke CONAI](/docs/erp-home/registers/contacts/create-new-contact/accounting-data/customer-vendors-data/conai):
 
 **Tip Partnera CONAI**: Za obračun u prodaji, klijent mora biti autoprodavatelj (A), trgovac/distributer (U1) ili ostali korisnici (U2). Za obračun u kupnji, dobavljač mora biti proizvođač (P).    
-**Postotci Oslobađanja**: U mreži je moguće definirati eventualne postotke oslobađanja po tipu materijala, s pripadajućim datumima važenja.  
+**Postotci Oslobađanja**: U tablici je moguće definirati eventualne postotke oslobađanja po tipu materijala, s pripadajućim datumima važenja.  
 
 ## Tipovi otpremnica i tipovi faktura  
 

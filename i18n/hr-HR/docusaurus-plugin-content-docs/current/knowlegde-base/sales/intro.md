@@ -16,7 +16,7 @@ Potrebno je uključiti opciju „Predloži komercijalne podatke za ručno rašir
 
   <summary>2. Kako funkcionira <b>datum valjanosti</b> u kartici Cjenici unutar šifarnika kupca?</summary>
   
-Datum valjanosti uneseno u mreži taba Cjenici (Listini) u kartonu kupca služi za označavanje koje vrste cjenika su valjane od tog datuma za tog kupca. Preuzimanje cijena u dokumentima mora znati u kojim cjenicima tražiti artikl.    
+Datum valjanosti uneseno u tablici taba Cjenici (Listini) u kartonu kupca služi za označavanje koje vrste cjenika su valjane od tog datuma za tog kupca. Preuzimanje cijena u dokumentima mora znati u kojim cjenicima tražiti artikl.    
 Kao prvi uvjet, cjenik koji se treba unijeti u dokumente mora biti valjan na ovaj datum.    
 Kao drugi uvjet za odabir vrste cjenika koji će se unijeti u dokumente, odabrani cjenik mora imati datum početka valjanosti strogo manji od datuma dokumenta.    
 Na taj način moguće je kreirati sve cjenike koje želimo i primijeniti ih na kupca samo od određenog datuma.

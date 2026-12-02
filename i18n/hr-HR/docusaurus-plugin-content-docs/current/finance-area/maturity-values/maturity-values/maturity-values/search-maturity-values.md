@@ -48,7 +48,7 @@ Konkretno, za svaki redak koji odgovara dospijeću postoji naredba (+) koja vam 
 | Izbriši označena dospijeća plaćanja | Izbriši odabrani red |
 | Promijeni poziciju dospijeća plaćanja | Prikazuje obrazac za traženje pozicije dospijeća koji vam omogućuje dodjeljivanje odabranog statusa dospijeća bez potrebe za ulaskom u obrazac za uređivanje 'Upravljanje dospijećima’ |
 | Ažuriraj status dospijeća plaćanja | Izvodi osvježavanje statusa dospijeća za ispravan prikaz. |
-| Podijeli dospijeća plaćanja | Otvara skočni obrazac koji omogućuje da se odabranu stavku podijeli u više serija željene količine i roka trajanja. **Jasno je da se zbroj dobivenih stavaka mora podudarati s količinom početne serije**. Iznos početne stavke automatski se predlaže u polju **Podijeli**, nakon čega je potrebno u retke mreže unijeti iznose i datume dospijeća novih stavki (primjerice kada se jedna stavka želi podijeliti na dvije ili tri), a program će automatski izvršiti operaciju.
+| Podijeli dospijeća plaćanja | Otvara skočni obrazac koji omogućuje da se odabranu stavku podijeli u više serija željene količine i roka trajanja. **Jasno je da se zbroj dobivenih stavaka mora podudarati s količinom početne serije**. Iznos početne stavke automatski se predlaže u polju **Podijeli**, nakon čega je potrebno u retke tablice unijeti iznose i datume dospijeća novih stavki (primjerice kada se jedna stavka želi podijeliti na dvije ili tri), a program će automatski izvršiti operaciju.
 | Izmijeni zapis | Omogućuje izravno uređivanje računovodstvenog zapisa povezanog s odabranom stavkom. Ako odabrana stavka nije povezana s knjigovodstvenim unosom, tipka će biti onemogućen.|
 
 

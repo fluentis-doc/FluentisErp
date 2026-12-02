@@ -77,7 +77,7 @@ Ako ne pronađe nijedno knjiženje koje ispunjava te uvjete, postupak traži knj
 
 ## Skladišta za planiranje radnih naloga
 
-Ova mreža prikazuje popis skladišta na kojima se provjerava raspoloživost prilikom generiranja radnih naloga za proizvodnju. Popis se konfigurira u obrascu *Izračun raspoloživosti*, koji se nalazi na putanji *Početna stranica > Artikli > [Izračun raspoloživosti](/docs/erp-home/registers/items/calculate-availability)*.
+Ova tablica prikazuje popis skladišta na kojima se provjerava raspoloživost prilikom generiranja radnih naloga za proizvodnju. Popis se konfigurira u obrascu *Izračun raspoloživosti*, koji se nalazi na putanji *Početna stranica > Artikli > [Izračun raspoloživosti](/docs/erp-home/registers/items/calculate-availability)*.
 
 **Predloženi parametri planiranja**: omogućuje određivanje parametara koji će se predlagati prilikom planiranja. Mogu se ponovno predložiti parametri posljednjeg izvršenog planiranja ili parametri koje je pojedini korisnik upotrijebio za planiranje.
 

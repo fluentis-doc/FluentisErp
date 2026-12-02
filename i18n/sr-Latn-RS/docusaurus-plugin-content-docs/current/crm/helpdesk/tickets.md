@@ -83,7 +83,7 @@ Ova kartica se aktivira nakon klika na dugme *Komercijalna procena* na traci sa 
 
 Polje **Tehničko/Komercijalno** preuzima se sa kartice *Tehnička procena*.
 
-U donjoj mreži važno je proveriti/izmeniti kolonu **Ukupna komercijalna količina**. Ova kolona prikazuje predviđeno trajanje izračunato iz tehničke procene, ali ga komercijalista može povećati/smanjiti, čime se formira konačna procena. Ova kolona će takođe popuniti polje ispod mreže: **Ukupno komercijalno predviđeno trajanje**.
+U donjoj tabeli važno je proveriti/izmeniti kolonu **Ukupna komercijalna količina**. Ova kolona prikazuje predviđeno trajanje izračunato iz tehničke procene, ali ga komercijalista može povećati/smanjiti, čime se formira konačna procena. Ova kolona će takođe popuniti polje ispod tabele: **Ukupno komercijalno predviđeno trajanje**.
 
 Nakon završetka komercijalne procene kliknite na dugme *Završi komercijalnu procenu*: time će se ponovo zaključati uređivanje kartice Procena/Napor. Da biste je ponovo uređivali, kliknite na dugme *Poništi komercijalnu procenu*.
 

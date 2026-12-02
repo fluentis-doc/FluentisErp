@@ -18,7 +18,7 @@ Upravljanje omogućava unos novih **Kontrolnih lista* ili pretraživanje postoje
 
 ### ![](/img/neutral/common/search.png) Pretraživanje kontrolnu listu
 
-Forma se sastoji od područja za filtriranje i područja za rezultate. Nakon postavljanja svih željenih filtera, dovoljno je kliknuti na tipku **Pretraži** kako bi se rezultati prikazali unutar mreže rezultata. 
+Forma se sastoji od područja za filtriranje i područja za rezultate. Nakon postavljanja svih željenih filtera, dovoljno je kliknuti na tipku **Pretraži** kako bi se rezultati prikazali unutar tablice rezultata. 
 
 
 ### ![](/img/neutral/common/new.png) Unos kontrolne liste

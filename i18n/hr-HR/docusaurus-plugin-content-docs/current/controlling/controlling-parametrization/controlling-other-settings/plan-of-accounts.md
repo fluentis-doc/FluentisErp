@@ -80,7 +80,7 @@ Ako se odluči da korisnik prilikom knjiženja ručno određuje raspodjelu po ce
 
 Ovaj odjeljak namijenjen je isključivo društvima s aktivnim *kontrolingOM* te omogućuje definiranje različite razine varijabilnosti za isti podkonto ovisno o centru troška koji ga koristi.
 
-Naime, određeni troškovi mogu imati različit karakter ovisno o organizacijskoj funkciji kojoj su dodijeljeni. Postavke definirane u ovoj mreži imaju prioritet nad općim poljem **Varijabilnost** definiranim na podkontu.
+Naime, određeni troškovi mogu imati različit karakter ovisno o organizacijskoj funkciji kojoj su dodijeljeni. Postavke definirane u ovoj tablici imaju prioritet nad općim poljem **Varijabilnost** definiranim na podkontu.
 
 :::tip Napomena
 Primjerice, trošak električne energije može biti:

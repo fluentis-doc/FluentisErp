@@ -17,7 +17,7 @@ Moguće je definisati koje vrste tokova će biti uključene u izveštaj.
 
 Da biste odabrali samo određene tipove tokova:
 1. Isključite opciju **Svi tipovi toka**.
-2. U mrežnom prikazu označite željene vrste tokova.
+2. U tabelarnom prikazu označite željene vrste tokova.
 
 ### Referentni datumi
 

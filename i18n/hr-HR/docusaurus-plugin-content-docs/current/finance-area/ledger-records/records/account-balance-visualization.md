@@ -41,7 +41,7 @@ Prikazuju se šifra i opis **grupe** (vidi strukturu **[kontnog plana](/docs/erp
 
 **Konačni**: ovo polje označava (zastavicom) je li konto i/ili grupa hijerarhijski viša razina od svih ostalih u svojoj grani (strukture kontnog plana). Ovo je korisno jer, u slučaju složenije organizacije strukture kontnog plana, šifra prikazana u polju Razina možda zapravo nije hijerarhijski nadređena i stoga možda neće biti moguće ispravno filtrirati (i dobiti točne ukupne iznose).
 
-Stoga je u retku filtera mreže moguće odabrati sve račune s aktivnom zastavom Konačni, čime se osigurava izdvajanje svih viših razina.  
+Stoga je u retku filtera tablice moguće odabrati sve račune s aktivnom zastavom Konačni, čime se osigurava izdvajanje svih viših razina.  
 
 ![](/img/it-it/finance-area/ledger-records/records/account-balance-visualization/image04.png)
 
@@ -87,7 +87,7 @@ PAŽNJA: Ako su npr. odabrana podkonta i povezana glavna konta ili grupe na viš
 
 **Ukupno za detaljna konta**: ukupni iznosi prikazani u ovom retku odnose se samo na detaljna podkonta na najnižoj hijerarhijskoj razini. 
 
-**Ukupno tabela**: ukupni iznosi prikazani u ovom retku odnose se na sve retke prikazane u mreži rezultata, stoga ako se vrate i detaljna podkonta i više razine ili računi (na temelju postavljenih filtara), ukupni će biti zbroj podkonta i viših razina (množenje vrijednosti s obzirom na razinu detalja i predstavlja u ovom slučaju beznačajnu brojku).
+**Ukupno tabela**: ukupni iznosi prikazani u ovom retku odnose se na sve retke prikazane u tablici rezultata, stoga ako se vrate i detaljna podkonta i više razine ili računi (na temelju postavljenih filtara), ukupni će biti zbroj podkonta i viših razina (množenje vrijednosti s obzirom na razinu detalja i predstavlja u ovom slučaju beznačajnu brojku).
 
 
 

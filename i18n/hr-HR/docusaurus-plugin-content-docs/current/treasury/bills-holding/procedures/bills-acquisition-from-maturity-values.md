@@ -50,7 +50,7 @@ Oznaka **privremeno knjiženje** generira računovodstvene zapise u obliku privr
 
 ### Prethodni
 
-Nakon što je kreiranje izvršeno, retci će nestati iz mreže u *filtru*, a rezultat će biti vidljiv u kartici *Prethodni*, unutar koje je moguće poništiti operaciju.
+Nakon što je kreiranje izvršeno, retci će nestati iz tablice u *filtru*, a rezultat će biti vidljiv u kartici *Prethodni*, unutar koje je moguće poništiti operaciju.
 Nije moguće poništiti kreiranje dospijeća plaćanja ako su ona već proknjižena ili uključena u platnu listu.
 
 #### Specifični gumbi

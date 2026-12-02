@@ -24,12 +24,12 @@ Polazišna točka za kreiranje plana utovara jest pretraživanje i odabir narud�
   - postaviti različite boje redaka ovisno o raspoloživosti potrebnoj za realizaciju narudžbe.
 
 **Dostupni filtri**:
-- **Prikaži narudžbe s datumom isporuke na isključeni dan**: omogućuje prikaz u mreži i narudžbi koje imaju datum isporuke na blokirani dan u kalendaru, primjerice blagdan.  
+- **Prikaži narudžbe s datumom isporuke na isključeni dan**: omogućuje prikaz u tablici i narudžbi koje imaju datum isporuke na blokirani dan u kalendaru, primjerice blagdan.  
 - **Prikaži narudžbe s ispravnim datumom isporuke**: omogućuje prikaz narudžbi s važećim datumom.
 
 Narudžbe je moguće otvoriti dvostrukim klikom.
 
-### Podaci u mreži rezultata
+### Podaci u tablici rezultata
 
 - **Vrsta**: sadrži [vrstu](/docs/configurations/tables/sales/sales-order-types) narudžbe kupca, nakon čega slijede podaci o narudžbi kao što su **Broj**, **Datum**, **Artikl** itd.
 - **Napomene**: omogućuju pregled napomena iz redaka narudžbe i napomena plana utovara.
@@ -60,8 +60,8 @@ Na ovoj se kartici predlažu podaci za pripremu plana utovara. Prema zadanim pos
 #### Posebni gumbi
 
 - **Spremi**: omogućuje spremanje plana utovara.
-- **Postavi prijevoznika**: otvara formu za pretraživanje **Prijevoznici** radi odabira prijevoznika koji će se povezati s planom utovara; odabrani prijevoznik prikazat će se u stupcu **Prijevoznik** u mreži.
-- **Izmijeni napomene prijevoznika**: omogućuje izmjenu napomena prijevoznika i prikazuje ih u stupcu *Napomene prijevoznika* u mreži.
+- **Postavi prijevoznika**: otvara formu za pretraživanje **Prijevoznici** radi odabira prijevoznika koji će se povezati s planom utovara; odabrani prijevoznik prikazat će se u stupcu **Prijevoznik** u tablici.
+- **Izmijeni napomene prijevoznika**: omogućuje izmjenu napomena prijevoznika i prikazuje ih u stupcu *Napomene prijevoznika* u tablici.
 - **Izmijeni broj prijevoznika (vektora)**: omogućuje podjelu otpreme ako isti prijevoznik dolazi s više dostavnih vozila.
 - **Pusti plan**: čini plan dostupnim za kreiranje drugih dokumenata, primjerice pripreme robe.
 - **Premjesti u drugi plan utovara**: premješta redak u postojeći plan utovara odabran putem forme za pretraživanje.

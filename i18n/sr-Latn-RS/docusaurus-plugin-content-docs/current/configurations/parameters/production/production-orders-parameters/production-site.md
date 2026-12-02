@@ -9,7 +9,7 @@ Omogućava unos novih zapisa ili pretragu postojećih radi pregleda, izmene ili 
 
 ## Pretraga mesta proizvodnje
 
-Obrazac se sastoji od područja za filtriranje i područja sa rezultatima. Nakon podešavanja željenih filtera, dovoljno je kliknuti na dugme **Pretraga** kako bi se rezultati prikazali u mreži sa rezultatima.
+Obrazac se sastoji od područja za filtriranje i područja sa rezultatima. Nakon podešavanja željenih filtera, dovoljno je kliknuti na dugme **Pretraga** kako bi se rezultati prikazali u tabeli sa rezultatima.
 
 ## Unos novih mesta proizvodnje
 

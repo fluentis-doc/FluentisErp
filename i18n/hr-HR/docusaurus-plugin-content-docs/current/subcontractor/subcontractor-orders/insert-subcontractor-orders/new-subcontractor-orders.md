@@ -49,7 +49,7 @@ Obrazac već može biti popunjen ako narudžba dolazi iz *proizvodnje (MS)* ili 
 
 ### 3.1 Podaci artikla
 
-Na ovoj kartici prikazuju se informacije koje se odnose na odabranu liniju u mreži artikala, uključujući:  
+Na ovoj kartici prikazuju se informacije koje se odnose na odabranu liniju u tablici artikala, uključujući:  
 
 - **Tijek obrade**: u ovom polju preuzima se oznaka **Tijek obrade** definirana u MRP parametrima artikla.
 - **Količina za proizvodnju**: količina iz izvornog naloga koja je prijavljena kooperantu za obradu.

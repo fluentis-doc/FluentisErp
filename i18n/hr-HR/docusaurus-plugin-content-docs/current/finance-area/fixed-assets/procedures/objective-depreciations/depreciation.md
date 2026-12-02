@@ -12,7 +12,7 @@ TRAKA IZBORNIKA: predstavlja izbornik predmetnog obrasca, odnosno područje u ko
 | --- | --- |
 | Traži | Potražite popis amortizacije za izračun. |
 | Amortizacija | Izvodi izračun za odabrane retke. |
-| Prikaži sredstvo | Otvara matične podatke sredstva čija je amortizacija odabrana u mreži. |
+| Prikaži sredstvo | Otvara matične podatke sredstva čija je amortizacija odabrana u tablici. |
 
 
 

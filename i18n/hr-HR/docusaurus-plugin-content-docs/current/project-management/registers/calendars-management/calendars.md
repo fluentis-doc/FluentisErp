@@ -5,9 +5,9 @@ sidebar_position: 1
 
 **Upravljanje kalendarima** omogućava upravljanje kalendarima resursa. 
 
-Omogućava pretraživanje svih dokumenata radi pregleda, uređivanja, brisanja ili unosa novog dokumenta. Prozor se sastoji od područja filtra i rezultirajuće mreže.
+Omogućava pretraživanje svih dokumenata radi pregleda, uređivanja, brisanja ili unosa novog dokumenta. Prozor se sastoji od područja filtra i rezultirajuće tablice.
 
-Nakon što se postave svi željeni filtri, dovoljno je kliknuti gumb **Traži** u traci s karticama kako biste prikazali rezultate unutar rezultirajuće mreže.
+Nakon što se postave svi željeni filtri, dovoljno je kliknuti gumb **Traži** u traci s karticama kako biste prikazali rezultate unutar rezultirajuće tablice.
 
 Za otvaranje pojedinosti o dokumentu dovoljno ga je odabrati i dvaput kliknuti mišem ili pritisnuti gumb **Izmijeni** (omogućuje ulazak u pojedinosti i uređivanje) ili gumb **Prikaži** (omogućuje ulazak u pojedinosti i pregled, ali ne i uređivanje).
 

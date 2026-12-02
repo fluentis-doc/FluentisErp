@@ -18,7 +18,7 @@ Pritiskom na gumb **Kopiraj cjenike** moguće je kreirati novi cjenik na temelju
 -	Valuta.
 Klikom na OK, generirat će se cjenik s unesenim podacima. Primijetit ćemo da rezultati pretrage sada sadrže jedan dodatni redak, što je upravo redak novog cjenika koji je stvoren.  
 
-Klikom na gumb **Popusti** u traci moguće je upravljati popustima koji se odnose na odabrani redak artikla. Opcija **Očisti prethodne popuste** briše sve postojeće popuste u cjeniku za taj artikl. U mreži je moguće unijeti popuste koji će se dodati u originalni cjenik za odabrani artikl. Za unos popusta potrebno je koristiti predefinirane vrste popusta kako bi aplikacija mogla prepoznati vrstu popusta i pripadajuću svojstvenost. Stoga unesemo vrstu i vrijednost popusta.  
+Klikom na gumb **Popusti** u traci moguće je upravljati popustima koji se odnose na odabrani redak artikla. Opcija **Očisti prethodne popuste** briše sve postojeće popuste u cjeniku za taj artikl. U tablici je moguće unijeti popuste koji će se dodati u originalni cjenik za odabrani artikl. Za unos popusta potrebno je koristiti predefinirane vrste popusta kako bi aplikacija mogla prepoznati vrstu popusta i pripadajuću svojstvenost. Stoga unesemo vrstu i vrijednost popusta.  
 
 Na kraju, gumbom **Ponovno otvaranje cjenika**, moguće je ponovno otvoriti prethodno zatvoren cjenik, tj. cjenik koji ima datum završetka važenja. Klikom na ovaj gumb, datum završetka važenja bit će uklonjen.  
 

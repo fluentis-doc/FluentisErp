@@ -41,7 +41,7 @@ Na kartici Dodeljeno prikazani su subjekti koji su već dodeljeni distribucionoj
 
 Na kartici Nije dodeljeno prikazani su kontakti koji još nisu dodeljeni određenoj listi. Kartica je podeljena na 2 sekcije. Prva sekcija je Filtriranje, gde možete postaviti niz filtera koji se odnose na kontakte koje želite da izdvojite.
 
-Druga sekcija, odnosno rezultujuća mreža, prikazuje subjekte izdvojene na osnovu prethodno postavljenih filtera nakon što pritisnete dugme Traži ![](/img/neutral/common/search.png).  
+Druga sekcija, odnosno rezultujuća tabela, prikazuje subjekte izdvojene na osnovu prethodno postavljenih filtera nakon što pritisnete dugme Traži ![](/img/neutral/common/search.png).  
 Dugme Dodeli ![](/img/neutral/common/assign-row.png) premešta kontakt sa kartice **Nije dodeljeno** na karticu **Dodeljeno**, čime se kontakt dodaje u distribucionu listu.
 
 **Grupiši po kontaktu**: omogućava grupisanje subjekata (kontakata i referenci) u jedan red prema kontaktu kojem pripadaju.
@@ -58,7 +58,7 @@ Na početku je potrebno navesti sledeća 3 podatka:
 **Modul**: odnosi se na prethodno odabranu oblast;  
 **SQL Query**: potrebno je odabrati prethodno kreiran SQL upit u Fluentisu (za više informacija pogledajte odeljak Fluentis Query Studio).
 
-U donjoj mreži prikazuju se svojstva i način njihovog mapiranja.
+U donjoj tabeli prikazuju se svojstva i način njihovog mapiranja.
 
 **Kartica Mapiranje**
 

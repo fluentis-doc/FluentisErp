@@ -61,7 +61,7 @@ Na ovoj kartici moguće je unijeti/brisati bilješke. Da biste to učinili, kori
 
 Ova kartica aktivira se nakon klika na gumb *Komercijalna procjena* na vrpci. Ovisno o [Vrsti ticketa](/docs/configurations/tables/crm/tickets/ticket-type) koji se stvara i pripadajućem[Predlošku](/docs/configurations/tables/crm/tickets/template-ticket) bit će ponuđeni određeni podaci, poput Opisa. Korisnik može mijenjati sve podatke.         
 Polje **Tehničko/Trgovinsko** preuzima se iz kartice *Tehničke procjene*.    
-U donjoj mreži važno je provjeriti/promijeniti stupac **Ukupna trgovačka količina**.Ovaj stupac prikazuje predviđeno trajanje izračunato iz tehničke procjene, ali ga trgovac može povećati/smanjiti, što će stvoriti konačnu procjenu. Ovaj će stupac također popuniti donje polje ispod mreže: **Ukupno trgovinsko predviđeno trajanje**.       
+U donjoj tablici važno je provjeriti/promijeniti stupac **Ukupna trgovačka količina**.Ovaj stupac prikazuje predviđeno trajanje izračunato iz tehničke procjene, ali ga trgovac može povećati/smanjiti, što će stvoriti konačnu procjenu. Ovaj će stupac također popuniti donje polje ispod tablice: **Ukupno trgovinsko predviđeno trajanje**.       
 Nakon što završite s komercijalnom procjenom, kliknite gumb *Završi komercijalnu procjenu*: to će ponovno zaključati uređivanje kartice Procjena/Napor. Kako biste je ponovno uredili, kliknite gumb *Poništi komercijalnu procjenu*.       
 Kada završite s komercijalnom procjenom, možete stvoriti ponudu putem postupka *Stvaranje ponuda iz ticketa*.    
 

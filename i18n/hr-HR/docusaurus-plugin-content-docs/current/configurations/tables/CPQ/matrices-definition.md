@@ -15,11 +15,11 @@ Podaci zaglavlja su sljedeći:
 
 ## Kartica Dimenzija matrice
 
-U ovoj sekciji odabiru se [Extra Data](/docs/configurations/utility/extra-data/extradata/search-extradata) koji će se koristiti za izradu matrice, kao što su *Veličina* i *Boja*. Za izgradnju matrice moguće je koristiti Extra Data tabličnog tipa koji daju vrijednosti potrebne za popunjavanje matrice. U kartici, u mreži s desne strane pod nazivom *Vrijednosti rezultata*, navedeni su svi valjani Extra Data za poslovni objekt specificiran u zaglavlju. Iz ovog popisa moguće je odabrati Extra Data koji će popuniti matricu i povući ih u mrežu s lijeve strane. Na taj se način specificira, primjerice, da će *Veličina* i *Boja* činiti matricu. Koje vrijednosti veličine i boje bit će valjane, definirat ćemo u tablici [Matrice instance](/docs/configurations/tables/CPQ/instance-matrices).         
-U ovoj mreži također je moguće odrediti poziciju podataka na X i Y osi. 
+U ovoj sekciji odabiru se [Extra Data](/docs/configurations/utility/extra-data/extradata/search-extradata) koji će se koristiti za izradu matrice, kao što su *Veličina* i *Boja*. Za izgradnju matrice moguće je koristiti Extra Data tabličnog tipa koji daju vrijednosti potrebne za popunjavanje matrice. U kartici, u tablici s desne strane pod nazivom *Vrijednosti rezultata*, navedeni su svi valjani Extra Data za poslovni objekt specificiran u zaglavlju. Iz ovog popisa moguće je odabrati Extra Data koji će popuniti matricu i povući ih u tablicu s lijeve strane. Na taj se način specificira, primjerice, da će *Veličina* i *Boja* činiti matricu. Koje vrijednosti veličine i boje bit će valjane, definirat ćemo u tablici [Matrice instance](/docs/configurations/tables/CPQ/instance-matrices).         
+U ovoj tablici također je moguće odrediti poziciju podataka na X i Y osi. 
 
 ## Kartica Definicija pomoćne matrice
 
-Kada je potrebno koristiti više od dva Extra Data za izradu matrice, koristi se pomoćna matrica. Ona je podijeljena u dvije mreže.         
-Mreža s lijeve strane, nazvana *Matrice*, sadrži stupce **Šifra** i **Opis**, koji identificiraju različite pomoćne matrice. Preporučuje se dodijeliti odgovarajuću šifru i opis kako bi se jasno razlikovali korišteni Extra Data i olakšala identifikacija referentne kombinacije.
-U mreži s desne strane, nazvanoj *Detalji matrice*, unose se valjani Extra Data za odabranu pomoćnu matricu u mreži s lijeve strane. Mogu se odabrati samo oni Extra Data koji su valjani za ovu definiciju i koji su već uneseni u prethodnoj kartici.
+Kada je potrebno koristiti više od dva Extra Data za izradu matrice, koristi se pomoćna matrica. Ona je podijeljena u dvije tablice.         
+Tablica s lijeve strane, nazvana *Matrice*, sadrži stupce **Šifra** i **Opis**, koji identificiraju različite pomoćne matrice. Preporučuje se dodijeliti odgovarajuću šifru i opis kako bi se jasno razlikovali korišteni Extra Data i olakšala identifikacija referentne kombinacije.
+U tablici s desne strane, nazvanoj *Detalji matrice*, unose se valjani Extra Data za odabranu pomoćnu matricu u tablici s lijeve strane. Mogu se odabrati samo oni Extra Data koji su valjani za ovu definiciju i koji su već uneseni u prethodnoj kartici.

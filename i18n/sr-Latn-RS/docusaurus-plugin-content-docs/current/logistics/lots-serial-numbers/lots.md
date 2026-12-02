@@ -17,7 +17,7 @@ Forma se otvara putem menija **Logistika > Šifarnik lotova** i omogućava pretr
 ## Kako izvršiti pretragu
 
 1. Postavite željene filtere u formi za pretragu.  
-2. Kliknite na dugme **Traži** na *traci menija* za prikaz rezultata u mreži.  
+2. Kliknite na dugme **Traži** na *traci menija* za prikaz rezultata u tabeli.  
 3. Za otvaranje detalja lota odaberite željeni lot i dvaput kliknite mišem ili kliknite na dugme **Izmeni**.
 
 :::important

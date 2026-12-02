@@ -20,7 +20,7 @@ Ovisno o postavkama parametara (Konfiguracija > Parametri > Administracija > Par
 ![](/img/it-it/finance-area/fixed-assets/fixed-assets-management/detail/image02.png)
 
  
-U polju **Vrste odbitaka**, pojedinačno sredstvo može se povezati s prioritetnim tipom poreznog odbitka amortizacije. Padajući izbornik odnosi se na specifičnu tablicu u kojoj se može šifrirati i opis mogućih vrsta odbitka, a u donjoj mreži relativni postotak odbitka koji će se koristiti tijekom izračuna.  
+U polju **Vrste odbitaka**, pojedinačno sredstvo može se povezati s prioritetnim tipom poreznog odbitka amortizacije. Padajući izbornik odnosi se na specifičnu tablicu u kojoj se može šifrirati i opis mogućih vrsta odbitka, a u donjoj tablici relativni postotak odbitka koji će se koristiti tijekom izračuna.  
 
 Odjeljak **Trošak centri**: omogućuje dodjeljivanje automatskog postotka vrednovanja amortizacije različitim centrima troška definiranim u tvrtki. Za omogućavanje ovog odjeljka potrebno je aktivirati **flag Omogućen računovodstveni centar** u obrascu Parametri > Administracija > Parametri osnovnih sredstava.
 

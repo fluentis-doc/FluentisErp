@@ -28,7 +28,7 @@ U formi **Izlazni inozemni dokumenti nabave** prikazuju se sve datoteke generira
 - Od datuma / do datuma zaprimanja
 - Od datuma / do datuma zaprimanja kupca
 
-U mreži rezultata prikazuju se podaci o datotekama kojima se već upravljalo ili kojima tek treba upravljati:
+U tablici rezultata prikazuju se podaci o datotekama kojima se već upravljalo ili kojima tek treba upravljati:
 
 - **Status SdI-ja**: prikazuje opis statusa dokumenta, uključujući interni status upravljanja u sustavu Fluentis i status koji vraća Fluentis Business Hub, a koji je izravno preuzet iz SdI-ja.
 - **Naziv SdI datoteke**: naziv datoteke koja se stvara kada dokument prijeđe u status **GENERIRANO**. U izvornom obliku ili nakon primjene digitalnog potpisa predstavlja datoteku računa koja se šalje u SdI.

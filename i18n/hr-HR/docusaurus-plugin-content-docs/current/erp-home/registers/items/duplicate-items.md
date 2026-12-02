@@ -22,7 +22,7 @@ Pomoću ovih filtera moguće je prikazati:
 
 Otvaranjem proširenih sekcija **Napredno pretraživanje** i **Lotovi i serijski brojevi** moguće je dodatno filtrirati prema statusu artikla (fiktivan, arhiviran/nearhiviran, u odlasku/nedostatku) ili prema načinu upravljanja artiklom (upravljanje lotovima, serijskim brojevima, RFID ili jedinstvenim RFID-om).
 
-Nakon definiranja željenih filtera, klikom na gumb **Traži** u ribbon traci sustav pronalazi artikle koji odgovaraju odabranim kriterijima i prikazuje ih u mreži rezultata.
+Nakon definiranja željenih filtera, klikom na gumb **Traži** u ribbon traci sustav pronalazi artikle koji odgovaraju odabranim kriterijima i prikazuje ih u tablici rezultata.
 
 *Specifični gumbi*:
 
@@ -38,7 +38,7 @@ U nastavku su opisani koraci potrebni za dupliciranje artikla.
 
 ### Artikl za dupliciranje
 
-Ova kartica sadrži mrežu rezultata u kojoj se prikazuje artikl ili popis artikala koji odgovaraju prethodno definiranim kriterijima pretraživanja.
+Ova kartica sadrži tablicu rezultata u kojoj se prikazuje artikl ili popis artikala koji odgovaraju prethodno definiranim kriterijima pretraživanja.
 
 Nakon što se odabere roditeljski artikl koji će služiti kao osnova za dupliciranje, u donjem dijelu automatski se popunjavaju određeni podaci: **Poduzeće**, **Odjel**, **Klasa artikla** i **Broj prototipova**.
 
@@ -46,7 +46,7 @@ Sve ove podatke moguće je naknadno ručno izmijeniti putem padajućih izbornika
 
 **Šifra artikla** generira se prema pravilima definiranim za odabranu klasu artikla u tablici **Klase artikala**.
 
-Odabirom klase artikla, u mreži s desne strane prikazuju se informacije o načinu generiranja šifri za artikle te klase. U prikazanom primjeru šifra se sastoji od:
+Odabirom klase artikla, u tablici s desne strane prikazuju se informacije o načinu generiranja šifri za artikle te klase. U prikazanom primjeru šifra se sastoji od:
 - jednog Extra Data polja koje predstavlja državu (oznaka se koristi i u šifri i u opisu);
 - drugog Extra Data polja koje predstavlja boju (također se koristi i u šifri i u opisu);
 - dodatnog Extra Data polja koje ponovno predstavlja državu;

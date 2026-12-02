@@ -47,13 +47,13 @@ ili putem
 
 ## 3. Artikli
 
-U mrežu za unos unose se artikli uz navođenje **Klase**, **Šifre artikla** i **Količine za preuzimanje**. Moguće je uneti i **Alternativnu mernu jedinicu** sa pripadajućom količinom. U polju **Skladište** definiše se skladište za kretanje, a u polju **Predložak** pripadajući skladišni predložak. Moguće je navesti i **Lokaciju** sa koje se uneti artikl preuzima.
+U tabelu za unos unose se artikli uz navođenje **Klase**, **Šifre artikla** i **Količine za preuzimanje**. Moguće je uneti i **Alternativnu mernu jedinicu** sa pripadajućom količinom. U polju **Skladište** definiše se skladište za kretanje, a u polju **Predložak** pripadajući skladišni predložak. Moguće je navesti i **Lokaciju** sa koje se uneti artikl preuzima.
 
 ### Lotovi/Serijski brojevi
 
-Kartica, koja je aktivna samo ako se odabranim artiklom u mreži upravlja po lotovima, omogućava unos broja lotova i pripadajuće količine.
+Kartica, koja je aktivna samo ako se odabranim artiklom u tabeli upravlja po lotovima, omogućava unos broja lotova i pripadajuće količine.
 
-Sekcija **Serijski brojevi**, koja je aktivna samo ako se odabranim artiklom u mreži upravlja po serijskim brojevima, omogućava unos serijskog broja koji se dodeljuje predmetnom artiklu.
+Sekcija **Serijski brojevi**, koja je aktivna samo ako se odabranim artiklom u tabeli upravlja po serijskim brojevima, omogućava unos serijskog broja koji se dodeljuje predmetnom artiklu.
 
 ### Dodatni podaci artikla
 

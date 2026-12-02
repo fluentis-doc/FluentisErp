@@ -25,7 +25,7 @@ Forma se otvara putem menija **Logistika > Šifarnik lotova > Šifarnik/Registar
 ## Kako izvršiti pretragu
 
 1. Postavite željene filtere u formi za pretraživanje.  
-2. Kliknite na dugme **Traži** na *traci menija* za prikaz rezultata u mreži.  
+2. Kliknite na dugme **Traži** na *traci menija* za prikaz rezultata u tabeli.  
 3. Za otvaranje detalja serijskog broja izaberite željeni serijski broj i dvaput kliknite mišem ili kliknite na dugme **Izmeni**.
 
 :::important

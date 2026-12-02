@@ -23,7 +23,7 @@ Za obrazac primatelja obavezno je učitavanje barem jednog roka jer u suprotnom 
 
 | Funkcija | Značenje |
 | --- | --- |
-| Novo plaćanje | Umeće kursor u umetanje novog retka uvjeta plaćanja u gornjoj mreži. |
+| Novo plaćanje | Umeće kursor u umetanje novog retka uvjeta plaćanja u gornjoj tablici. |
 | Izbriši plaćanja | Obrišite plaćanja odabrana u prvoj gornjoj rešetki. |
 | Novi rokovi | Umeće kursor u umetanje novog retka roka u donjoj rešetki. |
 | Izbriši rokove | Obrišite odabrane rokove u donjoj rešetki. |

@@ -273,13 +273,13 @@ Zatim je potrebno postaviti u zaglavlju novog računa *Tip računa* koji želite
 
 Filteri za kupca i valutu automatski će se popuniti prema izabranom kupcu na računu.
 
-Nakon što su svi željeni *Filteri* postavljeni, klikom na dugme *Pretraži* prikazaće se u mreži po jedan red za svaku narudžbinu koja je odštampana, potvrđena i neizvršena ili delimično izvršena.
+Nakon što su svi željeni *Filteri* postavljeni, klikom na dugme *Pretraži* prikazaće se u tabeli po jedan red za svaku narudžbinu koja je odštampana, potvrđena i neizvršena ili delimično izvršena.
 
 :::note NAPOMENA
 Procedura preuzima sve podatke prisutne na narudžbini i kao rezultat će biti primenjeni uslovi prodaje koji su prisutni na narudžbini, čak i ako su se ti uslovi promenili (npr. ažuriranje cenovnika).
 :::
 
-U mreži rezultata, korisnik ima mogućnost:
+U tabeli rezultata, korisnik ima mogućnost:
  1. da izabere *celu narudžbinu*. Da biste to uradili, dovoljno je označiti polje na početku reda narudžbine.
  2. da izabere samo *neke* od ponuđenih *artikala*. Da biste to uradili, dovoljno je označiti polje na početku reda artikla.
  3. da izabere samo neke *artikle*, ali samo za *određenu količinu*. U tom slučaju, količinu za izvršenje potrebno je promeniti.
@@ -325,7 +325,7 @@ Za sve što nije detaljno opisano u ovom dokumentu o zajedničkom radu obrazaca,
 
 Podaci se unose [ručno](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection), uz [pomoćno polje](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection) ili ih mogu predložiti povezane procedure.
 
-Za unos **Novog artikla** u mrežu dovoljno je postaviti se na red kako biste popunili različite podatke ili koristiti dugme **Novo** prisutno u gornjem meniju.
+Za unos **Novog artikla** u tabelu dovoljno je postaviti se na red kako biste popunili različite podatke ili koristiti dugme **Novo** prisutno u gornjem meniju.
 
 ### Obavezni podaci
 
@@ -515,7 +515,7 @@ Prikazuju se detalji eventualnog **Priloženog dokumenta** (naziv, vrsta dokumen
 
 ### 3.8 Sekcija vrednosti
 
-Donja desna sekcija sadrži pregled vrednosti koje učestvuju u formiranju konačne cene izabranog artikla u mreži artikala.
+Donja desna sekcija sadrži pregled vrednosti koje učestvuju u formiranju konačne cene izabranog artikla u tabeli artikala.
 
 **Jedinična cena**: vrednost polja *Cena*;
 
@@ -572,7 +572,7 @@ Generalno, rokovi dospeća se ponovo obračunavaju ako se promeni način plaćan
 - Kada postoji barem jedan rok dospeća sa aktivnom opcijom *Ručna izmena*;
 - Kada je račun povezan sa jednim ili više efekata ili povezan sa linijom FSAdvanceInvoiceMaturity;
 - Kada postoji popust na rok dospeća koji ne potiče iz plaćanja;
-- Kada je ukupan iznos u mreži Plaćanja veći od osnovice računa;
+- Kada je ukupan iznos u tabeli Plaćanja veći od osnovice računa;
 - Ili ako su računi menjani van Fluentisa.
 
 ### 4.2 Trgovački predstavnici/Popusti/Troškovi

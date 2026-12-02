@@ -59,7 +59,7 @@ Umetanjem retka koji se odnosi na neku operaciju nad imovinom/sredstvom (npr. ku
 
 predstavlja popis obračunate amortizacije za sredstvo/imovinu: unos može biti ručni ili automatski.  
 
-- Ručni unos zahtijeva naznaku referentne godine, progresivni referentni broj retka (ali samo za neinkrementalne kategorije, za ostale je polje skriveno jer će amortizacija uvijek biti povezana s progresivnim brojem) i vrstu amortizacije koja se primjenjuje. Ovdje će ERP izvijestiti o postavkama referentne kategorije imovine, s kontom i podkontom za postotak i iznose. Na kraju mreže nalazi se referentni datum amortizacije, predložen kao kraj financijske godine referentne računovodstvene godine retka, te na kraju iznosi odbitnog i neodbitnog dijela amortizacije.  
+- Ručni unos zahtijeva naznaku referentne godine, progresivni referentni broj retka (ali samo za neinkrementalne kategorije, za ostale je polje skriveno jer će amortizacija uvijek biti povezana s progresivnim brojem) i vrstu amortizacije koja se primjenjuje. Ovdje će ERP izvijestiti o postavkama referentne kategorije imovine, s kontom i podkontom za postotak i iznose. Na kraju tablice nalazi se referentni datum amortizacije, predložen kao kraj financijske godine referentne računovodstvene godine retka, te na kraju iznosi odbitnog i neodbitnog dijela amortizacije.  
 
 ![](/img/it-it/finance-area/fixed-assets/fixed-assets-management/patrimonial-operations/image02.png)
 

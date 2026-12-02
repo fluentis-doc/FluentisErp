@@ -1,4 +1,4 @@
-Donji desni deo prikazuje sažetak troškova koji formiraju konačnu cenu odabranog artikla u mreži artikala.
+Donji desni deo prikazuje sažetak troškova koji formiraju konačnu cenu odabranog artikla u tabeli artikala.
 
 **Jedinična cena**: vrednost polja Cena;
 

@@ -28,7 +28,7 @@ Forma se otvara putem menija **Logistika > Motorna vozila > Potrošnja materijal
 ## Pretraga upravljanja vozilima
 
 Forma se sastoji od oblasti **filtera** i oblasti **rezultata**.  
-Nakon postavljanja željenih filtera kliknite na dugme **Traži** za prikaz rezultata u mreži rezultata.
+Nakon postavljanja željenih filtera kliknite na dugme **Traži** za prikaz rezultata u tabeli rezultata.
 
 ### Posebna polja
 

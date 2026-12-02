@@ -11,7 +11,7 @@ U glavnom delu analize prikazuju se detaljne informacije o raspoloživosti mati�
 Zahvaljujući ovoj funkcionalnosti korisnici mogu donositi informisane odluke o nabavci i upravljanju zalihama, smanjiti rizik od nestašica i optimizovati operativnu efikasnost. Analiza raspoloživosti ima ključnu ulogu u obezbeđivanju pravovremenog odgovora na zahteve tržišta i održavanju optimalnog nivoa usluge.
 :::
 
-Prozor za pregled analize raspoloživosti otvara se putem menija **Početna > Artikli > Analiza raspoloživosti** i sastoji se od tri celine: područja filtera, mreže rezultata po skladištu i mreže detalja.
+Prozor za pregled analize raspoloživosti otvara se putem menija **Početna > Artikli > Analiza raspoloživosti** i sastoji se od tri celine: područja filtera, tabele rezultata po skladištu i tabele detalja.
 
 ### Područje filtera
 
@@ -58,7 +58,7 @@ Nakon postavljanja željenih filtera i opcija potrebno je kliknuti na dugme **Pr
 
 U tabelama rezultata po skladištu prikazuju se pojedinačni redovi raspoloživosti prema dokumentima ili kumulativni red po skladištima. Na taj način moguće je pregledati ukupnu raspoloživost na osnovu rezervacija i raspoloživih količina svih skladišta (**Ukupno**) ili raspoloživost za svako pojedinačno skladište (posebna kartica za svako skladište uključeno u analizu).
 
-Prikazane kolone u ovoj mreži su:
+Prikazane kolone u ovoj tabeli su:
 
 - *Klasa*, *Šifra artikla*, *Opis artikla*, *Šifra varijante* i *JM*: matični podaci artikla;
 
@@ -116,7 +116,7 @@ Prikazane kolone u ovoj mreži su:
 
 ### Detalji
 
-U tabeli detalja, izborom reda u mreži skladišta, prikazuju se svi dokumenti povezani sa izabranim redom. Na taj način moguće je pregledati povezanu narudžbinu kupca, proizvodni nalog, pripadajući projekat, kao i eventualne prodajne dokumente, poput otpremnica i računa.
+U tabeli detalja, izborom reda u tabeli skladišta, prikazuju se svi dokumenti povezani sa izabranim redom. Na taj način moguće je pregledati povezanu narudžbinu kupca, proizvodni nalog, pripadajući projekat, kao i eventualne prodajne dokumente, poput otpremnica i računa.
 
 Dvostrukim klikom levog tastera miša na izabrani red moguće je otvoriti pripadajući dokument.
 
@@ -141,7 +141,7 @@ Za opis zajedničkih funkcionalnosti obrazaca dostupnih na ribbon traci pogledaj
 
 *Specijalno dugme*:
 
-> **Proširi/smanji tabelu artikala na ekranu**: omogućava proširivanje ili sažimanje mreža rezultata.
+> **Proširi/smanji tabelu artikala na ekranu**: omogućava proširivanje ili sažimanje tabela rezultata.
 
 :::note Kreiranje profila
 U ovoj formi profile je moguće definisati samo za područje filtera i karticu **Ukupno**.

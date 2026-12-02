@@ -230,7 +230,7 @@ Ovo polje odnosi se na prodajnu narudžbu; nalazimo ga u dokumentima prodaje i n
 ### S
 
 #### Sažetak PDV-a
-Mreža u kojoj se prikazuje sažetak PDV-a dokumenta za svaki PDV kod.
+Tablica u kojoj se prikazuje sažetak PDV-a dokumenta za svaki PDV kod.
 
 #### Serijski broj (S/B)
 Polje u kojem se navodi serijski broj specifičan za taj artikl, u slučaju da je u šifarniku artikla u odjeljku Lotovi i S/B odabrana opcija upravljanja artiklom putem serijskih brojeva.

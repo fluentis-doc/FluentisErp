@@ -16,7 +16,7 @@ Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Na
 
 #### Unos kategorija kompetencija
 
-Za unos novih Kategorija kompetencija potrebno je kliknuti na prvu praznu liniju u mreži ili pritisnuti gumb **Novo**.   
+Za unos novih Kategorija kompetencija potrebno je kliknuti na prvu praznu liniju u tablici ili pritisnuti gumb **Novo**.   
 Za novi zapis potrebno je unijeti barem obavezna polja koja zahtijeva program: **Šifra** i **Opis**.
 
 #### Specifična polja

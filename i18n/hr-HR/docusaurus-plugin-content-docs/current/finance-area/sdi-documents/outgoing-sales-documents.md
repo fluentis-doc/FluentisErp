@@ -3,11 +3,11 @@ title: Izlazni e-dokumenti
 sidebar_position: 2
 ---
 
-Forma **Izlazni e-dokumenti** podijeljena je na dva dijela: zaglavlje koje sadrži polja filtra za filtriranje dokumenata i mrežu rezultata izvršene pretrage.
+Forma **Izlazni e-dokumenti** podijeljena je na dva dijela: zaglavlje koje sadrži polja filtra za filtriranje dokumenata i tablicu rezultata izvršene pretrage.
 
 ## Gumbi na traci izbornika
 
-- **Traži**: pokreće pretragu i prikazuje rezultate u mreži prema kriterijima unesenima u filtre zaglavlja.
+- **Traži**: pokreće pretragu i prikazuje rezultate u tablici prema kriterijima unesenima u filtre zaglavlja.
 - **Prikaži**: otvara integrirani preglednik za prikaz XML datoteke pomoću stilskog predloška koji je unaprijed učitan u Fluentis, kako bi se sadržaj mogao prikazati u čitljivom obliku.
 
 :::note[Opcije prikaza]

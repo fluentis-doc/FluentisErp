@@ -24,7 +24,7 @@ Kriterijum pretraživanja, u slučaju unosa više od jedne ključne reči, može
 
 Da biste saznali na kojim poljima dokumenta se vrši pretraga, možete pristupiti *Object navigatoru* (sa desne strane) i klikom desnim tasterom miša odabrati opciju *Detalji*. 
 
-U prozoru koji se otvori ponovo odaberite objekat i klikom desnim tasterom miša odaberite *Izmeni standardni objekat*. Zatim odaberite karticu *Modeli pretraživanja* u mreži dole levo.  
+U prozoru koji se otvori ponovo odaberite objekat i klikom desnim tasterom miša odaberite *Izmeni standardni objekat*. Zatim odaberite karticu *Modeli pretraživanja* u tabeli dole levo.  
 
 :::
 
@@ -46,11 +46,11 @@ Područje filtera može biti prikazano već otvoreno prilikom otvaranja obrasca 
 
 Predstavlja listu podataka koji odgovaraju filterima unetim u područje filtera.
 
-U mreži rezultata možete odabrati jedan ili više redova.  
+U tabeli rezultata možete odabrati jedan ili više redova.  
 
 *Karakteristike tabele* 
 
-Prvi red tabele je filter (ikona na zaglavlju reda ima sliku levka ![](/img/neutral/common/filter.png)): kada otvorite obrazac, dovoljno je izvršiti pretraživanje da biste videli zapise prisutne u njemu i aktivirali unos (ako je predviđen) ili upravljanje mrežom.
+Prvi red tabele je filter (ikona na zaglavlju reda ima sliku levka ![](/img/neutral/common/filter.png)): kada otvorite obrazac, dovoljno je izvršiti pretraživanje da biste videli zapise prisutne u njemu i aktivirali unos (ako je predviđen) ili upravljanje tabelom.
 
 Filter u tekstualnim poljima ne razlikuje velika i mala slova. Kada počnete da filtrirate zapise preko zaglavlja kolona, na dnu obrasca pojaviće se panel koji pokazuje kako će se filter primeniti: na desnom delu ove sekcije pojaviće se i dugme za zatvaranje/poništavanje filtera, kao i dugme ![](/img/neutral/common/pencil.png) za uređivanje filtera, gde možete dodati složenije filtere.  
 

@@ -46,7 +46,7 @@ U slučaju procenta manjeg od 100, potrebno je kreirati toliko redova sa procent
 
 Polje se popunjava pomoću padajućeg menija (**Banka**) povezanog sa tabelom *Banka*. 
 
-Unutar ove tabele moguće je uneti kako banke kompanije tako i banke poslovnih partnera (kupaca ili dobavljača). Takođe je moguće uneti redove sa kompletnim IBAN i/ili SWIFT kodom (preporučljivo za banke kompanije) i redove samo sa kompletnim ABI i CAB kodom (preporučljivo za banke poslovnih partnera gde IBAN i SWIFT mogu biti navedeni u poljima mreže prisutne u šifarniku).
+Unutar ove tabele moguće je uneti kako banke kompanije tako i banke poslovnih partnera (kupaca ili dobavljača). Takođe je moguće uneti redove sa kompletnim IBAN i/ili SWIFT kodom (preporučljivo za banke kompanije) i redove samo sa kompletnim ABI i CAB kodom (preporučljivo za banke poslovnih partnera gde IBAN i SWIFT mogu biti navedeni u poljima tabele prisutne u šifarniku).
 
 Ako je red u tabeli Banka potpuno popunjen IBAN-om i/ili SWIFT-om, kao i ABI-jem i CAB-om, pozivanjem tog reda putem padajućeg menija podaci će biti prikazani u tabeli u šifarniku, u suprotnom će biti prikazani samo ABI i CAB, ali će uvek biti moguće dodati nedostajuće podatke direktno u tabelu. To se preporučuje za banke poslovnih partnera kako bi se izbeglo kreiranje prevelikog broja redova u tabeli Banka koji se koriste samo za jednog kupca ili dobavljača. Preporučljivo je navesti samo podatke o bankarskoj filijali (ABI i CAB) gde različiti kupci ili dobavljači mogu imati tekući račun.
 

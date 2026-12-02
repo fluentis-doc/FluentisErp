@@ -5,9 +5,9 @@ sidebar_position: 3
 
 Obrazac se otvara putem **Podizvođač > Narudžbe > Narudžba podizvođaču**.
 
-Obrazac za pretragu dokumenata omogućuje pretraživanje svih dokumenata u svrhu njihovog pregledavanja, izmjene i eventualnog brisanja, ili unosa novog dokumenta; prozor se sastoji od područja za filtriranje i mreže s rezultatima
+Obrazac za pretragu dokumenata omogućuje pretraživanje svih dokumenata u svrhu njihovog pregledavanja, izmjene i eventualnog brisanja, ili unosa novog dokumenta; prozor se sastoji od područja za filtriranje i tablice s rezultatima
 
-Nakon postavljanja svih željenih filtera, dovoljno je kliknuti na gumb **Traži** koji se nalazi u *traci izbornika* kako biste prikazali rezultate unutar mreže s rezultatima.
+Nakon postavljanja svih željenih filtera, dovoljno je kliknuti na gumb **Traži** koji se nalazi u *traci izbornika* kako biste prikazali rezultate unutar tablice s rezultatima.
 
 Za otvaranje detalja dokumenta, dovoljno je odabrati ga i dvaput kliknuti mišem, ili kliknuti na gumb **Izmijeni** (omogućuje ulazak u detalje i njihovu izmjenu) ili na gumb **Prikaži** (omogućuje ulazak u detalje i njihovo pregledavanje bez mogućnosti izmjene).
 

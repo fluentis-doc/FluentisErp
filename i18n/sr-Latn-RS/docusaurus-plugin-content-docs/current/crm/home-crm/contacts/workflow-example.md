@@ -20,6 +20,6 @@ Za ovu fazu su takođe unete dve obavezne aktivnosti (zbog oznake **Obavezno**: 
 - unos osnovnih podataka u CRM kompanije;
 - prvi informativni poziv.
 
-Moguće je dodati i druge aktivnosti unutar CRM kontakta, ukoliko su dostupne. Ako nisu unete u ovu mrežu, to neće sprečiti normalan rad aplikacije.
+Moguće je dodati i druge aktivnosti unutar CRM kontakta, ukoliko su dostupne. Ako nisu unete u ovu tabelu, to neće sprečiti normalan rad aplikacije.
 
 ![](/img/it-it/crm/contactworkflow.png)

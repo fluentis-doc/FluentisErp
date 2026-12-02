@@ -212,7 +212,7 @@ Na primer, ova opcija se postavlja na ukupne prihode kako bi se moglo utvrditi k
   - *fiksna kvota*
   - *opšte* (dugovno ili potražno), što predstavlja podrazumevanu opciju kada nije izabrana nijedna od prethodnih.
 
-Postavka definisana na nivou čvora primenjuje se samo ukoliko nije drugačije definisana na nivou pojedinačnog reda u mreži.
+Postavka definisana na nivou čvora primenjuje se samo ukoliko nije drugačije definisana na nivou pojedinačnog reda u tabeli.
 
 - **Indeks čvora** se ne koristi.
 

@@ -42,7 +42,7 @@ Stupac **Odjel** aktivan je samo ako je u zaglavlju uključena opcija definiranj
 
 3. Upravljati donjim tablicama u skladu s odabranom vrstom budžeta:
 
-- Tablica u donjem lijevom kutu sadrži popis s detaljima vrijednosti vezanim uz odabrani budžet iznad, stoga će dostupna polja ovisiti o vrsti samog budžeta (vrsta podataka), zadržavajući zajedničke iznose *dugovanje*, *potraživanje*, iznos *fiksno* i iznos *varijabilno*. Postotna valorizacija iznosa fiksnog i varijabilnog može se unaprijed definirati u planu računa, ispunjavanjem polja *varijabilnost* na razini konta ili na razini mreže varijabilnosti konta za troškovni centar.
+- Tablica u donjem lijevom kutu sadrži popis s detaljima vrijednosti vezanim uz odabrani budžet iznad, stoga će dostupna polja ovisiti o vrsti samog budžeta (vrsta podataka), zadržavajući zajedničke iznose *dugovanje*, *potraživanje*, iznos *fiksno* i iznos *varijabilno*. Postotna valorizacija iznosa fiksnog i varijabilnog može se unaprijed definirati u planu računa, ispunjavanjem polja *varijabilnost* na razini konta ili na razini tablice varijabilnosti konta za troškovni centar.
 
 :::note[Primjer]
 Ako je budžet za konta, imat ćemo popis konta; ako je tip centara troškova, imat ćemo konto i centar troškova; ako je tip centra prihoda, imat ćemo konto i centar prihoda; ako je tip modela, moći ćemo odabrati čvorove povezanog modela.

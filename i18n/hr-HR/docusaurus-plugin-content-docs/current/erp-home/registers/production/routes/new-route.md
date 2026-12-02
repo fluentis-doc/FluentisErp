@@ -37,7 +37,7 @@ Jednom kada unesete faze obrade u tablicu, svakom ciklusu možemo dodati još vi
 
 Važne informacije o fazi koje će biti od koristi na proizvodnom nivou uključuju:
 
-**Šifra**: označava kod standardne faze; kada se faza odabere, mreža će se automatski popuniti podacima postavljenim unutar tabele;
+**Šifra**: označava kod standardne faze; kada se faza odabere, tablica će se automatski popuniti podacima postavljenim unutar tabele;
 
 **Faza**: označava progresivni broj faze;
 
@@ -79,7 +79,7 @@ U trećem odjeljku će se navesti precizni podaci o stroju, radnicima i vremenim
 
 **Broj stroja**: navodi se broj strojeva potrebnih za izvođenje faze;
 
-**Vrijeme stroja**: omogućuje navođenje vremena rada stroja izraženog u odabranoj jedinici mjere koja je prethodno postavljena u mreži faze, izraženoj u odabranoj jedinici mjere navedenoj u polju **Jedinica mjere vremena**;
+**Vrijeme stroja**: omogućuje navođenje vremena rada stroja izraženog u odabranoj jedinici mjere koja je prethodno postavljena u tablici faze, izraženoj u odabranoj jedinici mjere navedenoj u polju **Jedinica mjere vremena**;
 
 **Količina faze**: navodi količinu proizvoda koja se procjenjuje proizvesti tijekom odabrane faze (pri svakom izvođenju te faze);
 
@@ -101,7 +101,7 @@ U trećem odjeljku će se navesti precizni podaci o stroju, radnicima i vremenim
 
 **Alati**: ma ovoj kartici će se unijeti eventualni alati, odabirom iz kombinacije među onima kodiranim unutar tablice [Alati](/docs/configurations/tables/production/tools) prisutne u odjeljku tablica posvećenih *Proizvodnji*;
 
-**Kontrola kvalitete**: ako je aktivirana zastava **Kontrola kvalitete** za odabranu fazu, na ovoj kartci će se odabrati *Plan kontrole*. Automatski će biti predložene *Planirane Testove* koje treba obaviti radi kontrole proizvoda. Za razumijevanje stupaca ove mreže, uputite se na dokumentaciju o *Planovima kontrole*;
+**Kontrola kvalitete**: ako je aktivirana zastava **Kontrola kvalitete** za odabranu fazu, na ovoj kartci će se odabrati *Plan kontrole*. Automatski će biti predložene *Planirane Testove* koje treba obaviti radi kontrole proizvoda. Za razumijevanje stupaca ove tablice, uputite se na dokumentaciju o *Planovima kontrole*;
 
 **Dizajni**: na ovj kartici će se unijeti eventualni crteži koji se odnose na ovu fazu;
 
@@ -126,7 +126,7 @@ U trećem odjeljku će se navesti precizni podaci o stroju, radnicima i vremenim
 
 *Posebni gumbi*:
 
-> **Umetni fazu**: omogućuje dodavanje novih faza u mrežu povezanu s fazama;  
+> **Umetni fazu**: omogućuje dodavanje novih faza u tablicu povezanu s fazama;  
 > **Izbriši fazu**: omogućuje brisanje odabrane ili više odabranih faza;  
 > **Ažuriraj iz faze / Obriši podatke o opremi**: pojavljuju se na traci kada se pozicionirate na kartici *Opremanje*: pomoću gumba *Ažuriraj* iz faze ažuriraju se podaci o opremi preuzimajući ih od faze; pomoću gumba *Obriši podatke o opremi*, brišu se podaci o opremi;  
 > **Ažuriraj materijale iz popisa materijala**: ovaj gumb se pojavljuje na Ribbon traci kad se pozicionirate na kartici *Materijali*: pomoću ovog gumba dodaju se materijali na karticu preuzeti iz osnovnog sastava članka;;  

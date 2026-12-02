@@ -16,7 +16,7 @@ Forma se sastoji od područja za filtriranje i područja s rezultatima. Nakon š
 
 #### Unos Kategorija O.Z.O.
 
-Za unos novih Kategorija O.Z.O. potrebno je kliknuti u mreži na prvi prazan redak ili pritisnuti tipku **Novo**.   
+Za unos novih Kategorija O.Z.O. potrebno je kliknuti u tablici na prvi prazan redak ili pritisnuti tipku **Novo**.   
 Za novi zapis moraju se unijeti barem obavezna polja koja zahtijeva program: **Šifra** i **Opis**.
 
 #### Specifična polja

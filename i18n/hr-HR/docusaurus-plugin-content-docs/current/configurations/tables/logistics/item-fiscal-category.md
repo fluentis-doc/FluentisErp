@@ -21,6 +21,6 @@ Za unos novih šifri potrebno je kliknuti na prvi prazan red unutar tablice ili 
 
 Forma se sastoji od dvije tablice: u onoj s lijeve strane mogu se kodificirati razne *Porezne kategorije* unosom **Koda** i **Opisa**.
 
-U mreži s desne strane moguće je postaviti za svaku kategoriju račune knjigovodstva koji će se koristiti za obradu automatiziranih knjiženja završnih zaliha.
+U tablici s desne strane moguće je postaviti za svaku kategoriju račune knjigovodstva koji će se koristiti za obradu automatiziranih knjiženja završnih zaliha.
 
 Za sve što nije detaljno opisano u ovom dokumentu o zajedničkom radu obrazaca, molimo se obratite na sljedeću poveznicu [Zajedničke funkcionalnosti, tipke i polja](/docs/guide/common).

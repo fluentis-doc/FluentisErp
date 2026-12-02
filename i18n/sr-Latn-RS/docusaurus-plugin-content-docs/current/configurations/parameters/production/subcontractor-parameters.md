@@ -46,7 +46,7 @@ U ovom prozoru podešavaju se svi parametri koji se odnose na upravljanje podizv
 
 #### Razduženje
 
-> **Prikaz mreže razduženja**: ako je opcija aktivirana, u postupcima razduženja naloga putem otpremnice za isporuku ili povrata prikazivaće se mreža razduženja.
+> **Prikaz tablice razduženja**: ako je opcija aktivirana, u postupcima razduženja naloga putem otpremnice za isporuku ili povrata prikazivaće se tablica razduženja.
 
 > **Prikaz hijerarhijske strukture razduženja**: ako je opcija aktivirana, u postupcima razduženja naloga putem otpremnice za isporuku ili povrata prikazivaće se hijerarhijska struktura. Obe opcije mogu biti aktivirane istovremeno.
 

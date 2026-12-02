@@ -113,7 +113,7 @@ Unos u ovaj pregled može se izvršiti s dvije metode: izravnim unosom, unosom �
 
 ### PREGLED ZA DODJELJIVANJE CENTARA PODUZEĆA
 
-U mreži centara troškova unose se centri troškova koji će valorizirati razinu. Dostupna polja su:
+U tablici centara troškova unose se centri troškova koji će valorizirati razinu. Dostupna polja su:
 
 - **Tip linije**: ovo polje je povezano s upravljanjem nositelja troškova u kontrolingu i stoga se koristi samo u modelima tipova povezanih s računovodstvom kontrole, mogući odabir je između:
     - *Izvor* analitičkih redaka dodijeljenih izravno centru ili dodijeljenih prvom ciklusu nositelja troškova
@@ -153,7 +153,7 @@ Na primjer, ovo se postavi na ukupne prihode kako bi se moglo razumjeti koliko s
     - *fiksna* kvota
     - *općenito* (dugovanje ili potraživanje), koji je zadani tip kada nije označeno
 
-Oznaka na razini čvora primjenjuje se ako nije označena na razini pojedinog retka u mreži
+Oznaka na razini čvora primjenjuje se ako nije označena na razini pojedinog retka u tablici
 
 - **Indeks čvora**: ne koristi se
 

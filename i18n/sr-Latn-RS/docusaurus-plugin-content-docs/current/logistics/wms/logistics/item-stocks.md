@@ -4,16 +4,16 @@ sidebar_position: 5
 ---
 
 :::important Čemu služi
-Funkcija **Zaliha artikla** omogućava operaterima brz pregled zaliha skladišta za svaki evidentirani artikl. Putem interaktivne mreže moguće je dobiti detaljne informacije o knjigovodstvenim zalihama, mernim jedinicama i lotovima.
+Funkcija **Zaliha artikla** omogućava operaterima brz pregled zaliha skladišta za svaki evidentirani artikl. Putem interaktivne tabele moguće je dobiti detaljne informacije o knjigovodstvenim zalihama, mernim jedinicama i lotovima.
 
 Pored toga, funkcija omogućava analizu zaliha grupisanih po artiklu, skladišnoj lokaciji ili projektu, pružajući potpun pregled raspoloživosti materijala. Ova procedura olakšava praćenje zaliha i omogućava preciznije i informisanije upravljanje skladišnim operacijama, čime doprinosi optimizaciji ukupne logističke efikasnosti.
 :::
 
 Ova procedura koristi se za prikaz zaliha artikla.
 
-Obrazac sadrži mrežu čije se kolone menjaju u zavisnosti od filtera postavljenih za pretragu.
+Obrazac sadrži tabelu čije se kolone menjaju u zavisnosti od filtera postavljenih za pretragu.
 
-Na primer, ako se očita samo šifra skladišne lokacije, pritiskom na dugme **Pretraži** u mreži rezultata biće prikazane sledeće kolone:
+Na primer, ako se očita samo šifra skladišne lokacije, pritiskom na dugme **Pretraži** u tabeli rezultata biće prikazane sledeće kolone:
 
 > **Artikl**: prikazuje šifru artikla;     
 > **Zaliha (osn. JM)**: prikazuje zalihu u osnovnoj (glavnoj) mernoj jedinici;      
@@ -25,7 +25,7 @@ Na primer, ako se očita samo šifra skladišne lokacije, pritiskom na dugme **P
 > **Varijanta**: prikazuje šifru varijante artikla;    
 > **Opis varijante**: prikazuje opis varijante artikla.     
 
-Dok će se, očitavanjem artikla za koji se želi prikazati zaliha i pritiskom na dugme **Pretraži**, u mreži rezultata prikazati sledeće kolone:
+Dok će se, očitavanjem artikla za koji se želi prikazati zaliha i pritiskom na dugme **Pretraži**, u tabeli rezultata prikazati sledeće kolone:
 
 > **Skladišna lokacija**: prikazuje skladišnu lokaciju artikla;        
 > **Artikl**: prikazuje šifru artikla;     

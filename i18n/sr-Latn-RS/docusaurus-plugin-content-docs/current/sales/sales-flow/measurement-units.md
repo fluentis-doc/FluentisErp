@@ -11,7 +11,7 @@ Za omogućavanje upravljanja alternativnim jedinicama mjere, potrebno je aktivir
 
 Glavna jedinica mjere, obavezna, definisa se za svaki artikl u njegovom kartonu i ne može se mijenjati nakon što je artikl korišten u dokumentima ili skladišnim transakcijama. Alternativna jedinica mjere, s druge strane, omogućava upravljanje artiklom u jedinici različitoj od glavne i može se postaviti u tabu Alternativne jedinice mjere unutar kartona artikla.  
 
-U dokumentima, glavna jedinica mjere prikazuje se u mreži [Artikli](/docs/sales/sales-delivery-notes/insert-delivery-notes/sales-dn), dok je widget za alternativnu jedinicu mjere vidljiv u tabu Podaci o artiklu, koji sadrži polja Alternativna količina i Cena po alternativnoj jedinici mjere, ali samo ako je opcija Upravljanje dvostrukom jedinicom mjere aktivirana u parametrima modula.
+U dokumentima, glavna jedinica mjere prikazuje se u tabeli [Artikli](/docs/sales/sales-delivery-notes/insert-delivery-notes/sales-dn), dok je widget za alternativnu jedinicu mjere vidljiv u tabu Podaci o artiklu, koji sadrži polja Alternativna količina i Cena po alternativnoj jedinici mjere, ali samo ako je opcija Upravljanje dvostrukom jedinicom mjere aktivirana u parametrima modula.
 
 Ako je opcija "Automatski prijedlog alternativne jedinice mjere" omogućena, sustav će automatski predložiti alternativnu jedinicu mjere koja ima aktiviran Zadano flag u kartonu artikla, izračunavajući i automatski unoseći alternativnu količinu pomoću faktora konverzije.  
 

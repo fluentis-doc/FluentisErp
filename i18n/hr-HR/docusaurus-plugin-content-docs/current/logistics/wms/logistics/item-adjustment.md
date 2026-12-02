@@ -4,14 +4,14 @@ sidebar_position: 4
 ---
 
 :::important Čemu služi
-Funkcionalnost **korekcije artikla** koristi se za ispravljanje zaliha artikala u skladištu te omogućuje operateru provođenje pozitivnih ili negativnih korekcija. Putem preglednog sučelja operater može pronaći artikl koji želi korigirati, pregledati povezane podatke i izravno u mreži izmijeniti količinu. Potvrdom izmjene sustav automatski generira korektivna skladišna knjiženja, čime se osigurava točno ažuriranje stanja zaliha.
+Funkcionalnost **korekcije artikla** koristi se za ispravljanje zaliha artikala u skladištu te omogućuje operateru provođenje pozitivnih ili negativnih korekcija. Putem preglednog sučelja operater može pronaći artikl koji želi korigirati, pregledati povezane podatke i izravno u tablici izmijeniti količinu. Potvrdom izmjene sustav automatski generira korektivna skladišna knjiženja, čime se osigurava točno ažuriranje stanja zaliha.
 :::
 
 Ova procedura koristi se za kreiranje pozitivnih ili negativnih korekcija artikla.
 
-Obrazac sadrži mrežu čiji se stupci mijenjaju ovisno o filtrima korištenima tijekom pretraživanja.
+Obrazac sadrži tablicu čiji se stupci mijenjaju ovisno o filtrima korištenima tijekom pretraživanja.
 
-Primjerice, ako se očita samo šifra lokacije, pritiskom na gumb **Traži** u donjoj mreži prikazat će se rezultati pretraživanja sa sljedećim stupcima:
+Primjerice, ako se očita samo šifra lokacije, pritiskom na gumb **Traži** u donjoj tablici prikazat će se rezultati pretraživanja sa sljedećim stupcima:
 
 > **Artikl**: prikazuje šifru artikla;  
 > **Mjerna jedinica**: prikazuje mjernu jedinicu artikla;  
@@ -22,7 +22,7 @@ Primjerice, ako se očita samo šifra lokacije, pritiskom na gumb **Traži** u d
 > **Opis artikla**: prikazuje opis artikla;  
 > **Napomena**: obrazloženje koje će biti spremljeno na generirano skladišno knjiženje.
 
-S druge strane, ako se očita artikl koji treba korigirati, pritiskom na gumb **Traži** u donjoj mreži prikazat će se rezultati pretraživanja sa sljedećim stupcima:
+S druge strane, ako se očita artikl koji treba korigirati, pritiskom na gumb **Traži** u donjoj tablici prikazat će se rezultati pretraživanja sa sljedećim stupcima:
 
 > **Lokacija**: prikazuje lokaciju artikla;  
 > **Mjerna jedinica**: prikazuje mjernu jedinicu artikla;  
@@ -38,9 +38,9 @@ Važno je napomenuti da će, ako je oznaka **Zadano WMS** aktivna na kartici [Al
 Međutim, ako se artiklom upravlja po lotovima, vrijednosti u poljima **Zaliha** i **Zaliha (FC)** bit će prikazane u osnovnoj mjernoj jedinici artikla, čak i kada je oznaka **Zadano WMS** aktivna.
 :::
 
-Kako bi se mogla izvršiti korekcija, u mreži rezultata mora biti prikazan samo jedan zapis.
+Kako bi se mogla izvršiti korekcija, u tablici rezultata mora biti prikazan samo jedan zapis.
 
-Nakon toga operater treba promijeniti količinu ručno, izravnom izmjenom vrijednosti u mreži ili korištenjem gumba **+** i **-**. Pritiskom na gumb **Potvrdi** sustav će kreirati odgovarajuća pozitivna ili negativna korektivna knjiženja.
+Nakon toga operater treba promijeniti količinu ručno, izravnom izmjenom vrijednosti u tablici ili korištenjem gumba **+** i **-**. Pritiskom na gumb **Potvrdi** sustav će kreirati odgovarajuća pozitivna ili negativna korektivna knjiženja.
 
 Također je moguće ispisati etiketu artikla pomoću gumba **Ispis** ili pregledati njezin izgled na terminalu putem gumba **Pregled**.
 

@@ -52,6 +52,6 @@ Na ovoj kartici korisnik može pretraživati, prikazivati i poništavati izveden
 Podaci u donjim prikazima, **Otpremnica** i **Zapis**, odgovaraju odabranoj evidenciji isporuke u gornjem prikazu (nakon filtriranja podataka). Također, postoji mogućnost pregleda otpremnica i njihove evidencije skladišta (dvostruki klik na redak).
 
 *Posebni gumbi*:
-> **Traži**: za pretraživanje isporučenih otpremnica. Rezultat ovog postupka prikazuje se u mreži rezultata.    
+> **Traži**: za pretraživanje isporučenih otpremnica. Rezultat ovog postupka prikazuje se u tablici rezultata.    
 > **Otkaži**: za potpuno brisanje odabranih operacija isporuke u prikazu rezultata, ako zadovoljavaju određene uvjete za brisanje evidencija skladišta.  
 > **Povrati otpremnicu/primku**: za brisanje odabranih operacija isporuke u prikazu rezultata, za otpremnicu u upotrebi u prikazu detalja.  

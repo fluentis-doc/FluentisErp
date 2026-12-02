@@ -52,8 +52,8 @@ U trenutačnoj verziji proizvoda ova se funkcionalnost može aktivirati samo u p
 
 Moguće je aktivirati kontrolu izvedivosti:
 
-- **Uzmi u obzir materijale**: omogućuje gumb *Detalji izvedivosti materijala* i polje *Izvedivost materijala* u mreži aktivnih postupaka unutar okvira **Izračun izvedivosti primijeniti u**.
-- **Uzmi u obzir prethodne faze**: omogućuje gumb *Detalji izvedivosti faza* i polje *Izvedivost faza* u mreži aktivnih postupaka unutar okvira **Izračun izvedivosti primijeniti u**.
+- **Uzmi u obzir materijale**: omogućuje gumb *Detalji izvedivosti materijala* i polje *Izvedivost materijala* u tablici aktivnih postupaka unutar okvira **Izračun izvedivosti primijeniti u**.
+- **Uzmi u obzir prethodne faze**: omogućuje gumb *Detalji izvedivosti faza* i polje *Izvedivost faza* u tablici aktivnih postupaka unutar okvira **Izračun izvedivosti primijeniti u**.
 
 ## Izračun izvedivosti primijeniti u
 

@@ -4,9 +4,9 @@ sidebar_position: 1
 ---
 
 To je tabela koja omogućuje definiranje **Tipova kontakta** u CRM-u kako bi se mogli kategorizirati.
-Sastoji se od dijela za filtriranje u kojem se može pretraživati po kodu ili opisu tipa, te od mreže u kojoj će biti navedeni svi uneseni tipovi kontakta.
-Unutar ovog obrasca također je moguće dodati nove tipove kontakta u mrežu klikom na gumb ![](/img/neutral/common/new.png) Novo: na taj način će se dodati nova linija unutar mreže gdje će se unijeti kod i opis novog tipa. Za svaki kontakt također je moguće definirati:
--	Tipologija, odabir jednog od zapisa iz mreže: Kontakt, Potencijalni klijent, Prospekt, Prilika, Klijent, Dobavljač; 
+Sastoji se od dijela za filtriranje u kojem se može pretraživati po kodu ili opisu tipa, te od tabele u kojoj će biti navedeni svi uneseni tipovi kontakta.
+Unutar ovog obrasca također je moguće dodati nove tipove kontakta u tabelu klikom na gumb ![](/img/neutral/common/new.png) Novo: na taj način će se dodati nova linija unutar tabele gdje će se unijeti kod i opis novog tipa. Za svaki kontakt također je moguće definirati:
+-	Tipologija, odabir jednog od zapisa iz tabele: Kontakt, Potencijalni klijent, Prospekt, Prilika, Klijent, Dobavljač; 
 -	Kartice koje će se prikazivati za tu vrstu kontakta među sljedećima: Aktivnosti, Reference, Adrese, Bilješke, Upravljanje dokumentima, Izvještaji o posjetima, Poslovna kategorija, Područje, Agenti, Newsletter, Plaćanje, Ponude, Narudžbe kupaca, Otpremnice prodaje, Intervencije, Dodatni podaci, Radno vrijeme, Konkurenti, Telefonski poziv, Marketinške kampanje, Cjenici, Poslovne informacije, bodovanje, povezani kontakti i vrsta aktivnosti za aktivnosti unete u tok rada povezane sa bodovanjem.
 
 Za svaki tip kontakta također je moguće definirati:

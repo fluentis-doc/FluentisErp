@@ -44,7 +44,7 @@ Ako postoje i **intrakomunitarne nabavke** koje podležu poljoprivrednom režimu
 - **PDV za intrakomunitarnu nabavku u poljoprivrednom režimu**,
 - odgovarajući **prenos PDV-a za poljoprivredni režim**.
 
-I u ovom slučaju nabavka će imati **100% neodbitni PDV**, dok će se na prodajnoj strani obračunavati PDV za uplatu. Promena PDV stope upravlja se pomoću automatske zamene PDV stope u PDV mreži, na isti način kao kod mešovitog *reverse charge* postupka.
+I u ovom slučaju nabavka će imati **100% neodbitni PDV**, dok će se na prodajnoj strani obračunavati PDV za uplatu. Promena PDV stope upravlja se pomoću automatske zamene PDV stope u PDV tabeli, na isti način kao kod mešovitog *reverse charge* postupka.
 
 ## Rezultat u periodičnom obračunu PDV-a
 

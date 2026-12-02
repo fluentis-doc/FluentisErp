@@ -40,7 +40,7 @@ Na kartici Dodijeljeno prikazani su subjekti koji su već dodijeljeni listi dist
 
 Na kartici Nije dodijeljeno prikazani su i kontakti koji još nisu dodijeljeni određenoj listi. Kartica je podijeljena u 2 sekcije. Prva sekcija je Filtriranje, gdje možete postaviti niz filtera koji se odnose na kontakte koje želite izdvojiti.
 
-Druga sekcija, tj. rezultirajuća mreža, prikazuje subjekte izvučene na temelju prethodno postavljenih filtera nakon što pritisnete tipku Traži ![](/img/neutral/common/search.png).  
+Druga sekcija, tj. tablica rezultata, prikazuje subjekte izvučene na temelju prethodno postavljenih filtera nakon što pritisnete tipku Traži ![](/img/neutral/common/search.png).  
 Gumb Dodijeli ![](/img/neutral/common/assign-row.png) premješta kontakt s kartice **Nije dodijeljeno** na karticu **Dodijeljeno**, čime se kontakt dodaje u listu distribucije. .
 
 **Razvrstaj po kontaktu**: omogućuje grupiranje subjekata (kontakata i referenci) u jedan red prema kontaktu kojem pripadaju. 
@@ -55,7 +55,7 @@ Na početku morate navesti ova 3 podatka:
 **Područje**: koristi se za definiranje područja u Fluentisu gdje će se podaci dohvatiti;  
 **Modul**: odnosi se na prethodno odabrano područje;
 **Sql Query**: treba odabrati prethodno stvoreni Sql upit u Fluentisu (za više informacija pogledajte odjeljak Fluentis Query Studio).  
-U donjoj mreži prikazuju se svojstva i kako su mapirana.
+U donjoj tablici prikazuju se svojstva i kako su mapirana.
 
 **Kartica Mapping**
 

@@ -20,9 +20,9 @@ Tablica omogućuje definiranje strukture centara tvrtke na više razina, kao i d
 **Brisanje veze CDC-a**: omogućuje brisanje podrazine centra troška.
 
 :::tip **Način unosa novih centara**
-Stablo strukture za organizaciju centara i detalji pojedinih centara prikazuju se u središnjoj mreži obrasca, ali se novi centri unose popunjavanjem polja u donjem dijelu obrasca.
+Stablo strukture za organizaciju centara i detalji pojedinih centara prikazuju se u središnjoj tablici obrasca, ali se novi centri unose popunjavanjem polja u donjem dijelu obrasca.
 
-**POZOR:** neka se polja mogu mijenjati i izravno u retku gornje mreže nakon unosa novog centra (npr. polje *Pokretač troška*).
+**POZOR:** neka se polja mogu mijenjati i izravno u retku gornje tablice nakon unosa novog centra (npr. polje *Pokretač troška*).
 :::
 
 **## Opće postavke**
@@ -92,7 +92,7 @@ Na slikama je prikazan primjer posebnog modela pod nazivom „Pregled kontrole t
   - *07 Isključujući odabrane podkonte*
   - *08 Isključujući odabrane konte*.
 
-  Primjerice, odabirom šifre 02 „Ukupno duguje” zbrajaju se samo dugovne stavke centara navedenih u donjoj lijevoj mreži. Šifra 03 odnosi se na potražnu stranu, a šifra 04 na marže, odnosno razliku između dugovne i potražne strane. Sljedeće mogućnosti omogućuju i korištenje desne mreže za odgovarajuće filtriranje podataka centara.
+  Primjerice, odabirom šifre 02 „Ukupno duguje” zbrajaju se samo dugovne stavke centara navedenih u donjoj lijevoj tablici. Šifra 03 odnosi se na potražnu stranu, a šifra 04 na marže, odnosno razliku između dugovne i potražne strane. Sljedeće mogućnosti omogućuju i korištenje desne tablice za odgovarajuće filtriranje podataka centara.
 
 - [**MJERNA JEDINICA 1**](/docs/controlling/controlling-parametrization/controlling-specific-settings/measure-units), [**MJERNA JEDINICA 2**], **FIKSNI DIO** i **VARIJABILNI DIO**. Riječ je o četiri polja povezana s izračunom prema količini, u kojima se određuje mjerna jedinica na temelju koje se dohvaća ukupna količina koja se koristi kao nazivnik fizičkog pokazatelja. Moguće je navesti dvije mjerne jedinice (MJ1 i MJ2) za izračun dvostrukog pokazatelja, dok se za fiksni i varijabilni dio prvog ili drugog pokazatelja koristi ista mjerna jedinica.
 

@@ -18,7 +18,7 @@ Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Ka
 
 ### Unos Tipovi obuke
 
-Za unos novih *Tipovi obuke* potrebno je kliknuti na prvi prazan red u mreži ili pritisnuti tipku *Novo**.   
+Za unos novih *Tipovi obuke* potrebno je kliknuti na prvi prazan red u tablici ili pritisnuti tipku *Novo**.   
 Za novi zapis obavezno je unijeti barem polja koja su obavezna prema zahtjevima programa: **Šifra** i **Opis**.
 
 #### Specifična polja

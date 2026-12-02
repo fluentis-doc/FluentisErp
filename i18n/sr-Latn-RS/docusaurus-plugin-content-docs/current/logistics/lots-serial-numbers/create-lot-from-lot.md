@@ -21,9 +21,9 @@ Primena ovog postupka ne samo da pojednostavljuje kretanje lotova već pomaže i
 Ova forma omogućava kreiranje novog lota istog artikla iz postojećeg lota.  
 Forma se sastoji od 3 zasebna odeljka:
 
-- **Filtriranje**: omogućava filtriranje željenih podataka, a klikom na dugme **Traži** na *traci menija* podaci se prikazuju u donjoj mreži.
-- **Mreža rezultata**: sadrži sve informacije o traženom lotu.
-- **Podaci o novom lotu**: u ovom odeljku, ispod mreže rezultata, nalaze se podaci o novom lotu.
+- **Filtriranje**: omogućava filtriranje željenih podataka, a klikom na dugme **Traži** na *traci menija* podaci se prikazuju u donjoj tabeli.
+- **tabela rezultata**: sadrži sve informacije o traženom lotu.
+- **Podaci o novom lotu**: u ovom odeljku, ispod tabele rezultata, nalaze se podaci o novom lotu.
 
 ### Podaci o novom lotu koji se kreira
 
@@ -40,7 +40,7 @@ Skladišni predlošci koji se mogu koristiti u ovom postupku samo su oni koji im
 ### Koraci za kreiranje novog lota
 
 1. Postavite sve željene filtere.
-2. Kliknite na dugme **Traži** na *traci menija* kako biste prikazali rezultate u mreži.
+2. Kliknite na dugme **Traži** na *traci menija* kako biste prikazali rezultate u tabeli.
 3. Odaberite željeni lot.
 4. Unesite podatke o novom lotu u donjem delu forme.
 5. Pritisnite dugme **Kreiranje lota** kako biste kreirali novi lot za isti artikal.
@@ -55,9 +55,9 @@ Ovim postupkom preduzeća mogu optimizovati skladišne tokove i povećati operat
 Ova forma omogućava kreiranje novog lota sa novim artiklom iz postojećeg lota sa drugim artiklom.  
 Forma se sastoji od 3 zasebna odeljka:
 
-- **Filtriranje**: omogućava filtriranje željenih podataka, a klikom na dugme **Traži** na *traci menija* podaci se prikazuju u donjoj mreži.
-- **Mreža rezultata**: sadrži sve informacije o traženom lotu.
-- **Podaci o novom lotu**: u ovom odeljku, ispod mreže rezultata, nalaze se podaci o novom lotu.
+- **Filtriranje**: omogućava filtriranje željenih podataka, a klikom na dugme **Traži** na *traci menija* podaci se prikazuju u donjoj tabeli.
+- **tabela rezultata**: sadrži sve informacije o traženom lotu.
+- **Podaci o novom lotu**: u ovom odeljku, ispod tabele rezultata, nalaze se podaci o novom lotu.
 
 ### Podaci o novom lotu koji se kreira
 
@@ -77,7 +77,7 @@ Za aktiviranje ove oznake potrebno je kreirati predložak **Izlaza** sa aktivira
 ### Koraci za kreiranje novog lota sa zamenom artikla
 
 1. Postavite sve željene filtere.
-2. Kliknite na dugme **Traži** na *traci menija* kako biste prikazali rezultate u mreži.
+2. Kliknite na dugme **Traži** na *traci menija* kako biste prikazali rezultate u tabeli.
 3. Odaberite željeni lot.
 4. Unesite podatke o novom lotu u donjem delu forme.
 5. Pritisnite dugme **Kreiranje lota** kako biste kreirali novi lot za novi artikal.

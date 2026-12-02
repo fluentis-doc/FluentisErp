@@ -14,7 +14,7 @@ Na ovoj kartici, korisnik ima mogućnost unosa filtera kako bi pronašao otpremn
 **Datum kreiranja**: omogućuje specificiranje datuma fakture koja će biti kreirana.
 
 *Posebni gumbi*: 
-> **Kreiraj račune iz otpremnice**: omogućuje valorizaciju odabranih otpremnica u mreži, na temelju parametara unesenih u sljedeću karticu *Parametri*.
+> **Kreiraj račune iz otpremnice**: omogućuje valorizaciju odabranih otpremnica u tablici, na temelju parametara unesenih u sljedeću karticu *Parametri*.
 > **Otvori otpremnicu**: omogućuje pregled i izmjenu odabrane otpremnice.
 
 ### Parametri
@@ -59,7 +59,7 @@ Nakon odabira otpremnica (iz kartice *Valorizacija*) i postavljanja parametara, 
 
 Kao posljednja kartica, dostupna je kartica za povrat: može se koristiti za filtriranje, pregledavanje i poništavanje operacija.
 
-Podaci u donjim prikazima, **Računi** i **Otpremnice**, odgovaraju odabranom ocjenjivanju u gornjem prikazu (nakon filtriranja podataka). Osim toga, u ovim zadnjim dvjema mrežama postoji mogućnost pregledavanja računa i odgovarajuće otpremnice dvostrukim klikom na odabranu liniju.
+Podaci u donjim prikazima, **Računi** i **Otpremnice**, odgovaraju odabranom ocjenjivanju u gornjem prikazu (nakon filtriranja podataka). Osim toga, u ovim zadnjim dvjema tablicama postoji mogućnost pregledavanja računa i odgovarajuće otpremnice dvostrukim klikom na odabranu liniju.
 
 *Posebni gumbi*:
 > **Pretraga računa**: omogućuje pretraživanje ocijenjenih otpremnica.    

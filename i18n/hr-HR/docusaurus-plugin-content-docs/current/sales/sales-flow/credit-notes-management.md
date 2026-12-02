@@ -21,7 +21,7 @@ Povrat također može biti:
 
 Dokumenti **Povrat** mogu se generirati na dva načina:
 
-1) *putem procedure **Storno** dostupne na traci izbornika u pretrazi otpremnica ili faktura*. Ovom procedurom moguće je djelomično ili potpuno poništiti odabrane dokumente u mreži pretraživanja. Nakon što kliknete tipku *Poništi*, otvorit će se iskačući prozor gdje: odaberite redove artikala koje želite poništiti s pripadajućim količinama, unesite Tip dokumenta koji treba stvoriti (**bit će moguće odabrati samo tipove dokumenata s prirodom Povrata**) i unesite Razlog poništenja skladišta.
+1) *putem procedure **Storno** dostupne na traci izbornika u pretrazi otpremnica ili faktura*. Ovom procedurom moguće je djelomično ili potpuno poništiti odabrane dokumente u tablici pretraživanja. Nakon što kliknete tipku *Poništi*, otvorit će se iskačući prozor gdje: odaberite redove artikala koje želite poništiti s pripadajućim količinama, unesite Tip dokumenta koji treba stvoriti (**bit će moguće odabrati samo tipove dokumenata s prirodom Povrata**) i unesite Razlog poništenja skladišta.
 
 2) *ručno, kreiranjem nove otpremnice ili fakture* 
 U ovom slučaju važno je unijeti tip dokumenta s prirodom *Povrat*, odabrati klijenta i artikle za storniranje. Međutim, prilikom ručnog kreiranja povrata neće postojati veza s originalnim dokumentom, koji mora biti dodan ručno od strane korisnika.

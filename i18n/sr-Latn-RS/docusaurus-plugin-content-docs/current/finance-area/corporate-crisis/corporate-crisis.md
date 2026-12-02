@@ -58,7 +58,7 @@ Podaci koji se koriste za provere potiču iz:
 - **dospelih plaćanja**
 
 Pre svega, u tabeli **Preduzeće** potrebno je definisati **privredni sektor** kojem preduzeće pripada: **Kartica Administrativne postavke > Polje Privredni sektor za krizu preduzeća**.
-Zatim je u **kontnom planu** potrebno **dodeliti vrste konta za krizu preduzeća** (fiksna tabela) putem polja **Kriza preduzeća**, koje se nalazi u mreži **Konta** (detalji kontnog plana).
+Zatim je u **kontnom planu** potrebno **dodeliti vrste konta za krizu preduzeća** (fiksna tabela) putem polja **Kriza preduzeća**, koje se nalazi u tabeli **Konta** (detalji kontnog plana).
 
 Moguće vrste su:
 - **ADE-VAT** – obično se dodeljuje kontu koje evidentira mesečni saldo PDV-a. Za to konto potrebno je voditi otvorene stavke kako bi se mogao utvrditi neizmireni dug.

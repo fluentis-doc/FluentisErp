@@ -9,11 +9,11 @@ Tablica omogućuje unos novih zapisa, kao i pretraživanje postojećih radi prik
 
 **Pretraživanje kategorija ikona**
 
-Forma se sastoji od područja za filtriranje i prikaza rezultata. Nakon što postavite sve željene filtre, dovoljno je kliknuti na tipku **Traži** kako bi se rezultati prikazali u donjoj mreži rezultata.
+Forma se sastoji od područja za filtriranje i prikaza rezultata. Nakon što postavite sve željene filtre, dovoljno je kliknuti na tipku **Traži** kako bi se rezultati prikazali u donjoj tablici rezultata.
 
 **Unos novih kategorija ikona**
 
-Za unos nove šifre kategorije ikona, kliknite na prvi prazan redak u mreži ili pritisnite tipku **Novo**. 
+Za unos nove šifre kategorije ikona, kliknite na prvi prazan redak u tablici ili pritisnite tipku **Novo**. 
 
 Za svaki novi zapis potrebno je unijeti barem obavezno polje koje program zahtijeva: **Šifra**.
 

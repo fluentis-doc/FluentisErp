@@ -34,7 +34,7 @@ Ovo je procedura u kojoj su vidljivi svi troškovi svih zaposlenika. Troškovi i
 
 ### Tablica rezultata
 
-U mreži će biti prikazani svi troškovi uneseni kroz intervencije i aktivnosti koji zadovoljavaju kriterije odabrane u filtrima.
+U tablici će biti prikazani svi troškovi uneseni kroz intervencije i aktivnosti koji zadovoljavaju kriterije odabrane u filtrima.
 
 **Resurs**: resurs na koji se trošak odnosi.
 

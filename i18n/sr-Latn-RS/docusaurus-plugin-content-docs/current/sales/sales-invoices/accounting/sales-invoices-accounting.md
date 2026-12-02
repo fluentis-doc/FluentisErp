@@ -9,7 +9,7 @@ Da bi faktura mogla da se knjiži, mora da ispunjava određene uslove: u zaglavl
 
 ### Knjiženje faktura
 
-Forma u gornjem delu sadrži filtere za pretragu i prikaz, u mreži podataka, liste faktura spremnih za knjiženje koje postoje u sistemu.
+Forma u gornjem delu sadrži filtere za pretragu i prikaz, u tabeli podataka, liste faktura spremnih za knjiženje koje postoje u sistemu.
 
 Na dnu forme nalaze se parametri za upravljanje knjiženjem:
 
@@ -97,7 +97,7 @@ U računovodstvenom šablonu, ručno kreiranom ili izmenjenom u odnosu na standa
 
 **Rešenje je definisati podatak o prometu prodaje na fakturi, koji može biti povezan direktno sa karticom artikla. Alternativno, moguće je definisati podrazumevani konto na kartici kupca. Na taj način automatsko knjiženje može pravilno da funkcioniše.**
 
-Napomena: ni kriterijum čitanja *Ukupna poreska osnovica* u računovodstvenom šablonu ne može funkcionisati jer bi pokušao da čita PDV mrežu knjiženja u kojoj nedostaje obavezan podatak – konto protustavke. Zbog toga nije predviđen način knjiženja sa fiksnim analitičkim kontom; potrebno je uvek upravljati prometom prodaje i nabavke ili koristiti kartice kupaca i dobavljača.
+Napomena: ni kriterijum čitanja *Ukupna poreska osnovica* u računovodstvenom šablonu ne može funkcionisati jer bi pokušao da čita PDV tabelu knjiženja u kojoj nedostaje obavezan podatak – konto protustavke. Zbog toga nije predviđen način knjiženja sa fiksnim analitičkim kontom; potrebno je uvek upravljati prometom prodaje i nabavke ili koristiti kartice kupaca i dobavljača.
 
 :::note[Poruka]
 Faktura broj ... vrste ... godine ... kompanije AAA d.o.o. ne može da se knjiži jer **knjiženje nije izbalansirano**.

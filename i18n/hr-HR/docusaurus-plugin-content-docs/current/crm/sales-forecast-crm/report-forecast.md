@@ -12,7 +12,7 @@ U zaglavlju se nalaze sljedeća polja:
 **Godina/Datum/Redni broj**: ova polja automatski se popunjavaju prema povezanoj Numeraciji i Datumu narudžbe;     
 **Detalj vrste razdoblja**: ovi podaci su ključni kako bi se naznačilo koje detalje razdoblja (preuzete iz tablice [Vrsta razdoblja](/docs/configurations/tables/crm/sales-forecast/period-type)) treba uzeti u obzir;             
 
-Na donjoj kartici **Podaci** moguće je uvesti dokumentaciju koristeći gumbe na alatnoj traci. Kartica sadrži tri mreže, svaka za svrhu različite vrste dokumenata: Fakture, Narudžbe i Prilike.
+Na donjoj kartici **Podaci** moguće je uvesti dokumentaciju koristeći gumbe na alatnoj traci. Kartica sadrži tri tablice, svaka za svrhu različite vrste dokumenata: Fakture, Narudžbe i Prilike.
        
 Postoje određeni uvjeti za uvoz Faktura i Narudžbi:     
 - Redovi artikala u dokumentima moraju imati [Razred artikla](/docs/configurations/tables/logistics/item-class) povezan s grupom artikala unesenom u Prognozu prodaje;

@@ -7,7 +7,7 @@ Obrazac se otvara putem izbornika **Parametri > Proizvodnja > Parametri naloga z
 
 ## 1. Općenito
 
-**Automatsko upravljanje lotovima i serijskim brojevima**: ako je opcija aktivirana, sustav automatski predlaže lotove i/ili serijske brojeve materijala koji se upotrebljavaju tijekom proizvodnje, izravno u odgovarajućim mrežama povezanima s mrežom korištenih materijala u prijavi proizvodnje. U suprotnom korisnik mora ručno odrediti lotove i serijske brojeve korištenih artikala koji se vode na taj način. Podsjećamo da se upravljanje lotovima ili serijskim brojevima postavlja u kartici artikla, na kartici [Lotovi i serijski brojevi](/docs/erp-home/registers/items/create-new-item), odabirom željene vrste upravljanja.
+**Automatsko upravljanje lotovima i serijskim brojevima**: ako je opcija aktivirana, sustav automatski predlaže lotove i/ili serijske brojeve materijala koji se upotrebljavaju tijekom proizvodnje, izravno u odgovarajućim tablicama povezanima s tablicom korištenih materijala u prijavi proizvodnje. U suprotnom korisnik mora ručno odrediti lotove i serijske brojeve korištenih artikala koji se vode na taj način. Podsjećamo da se upravljanje lotovima ili serijskim brojevima postavlja u kartici artikla, na kartici [Lotovi i serijski brojevi](/docs/erp-home/registers/items/create-new-item), odabirom željene vrste upravljanja.
 
 **Upravljanje dvjema mjernim jedinicama**: ako je opcija aktivirana, korisniku omogućuje upravljanje dvjema mjernim jedinicama u prijavama proizvodnje, kako za proizvedene artikle tako i za korištene materijale.
 

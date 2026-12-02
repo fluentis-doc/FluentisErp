@@ -57,7 +57,7 @@ Dostupne opcije za ova poslednja dva polja su:
   - *Obeležje*
   - *Vrsta artikla*
 
-U zavisnosti od izbora, u donjoj mreži biće omogućeno povezivanje centra sa odgovarajućim izabranim elementom.
+U zavisnosti od izbora, u donjoj tabeli biće omogućeno povezivanje centra sa odgovarajućim izabranim elementom.
 
 :::danger UPOZORENJE
 Definisanje povezivanja koje se odnosi na *artikle* zahteva sledeće:

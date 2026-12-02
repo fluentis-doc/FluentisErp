@@ -3,7 +3,7 @@ title: Izvoz platnih lista
 sidebar_position: 3
 ---
 
-Klikom na dugme **Izvoz** izvozi se pojedinačno izabrana obračunska lista, dok je izborom više redova u mreži za pretragu moguće izvršiti grupni izvoz u jednu datoteku.
+Klikom na dugme **Izvoz** izvozi se pojedinačno izabrana obračunska lista, dok je izborom više redova u tabeli za pretragu moguće izvršiti grupni izvoz u jednu datoteku.
 
 Konfiguracija izlaznih zapisa vrši se na sledećoj putanji:
 

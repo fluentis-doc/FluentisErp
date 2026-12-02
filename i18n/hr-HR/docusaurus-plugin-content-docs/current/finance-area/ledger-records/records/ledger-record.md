@@ -368,7 +368,7 @@ Ovaj način korištenja tipičan je, na primjer, za obračun plaća zaposlenika,
 #### Daljnje napomene
 
 Korisnik može ručno *prisiliti* unose u dnevniku knjiženja: obično se preporučuje usklađivanje podataka počevši izravno od PDV-a. Svaka prisilna izmjena može se poništiti pritiskom na gumb za ponovni izračun knjige dnevnika.  
-U predlošku knjiženja, posebno za sve predloške povezane s PDV-om, za redak s *Tot. Doc./registracija* unosi se opći račun klijenata/dobavljača, koji će se svaki put zamijeniti s kontom nositelja registracije: ova zamjena bit će izvršena samo ako su u **[parametrima računovodstva](/docs/configurations/parameters/finance/accounting-parameters)**, u odjeljku popis računa klijenata/dobavljača, odobreni (tj. uneseni u mrežu) tipovi konta povezani s glavnim računom koji mora odgovarati onome koji je prisutan u predlošku knjiženja.  
+U predlošku knjiženja, posebno za sve predloške povezane s PDV-om, za redak s *Tot. Doc./registracija* unosi se opći račun klijenata/dobavljača, koji će se svaki put zamijeniti s kontom nositelja registracije: ova zamjena bit će izvršena samo ako su u **[parametrima računovodstva](/docs/configurations/parameters/finance/accounting-parameters)**, u odjeljku popis računa klijenata/dobavljača, odobreni (tj. uneseni u tablicu) tipovi konta povezani s glavnim računom koji mora odgovarati onome koji je prisutan u predlošku knjiženja.  
 
 ## 3. Dospijeća plaćanja
 
@@ -834,7 +834,7 @@ U svim ostalim slučajevima aplikacija će automatski ažurirati karticu dugotra
 Prilikom unosa nove dugotrajne imovine moguće ju je automatski podijeliti na više zasebnih zapisa.
 To je korisno kada se jednom nabavom stječe više istovjetnih sredstava, primjerice pet jednakih računala. Umjesto ručnog unosa pet zasebnih zapisa, korisnik može unijeti jednu dugotrajnu imovinu za ukupnu vrijednost, a zatim je pomoću odgovarajuće naredbe automatski podijeliti na pet jednakih zapisa.
 Druga je mogućnost evidentirati cijelu nabavu kao jednu dugotrajnu imovinu koja predstavlja skup od pet sredstava. Iako takav pristup pojednostavljuje vođenje registra dugotrajne imovine, kasnije može otežati upravljanje prodajom pojedinih sredstava, jer će se svaka pojedinačna prodaja morati evidentirati kao djelomično otuđenje.
-Moguće je i obrisati redak dugotrajne imovine unesen u gornjoj mreži. U tom slučaju sustav će zatražiti potvrdu želi li korisnik obrisati i matične podatke dugotrajne imovine, pri čemu je zadana opcija Ne. Ista se poruka prikazuje i prilikom zatvaranja knjiženja bez spremanja.
+Moguće je i obrisati redak dugotrajne imovine unesen u gornjoj tablici. U tom slučaju sustav će zatražiti potvrdu želi li korisnik obrisati i matične podatke dugotrajne imovine, pri čemu je zadana opcija Ne. Ista se poruka prikazuje i prilikom zatvaranja knjiženja bez spremanja.
 Preporučuje se posebna pažnja pri odgovoru na ovu poruku kako u bazi podataka ne bi ostali prazni zapisi dugotrajne imovine.
 
 #### Specifične tipke

@@ -3,9 +3,9 @@ title: Pretraživanje predložaka za računovodstveno knjiženje
 sidebar_position: 2
 ---
 
-Ova funkcionalnost omogućuje pretraživanje svih predložaka knjiženja s ciljem njihovog pregleda, izmjene, eventualnog brisanja ili unosa novog predloška. Prozor je podijeljen na područje za filtriranje i mrežu s rezultatima pretrage.
+Ova funkcionalnost omogućuje pretraživanje svih predložaka knjiženja s ciljem njihovog pregleda, izmjene, eventualnog brisanja ili unosa novog predloška. Prozor je podijeljen na područje za filtriranje i tablicu s rezultatima pretrage.
 
-Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Traži** u *traci izbornika* kako bi se prikazali rezultati u mreži s podacima.
+Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Traži** u *traci izbornika* kako bi se prikazali rezultati u tablici s podacima.
 
 Za otvaranje detalja predloška, potrebno je označiti željeni redak i dvaput kliknuti mišem ili kliknuti na tipku **Uredi** (omogućuje pregled i izmjenu podataka) ili na tipku **Pregledaj** (omogućuje pregled podataka bez mogućnosti izmjene).
 

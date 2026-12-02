@@ -304,7 +304,7 @@ U ovoj kartici unose se svi artikli s pripadajućim podacima.
 Za sve što nije detaljno opisano u ovom dokumentu o zajedničkom radu obrazaca, pogledajte sljedeći link [Funkcionalnosti, gumbe i zajednička polja](/docs/guide/common).
 Podaci se unose [ručno](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection), uz [pomoćno polje](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection) ili ih može predložiti povezane procedure.
 
-Za unos **Novog artikla** u mrežu dovoljno je postaviti se na redak kako biste ispunili različite podatke ili koristiti gumb **Novo** prisutan na gornjem izborniku.
+Za unos **Novog artikla** u tablicu dovoljno je postaviti se na redak kako biste ispunili različite podatke ili koristiti gumb **Novo** prisutan na gornjem izborniku.
 
 
 ### Obvezni podaci
@@ -482,7 +482,7 @@ Prikazuje se pojedinosti o eventualnom **Priloženom dokumentu** (naziv, vrsta d
 
 ### 3.8 Odjeljak o vrijednostima  
 
-Donji desni odjeljak sadrži sažetak troškova koji doprinose formiranju konačne cijene odabranog artikla u mreži artikala. 
+Donji desni odjeljak sadrži sažetak troškova koji doprinose formiranju konačne cijene odabranog artikla u tablici artikala. 
 
 **Jedinična cijena**: vrijednost polja *Cijena*; 
 
@@ -537,7 +537,7 @@ Općenito, rokovi dospijeća ponovno se izračunavaju ako se promijeni plaćanje
 - Kada postoji barem jedan rok dospijeća s aktivnom značajkom *Ručna izmjena*;  
 - Kada je račun povezan s jednim ili više efektima ili povezan s linijom FSAdvanceInvoiceMaturity;     
 - Kada postoji popust na rok dospijeća koji ne dolazi iz plaćanja;   
-- Kada je ukupan iznos u mreži Plaćanja veći od osnovice računa;   
+- Kada je ukupan iznos u tablici Plaćanja veći od osnovice računa;   
 - Ili ako su računi mijenjani izvan Fluentisa.  
 
 ### 4.2 Trgovački predstavnici/Rabati/Naknade

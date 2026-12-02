@@ -29,7 +29,7 @@ Poništenje je moguće samo ako je razdoblje još uvijek izmjenjivo.
 
 **Knjiženje**: pregled s detaljima izvršenih operacija. Popunjava se nakon postupka pretraživanja i mogu se odabrati operacije na kojima će se primijeniti funkcije u gornjem meniju.
 
-Podaci u donjim pregledima, **Dokumenti** i **Zapis glavne knjige** odgovaraju odabranoj liniji u gornjoj mreži. Dvostruki klik na redak omogućit će pregled knjiženja
+Podaci u donjim pregledima, **Dokumenti** i **Zapis glavne knjige** odgovaraju odabranoj liniji u gornjoj tablici. Dvostruki klik na redak omogućit će pregled knjiženja
 
 *Posebni gumbi*:
 > **Traži**: traži popis izvršenih knjiženja.  

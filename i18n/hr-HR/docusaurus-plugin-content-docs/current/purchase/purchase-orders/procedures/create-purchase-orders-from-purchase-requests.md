@@ -21,7 +21,7 @@ Na ovoj kartici odabiru se izvorni dokumenti iz kojih će se stvoriti narudžba.
 
 Nakon generiranja *Prototipova narudžbe*, oni se mogu potvrditi na temelju *preferiranih Dobavljača* artikla ili *cjenika dobavljača*. Na ovoj kartici potrebno je odabrati dobavljača od kojeg se želi naručiti.
 
-**4**. u prvom prikazu odaberu se prototipovi ili samo neki od njihovih artikla. ![](/img/neutral/common/check.png). Pregledi *Artikli* i *Analitika*, prikazat će pojedinosti o odabranoj stavci u prvoj mreži. 
+**4**. u prvom prikazu odaberu se prototipovi ili samo neki od njihovih artikla. ![](/img/neutral/common/check.png). Pregledi *Artikli* i *Analitika*, prikazat će pojedinosti o odabranoj stavci u prvoj tablici. 
 
 
 **5**. Potražiti/odabrati/promijeniti dobavljača za artikle, ovisno o odabranom parametru u odjeljku *Izbor dobavljača*:
@@ -44,7 +44,7 @@ Artikli bez dobavljača mogu se odabrati desnim klikom mišem i premjestiti, tak
 
 *Posebni gumbi*:
 
-> **Proširi**: omogućuje proširivanje svih redaka u mreži s dokumentima.
+> **Proširi**: omogućuje proširivanje svih redaka u tablici s dokumentima.
 
 > **Izbriši odabrani prototip narudžbe**: omogućuje brisanje odabranog prototipa narudžbe.
 

@@ -74,7 +74,7 @@ U ovoj se sekciji prikazuju osnovni podaci o dokumentima koji su učestvovali u 
 
 ### Izlaz
 
-U ovoj se sekciji prikazuju osnovni podaci o prvom dokumentu, hronološkim redosledom, koji je rezervisao serijski broj. Podaci se prikazuju u mreži sa sledećim kolonama:
+U ovoj se sekciji prikazuju osnovni podaci o prvom dokumentu, hronološkim redosledom, koji je rezervisao serijski broj. Podaci se prikazuju u tabeli sa sledećim kolonama:
 
 - **Količina**: količina lota rezervisana u dokumentu.
 - **Merna jedinica**: merna jedinica upotrebljena u dokumentu.

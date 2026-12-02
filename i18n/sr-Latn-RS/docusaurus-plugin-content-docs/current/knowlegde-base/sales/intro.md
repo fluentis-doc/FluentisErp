@@ -16,7 +16,7 @@ Potrebno je uključiti opciju „Predloži komercijalne podatke za ručno rašir
 
   <summary>2. Kako funkcioniše <b>datum važenja</b> u kartici Cenovnici unutar šifarnika kupca?</summary>
   
-Datum važenja unet u mrežu kartice Cenovnici (Listini) u kartonu kupca služi za označavanje koje vrste cenovnika važe od tog datuma za tog kupca. Preuzimanje cena u dokumentima mora znati u kojim cenovnicima treba tražiti artikal.    
+Datum važenja unet u tabelu kartice Cenovnici (Listini) u kartonu kupca služi za označavanje koje vrste cenovnika važe od tog datuma za tog kupca. Preuzimanje cena u dokumentima mora znati u kojim cenovnicima treba tražiti artikal.    
 Kao prvi uslov, cenovnik koji treba uneti u dokumente mora važiti na ovaj datum.    
 Kao drugi uslov za odabir vrste cenovnika koji će se uneti u dokumente, odabrani cenovnik mora imati datum početka važenja strogo manji od datuma dokumenta.    
 Na taj način moguće je kreirati sve cenovnike koje želimo i primeniti ih na kupca samo od određenog datuma.

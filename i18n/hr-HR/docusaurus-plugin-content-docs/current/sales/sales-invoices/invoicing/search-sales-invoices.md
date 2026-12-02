@@ -7,7 +7,7 @@ Obrazac se otvara putem **Prodaja > Izlazni računi > Izlazni računi**.
 
 ### Filtriranje podataka
 
-Omogućuje pretraživanje svih dokumenata radi pregleda, uređivanja ili brisanja, te eventualno unos novog dokumenta; prozor se sastoji od područja filtra i rezultatne mreže.
+Omogućuje pretraživanje svih dokumenata radi pregleda, uređivanja ili brisanja, te eventualno unos novog dokumenta; prozor se sastoji od područja filtra i rezultatne tablice.
 
 Nakon što su postavljeni svi željeni filtri, jednostavno kliknite na gumb **Traži** u *gornjem izborniku* kako biste prikazali rezultate unutar prikazu rezultata.
 

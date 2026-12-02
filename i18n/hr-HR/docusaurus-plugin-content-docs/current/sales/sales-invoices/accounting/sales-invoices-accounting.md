@@ -9,7 +9,7 @@ Da bi se račun mogao knjižiti, mora zadovoljiti niz uvjeta: u zaglavlju mora i
 
 ### Knjiženje računa
 
-Obrazac u gornjem dijelu sadrži filtre pretraživanja za pronalaženje i prikaz, u mreži podataka, popisa računa spremnih za knjiženje koji postoje u sustavu.
+Obrazac u gornjem dijelu sadrži filtre pretraživanja za pronalaženje i prikaz, u tablici podataka, popisa računa spremnih za knjiženje koji postoje u sustavu.
 
 Na dnu obrasca nalaze se parametri za upravljanje knjiženjem:
 
@@ -97,7 +97,7 @@ U računovodstvenom predlošku, ručno kreiranom ili izmijenjenom u odnosu na st
 
 **Rješenje je definirati podatak o prometu prodaje na računu, koji može biti povezan izravno s karticom artikla. Alternativno, moguće je definirati zadani konto na kartici kupca. Na taj način automatsko knjiženje može ispravno funkcionirati.**
 
-Napomena: ni kriterij čitanja *Ukupna oporeziva osnovica* u računovodstvenom predlošku ne može funkcionirati jer bi pokušao čitati PDV mrežu knjiženja u kojoj nedostaje obvezan podatak – konto protustavke. Stoga nije predviđen način knjiženja s fiksnim analitičkim kontom; potrebno je uvijek upravljati prometom prodaje i nabave ili koristiti kartice kupaca i dobavljača.
+Napomena: ni kriterij čitanja *Ukupna oporeziva osnovica* u računovodstvenom predlošku ne može funkcionirati jer bi pokušao čitati PDV tablicu knjiženja u kojoj nedostaje obvezan podatak – konto protustavke. Stoga nije predviđen način knjiženja s fiksnim analitičkim kontom; potrebno je uvijek upravljati prometom prodaje i nabave ili koristiti kartice kupaca i dobavljača.
 
 :::note[Poruka]
 Račun broj ... vrste ... godine ... tvrtke AAA d.d. ne može se knjižiti jer **knjiženje nije uravnoteženo**.

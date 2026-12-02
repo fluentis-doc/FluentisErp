@@ -21,7 +21,7 @@ Kriterij pretraživanja, u slučaju unosa više od jedne ključne riječi, može
 
 Da biste saznali na kojim poljima dokumenta se vrši pretraga, možete pristupiti *Object navigator* (s desne strane) i klikom desnom tipkom miša odabrati opciju *Detalji*. 
 
-U prozoru koji se otvori ponovno odaberite objekt i klikom desnom tipkom miša odaberite *Uredite standardne predmete*. Zatim odaberite karticu *Modeli pretraživanja* u mreži dolje lijevo.   
+U prozoru koji se otvori ponovno odaberite objekt i klikom desnom tipkom miša odaberite *Uredite standardne predmete*. Zatim odaberite karticu *Modeli pretraživanja* u tablici dolje lijevo.   
 
 :::
 

@@ -43,7 +43,7 @@ U slučaju postotka manjeg od 100, stoga treba stvoriti toliko redova s postocim
 > - ako je vrsta plaćanja uplata putem banke, treba navesti banku tvrtke.
 
 Polje se popunjava pomoću padajućeg izbornika (**Banka**) povezanog s tablicom *Banka*. 
-Unutar ove tablice moguće je unijeti kako banke tvrtke tako i banke suprotnih strana (kupca ili dobavljača). Također je moguće unijeti redove sa kompletnim IBAN i/ili SWIFT kodom (preporučljivo za banke tvrtke) i redove samo s kompletnim ABI i CAB kodom (preporučljivo za banke suprotnih strana gdje IBAN i SWIFT mogu biti navedeni u poljima mreže prisutne u šifarniku).
+Unutar ove tablice moguće je unijeti kako banke tvrtke tako i banke suprotnih strana (kupca ili dobavljača). Također je moguće unijeti redove sa kompletnim IBAN i/ili SWIFT kodom (preporučljivo za banke tvrtke) i redove samo s kompletnim ABI i CAB kodom (preporučljivo za banke suprotnih strana gdje IBAN i SWIFT mogu biti navedeni u poljima tablice prisutne u šifarniku).
 
 Ako je redak u tablici Banka potpuno ispunjen IBAN-om i/ili SWIFT-om, kao i ABI-jem i CAB-om, pozivajući taj redak putem padajućeg izbornika podaci će biti prikazani u tablici u šifarniku, inače će biti prikazani samo ABI i CAB, ali će uvijek biti moguće dodati nedostajuće podatke izravno u tablicu. To se preporučuje za banke suprotnih strana kako bi se izbjeglo postavljanje previše redaka u tablici Banka koji se koriste samo za jednog kupca ili dobavljača. Preporučljivo je navesti samo podatke o bankovnom odjelu (ABI i CAB) gdje različiti klijenti ili dobavljači mogu imati tekući račun.
 

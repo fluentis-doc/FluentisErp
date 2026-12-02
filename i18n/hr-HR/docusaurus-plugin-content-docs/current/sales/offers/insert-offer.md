@@ -73,7 +73,7 @@ Ako se u ponudi promijene podaci predloženi iz kartice kupca, oni se prenose u 
 
 ## **3.a Stavke ponude**
 
-U glavnoj mreži unose se artikli.   
+U glavnoj tablici unose se artikli.   
 
 Dostupne su sljedeće kartice:       
 - **Popusti**: ova kartica prikazuje cjenik, ako je prisutan, iz kojeg se uzima cijena za odabrani artikl; prikazuje također popuste, bilo iz cjenika ili iz kartice kupca, i omogućuje unos novih popusta. Na kraju, tu je opcija *Ručna cijena*, koja označava da se zadrže ručno unesene cijene (ova opcija se prenosi prilikom konverzije ponude u narudžbu).
@@ -93,13 +93,13 @@ Dostupne su sljedeće kartice:
 
 U slučaju da je Ponuda *hijerarhijskog tipa*, tab Artikli bit će drugačiji.  
 
-U glavnoj mreži unose se artikli koristeći gumbe na alatnoj traci, koji omogućuju stvaranje strukture stabla. Karakteristike artikala moraju biti specificirane u tabu *Aktivnosti*.  
+U glavnoj tablici unose se artikli koristeći gumbe na alatnoj traci, koji omogućuju stvaranje strukture stabla. Karakteristike artikala moraju biti specificirane u tabu *Aktivnosti*.  
 
 Sada navodimo posebne kartice hijerarhijske ponude.
 
 ### 3.b.1 Aktivnosti 
 
-U ovoj kartici potrebno je unijeti karakteristike artikala u mreži artikala. Polja koja su prisutna su:
+U ovoj kartici potrebno je unijeti karakteristike artikala u tablici artikala. Polja koja su prisutna su:
 - **Broj stavke/Nivo**: sadrži broj stavke i WBS te se postavlja automatski, iako ga je moguće slobodno mijenjati.   
 - **Vrsta čvora**: označava je li redak **Root Node**(glavni čvor), **Activity Node** (čvor vezan uz aktivnosti) ili **Work Package Node** (završni čvor projekta, jedini koji može sadržavati šifrirane artikle).         
 - **Tip linije**: označava tip artikla: Kodificirani, Nekodificirani, Troškovi ili Napomene (posljednje je zadano).            
@@ -117,7 +117,7 @@ U ovoj kartici potrebno je unijeti karakteristike artikala u mreži artikala. Po
 - **Ažuriraj cijenu iz prototipa**: ovaj flag, ako je postavljen, mijenja polje *Cijena* unoseći isti iznos iz kolone *Prodajna cijena* povezanog prototipa.    
 - **Isključi resurse u narudžbi kupca**: ovaj flag osigurava da resursi odabrane stavke artikla ne budu navedeni u narudžbi kupca koja je stvorena konverzijom ponude.  
 - **Isključi materijale u narudžbi kupca**: ovaj flag osigurava da materijali odabrane stavke artikla ne budu navedeni u narudžbi kupca koja je stvorena konverzijom ponude.  
-- **Popusti**: u ovoj mreži navedeni su predviđeni popusti za kupca i moguće je dodati nove.  
+- **Popusti**: u ovoj tablici navedeni su predviđeni popusti za kupca i moguće je dodati nove.  
 - **Prihodi od materijala/Prihodi od resursa**: u ovim poljima navedene su kolone *Prihod* iz kartica Resursi i Materijali; na taj način je moguće izravno iz ovog taba razumjeti utjecaj iznosa na ukupnu cijenu.  
 - **PDV**: označava PDV koji se treba primijeniti.
 - **Promet prodaje**: označava [Promet prodaje](/docs/configurations/tables/sales/sales-turnover) artikla.                

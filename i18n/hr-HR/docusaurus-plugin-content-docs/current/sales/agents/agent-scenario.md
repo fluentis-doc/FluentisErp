@@ -41,7 +41,7 @@ Ako ne odaberemo nikakav raspon popusta, pretraživanje će proizvesti podatke s
 
 Na temelju raspona popusta pojavit će se dodatni specifični filtar (u padajućem izborniku), uvijek u zaglavlju.
 
-U ovom trenutku, ako bismo, na primjer, postavili raspon popusta na kategoriju robe i naravno imali naše kategorije u sustavu (npr. vijčana roba, alati itd.), za svaku od ovih kategorija prikazanih u lijevoj mreži našeg obrasca, mogli bismo definirati, na desnoj ploči, provizijske razrede.
+U ovom trenutku, ako bismo, na primjer, postavili raspon popusta na kategoriju robe i naravno imali naše kategorije u sustavu (npr. vijčana roba, alati itd.), za svaku od ovih kategorija prikazanih u lijevoj tablici našeg obrasca, mogli bismo definirati, na desnoj ploči, provizijske razrede.
 
 Postupak započinje unosom koda i opisa, na primjer, raspon od nula popusta do 10% možemo kodirati kao 010, a u opisu slobodno definirati "od 0 do 10%". U ovom trenutku u dva sljedeća polja definiramo dvije postotne vrijednosti raspona, u prvom 0, a u drugom 10.
 
@@ -144,7 +144,7 @@ Rasponi filtra prisutni u samoj proceduri odnose se na datume narudžbi/otpremni
 To je potrebno jer dok za dokumente ne postoji način da se dodaju novi ili izmjene u već obrađenim razdobljima, situacija je drugačija za uplate: ništa ne sprječava da se kreira uplata s datumom registracije u već zatvorenom razdoblju u obračunu provizija agenata (možda zato što banke nisu usklađene ili je došlo do greške u staroj registraciji), stoga bi se podatak "izgubio" u sljedećim izračunima.
 :::
 
-Budući da je u lijevom dijelu mreže za odabir agenata vidljiv kriterij dospijeća (informativno), u slučaju potrebe za obračunom provizija u odnosu na određeno referentno razdoblje izdanih dokumenata, uz primjenu kriterija različitih od ostvarenog plaćanja (vidi napomenu iznad), moguće je koristiti filtre po datumima dokumenata koji se nalaze u desnom dijelu obrasca.  
+Budući da je u lijevom dijelu tablice za odabir agenata vidljiv kriterij dospijeća (informativno), u slučaju potrebe za obračunom provizija u odnosu na određeno referentno razdoblje izdanih dokumenata, uz primjenu kriterija različitih od ostvarenog plaćanja (vidi napomenu iznad), moguće je koristiti filtre po datumima dokumenata koji se nalaze u desnom dijelu obrasca.  
 
 Nakon odabira agenata, uključujući i grupni odabir u skladu s mogućim različitim kriterijima dospijeća i time potrebama filtriranja dokumenata, potrebno je u donjem desnom dijelu unijeti opis obračuna. Datum se predlaže kao današnji i nema utjecaja na filtriranje podataka; on isključivo označava datum obrade obračuna. Na kraju je potrebno ispuniti mjesec i godinu na koje se obračun odnosi, u svrhu izračuna minimalne i maksimalne osnovice za doprinos Enasarco.
 

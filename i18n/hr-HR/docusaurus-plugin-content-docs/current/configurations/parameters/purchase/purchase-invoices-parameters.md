@@ -25,7 +25,7 @@ Prozor se sastoji od gumba i triju kartica: *Općenito*, *Ulaz* i *Analitika*.
 
 **Dopusti popuste za besplatne artikle**: ako je opcija omogućena, dopušta unos popusta na retke s besplatnim artiklima.
 
-**Upotreba dobavljačeva artikla**: ako je opcija omogućena, u mreži artikala dokumenta prikazuje se i polje za unos šifre artikla dobavljača. Ako opcija nije omogućena, ovo polje neće biti vidljivo.
+**Upotreba dobavljačeva artikla**: ako je opcija omogućena, u tablici artikala dokumenta prikazuje se i polje za unos šifre artikla dobavljača. Ako opcija nije omogućena, ovo polje neće biti vidljivo.
 
 **Provjera artikala pri kraju zaliha**: ako je opcija omogućena, sustav provjerava raspoloživost artikala unesenih u račun i upozorava ako je neki artikl pri kraju zaliha, odnosno ako je u [šifarniku artikla](/docs/erp-home/registers/items/create-new-item) omogućena opcija *Pri kraju zaliha*.
 

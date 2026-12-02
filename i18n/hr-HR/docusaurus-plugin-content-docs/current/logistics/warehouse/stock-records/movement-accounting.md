@@ -9,7 +9,7 @@ Obrazac **Knjiženje promjena** koristi se u lokalizacijama za Rumunjsku i Hrvat
 
 Postupak se pokreće putem izbornika **Logistika > Zapisi > Knjiženje promjena**.
 
-Ovaj obrazac omogućuje knjiženje skladišnih evidencija u glavnu knjigu. Prozor se sastoji od dvije kartice: **Knjiženje glavne knjige** i **Zapis glavne knjige**, pri čemu obje sadrže područje za filtriranje i mrežu rezultata.
+Ovaj obrazac omogućuje knjiženje skladišnih evidencija u glavnu knjigu. Prozor se sastoji od dvije kartice: **Knjiženje glavne knjige** i **Zapis glavne knjige**, pri čemu obje sadrže područje za filtriranje i tablicu rezultata.
 
 ## **Računovodstvena knjiženja**
 

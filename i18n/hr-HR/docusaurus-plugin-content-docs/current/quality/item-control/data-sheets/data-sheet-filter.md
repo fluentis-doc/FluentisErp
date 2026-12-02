@@ -14,7 +14,7 @@ Filtriranje podataka omogućuje unos novih *Tehničkih uputstava* ili pretraživ
 
 ### ![](/img/neutral/common/search.png) Pretraga tehničkih uputstva
 
-Forma se sastoji od područja za filtriranje i područja za rezultate. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na gumb **Traži** kako bi se rezultati prikazali unutar mreže rezultata.   
+Forma se sastoji od područja za filtriranje i područja za rezultate. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na gumb **Traži** kako bi se rezultati prikazali unutar tablice rezultata.   
 
 ### ![](/img/neutral/common/new.png) Unos tehničkih uputstva
 

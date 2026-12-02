@@ -20,9 +20,9 @@ Tabela omogućava definisanje strukture poslovnih centara na više nivoa, kao i 
 **Brisanje veze CDC-a**: omogućava brisanje podnivoa centra troška.
 
 :::tip Način unosa novih centara
-Stablo strukture za organizaciju centara i detalji pojedinačnih centara prikazuju se u centralnoj mreži obrasca, ali se novi centri unose popunjavanjem polja u donjem delu obrasca.
+Stablo strukture za organizaciju centara i detalji pojedinačnih centara prikazuju se u centralnoj tabeli obrasca, ali se novi centri unose popunjavanjem polja u donjem delu obrasca.
 
-**PAŽNJA:** neka polja mogu se menjati i direktno u redu gornje mreže nakon unosa novog centra (npr. polje *Pokretač troška*).
+**PAŽNJA:** neka polja mogu se menjati i direktno u redu gornje tabele nakon unosa novog centra (npr. polje *Pokretač troška*).
 :::
 
 ## Opšta podešavanja
@@ -92,7 +92,7 @@ Na slikama je prikazan primer posebnog modela pod nazivom „Pregled kontrole tr
   - *07 Isključujući izabrane podkonte*
   - *08 Isključujući izabrane konte*.
 
-  Na primer, izborom šifre 02 „Ukupno duguje” sabiraju se samo dugovne stavke centara navedenih u donjoj levoj mreži. Šifra 03 odnosi se na potražnu stranu, a šifra 04 na marže, odnosno razliku između dugovne i potražne strane. Sledeće mogućnosti omogućavaju i korišćenje desne mreže za odgovarajuće filtriranje podataka centara.
+  Na primer, izborom šifre 02 „Ukupno duguje” sabiraju se samo dugovne stavke centara navedenih u donjoj levoj tabeli. Šifra 03 odnosi se na potražnu stranu, a šifra 04 na marže, odnosno razliku između dugovne i potražne strane. Sledeće mogućnosti omogućavaju i korišćenje desne tabele za odgovarajuće filtriranje podataka centara.
 
 - [**MERNA JEDINICA 1**](/docs/controlling/controlling-parametrization/controlling-specific-settings/measure-units), [**MERNA JEDINICA 2**], **FIKSNI DEO** i **VARIJABILNI DEO**. Reč je o četiri polja povezana sa obračunom prema količini, u kojima se određuje merna jedinica na osnovu koje se preuzima ukupna količina koja se koristi kao imenilac fizičkog pokazatelja. Moguće je navesti dve merne jedinice (MJ1 i MJ2) za obračun dvostrukog pokazatelja, dok se za fiksni i varijabilni deo prvog ili drugog pokazatelja koristi ista merna jedinica.
 

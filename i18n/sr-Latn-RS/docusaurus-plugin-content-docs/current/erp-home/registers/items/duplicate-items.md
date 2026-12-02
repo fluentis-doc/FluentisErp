@@ -23,7 +23,7 @@ Pomoću ovih filtera moguće je prikazati:
 
 Otvaranjem proširenih sekcija **Napredna pretraga** i **Lotovi i serijski brojevi** moguće je dodatno filtrirati prema statusu artikla (fiktivan, arhiviran/nearhiviran, u povlačenju/nedostatku) ili prema načinu upravljanja artiklom (upravljanje lotovima, serijskim brojevima, RFID ili jedinstvenim RFID-om).
 
-Nakon definisanja željenih filtera, klikom na dugme **Traži** na ribbon traci sistem pronalazi artikle koji odgovaraju odabranim kriterijumima i prikazuje ih u mreži rezultata.
+Nakon definisanja željenih filtera, klikom na dugme **Traži** na ribbon traci sistem pronalazi artikle koji odgovaraju odabranim kriterijumima i prikazuje ih u tabeli rezultata.
 
 ### Posebna dugmad
 
@@ -36,11 +36,11 @@ U nastavku su opisani koraci potrebni za dupliciranje artikla.
 
 ### Artikal za dupliranje
 
-Ova kartica sadrži mrežu rezultata u kojoj se prikazuje artikal ili lista artikala koji odgovaraju prethodno definisanim kriterijumima pretrage.
+Ova kartica sadrži tabelu rezultata u kojoj se prikazuje artikal ili lista artikala koji odgovaraju prethodno definisanim kriterijumima pretrage.
 Nakon što se odabere roditeljski artikal koji će služiti kao osnova za dupliranje, u donjem dijelu automatski se popunjavaju određeni podaci: **Preduzeće**, **Odjeljenje**, **Klasa artikla** i **Broj prototipova**.
 Sve navedene podatke moguće je naknadno ručno izmijeniti putem padajućih menija ili unosom nove vrijednosti u polje **Broj prototipova**.
 **Šifra artikla** generiše se prema pravilima definisanim za odabranu klasu artikla u tabeli **Klase artikala**.
-Odabirom klase artikla, u mreži sa desne strane prikazuju se informacije o načinu generisanja šifre za artikle te klase. U prikazanom primjeru šifra se sastoji od:
+Odabirom klase artikla, u tabeli sa desne strane prikazuju se informacije o načinu generisanja šifre za artikle te klase. U prikazanom primjeru šifra se sastoji od:
 - jednog *Extra Data* polja koje predstavlja državu (vrijednost se koristi i u šifri i u opisu);
 - drugog *Extra Data* polja koje predstavlja boju (vrijednost se takođe koristi i u šifri i u opisu);
 - dodatnog *Extra Data* polja koje ponovo predstavlja državu;

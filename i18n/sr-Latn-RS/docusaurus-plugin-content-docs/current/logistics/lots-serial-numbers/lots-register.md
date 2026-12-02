@@ -28,7 +28,7 @@ U ovoj se sekciji prikazuju glavni podaci o lotu, pri čemu je neke od njih mogu
 
 - **Artikal**: klasa, šifra i opis artikla na koji se lot odnosi. Reč je o artiklu sa aktiviranom oznakom *Upravljanje lotovima* u *šifarniku artikla* > kartica *Lotovi/SN*. U suprotnom ne bi bilo moguće izvršiti ulaz lota za taj artikal.
 - **Varijanta**: šifra i opis varijante artikla na koji se lot odnosi, ako postoji.
-- **Lot**: u ovom se polju prikazuje šifra lota. Polje korisnik može uređivati, iako se tokom postupaka ulaza može automatski generisati na osnovu pravila definisanih u *Tipu šifre lota* povezanom sa artiklom. Najpre se unose šifra i opis *tipa šifre lota*, red se čuva, a zatim se određuju parametri koji će se koristiti za sastavljanje upravo kreiranog *tipa šifre lota*. Za svaki korišćeni parametar moguće je odrediti broj znakova od kojih se sastoji i, prema potrebi, znak za popunjavanje. Na primer, ako se za parametar *Redni broj* kao znak za popunjavanje postavi `0`, a dužina na `5`, kreiraće se lotovi sa brojevima 00000, zatim 00001, 00002 i tako dalje. *Tip šifre lota* zatim je potrebno povezati sa šifarnikom artikla u odgovarajućem polju na kartici *Lotovi/Serijski brojevi*. Na taj način će se u postupcima koji automatski kreiraju šifru lota za predmetni artikal lot generisati prema pravilima definisanim u *tipu šifre lota* povezanom sa artiklom. Polje je alfanumeričko i može sadržati najviše 50 znakova. Ne predstavlja identifikator lota jer je isti lot moguće primiti više puta u različitim trenucima. U tom će se slučaju u mreži forme *Pretraživanje lotova* prikazati više redova sa istom *Šifrom lota*.
+- **Lot**: u ovom se polju prikazuje šifra lota. Polje korisnik može uređivati, iako se tokom postupaka ulaza može automatski generisati na osnovu pravila definisanih u *Tipu šifre lota* povezanom sa artiklom. Najpre se unose šifra i opis *tipa šifre lota*, red se čuva, a zatim se određuju parametri koji će se koristiti za sastavljanje upravo kreiranog *tipa šifre lota*. Za svaki korišćeni parametar moguće je odrediti broj znakova od kojih se sastoji i, prema potrebi, znak za popunjavanje. Na primer, ako se za parametar *Redni broj* kao znak za popunjavanje postavi `0`, a dužina na `5`, kreiraće se lotovi sa brojevima 00000, zatim 00001, 00002 i tako dalje. *Tip šifre lota* zatim je potrebno povezati sa šifarnikom artikla u odgovarajućem polju na kartici *Lotovi/Serijski brojevi*. Na taj način će se u postupcima koji automatski kreiraju šifru lota za predmetni artikal lot generisati prema pravilima definisanim u *tipu šifre lota* povezanom sa artiklom. Polje je alfanumeričko i može sadržati najviše 50 znakova. Ne predstavlja identifikator lota jer je isti lot moguće primiti više puta u različitim trenucima. U tom će se slučaju u tabeli forme *Pretraživanje lotova* prikazati više redova sa istom *Šifrom lota*.
 - **Dobavljač**: konto/podkonto/opis dobavljača.
 - **Proizvođač**: skraćeni naziv/naziv preduzeća proizvođača.
 - **Šifra dobavljača**: šifra *Lota dobavljača*, odnosno najčešće naziv koji dobavljač dodeljuje lotu. Polje korisnik može uređivati i ne može se automatski generisati tokom postupaka ulaza. Može sadržati najviše 50 znakova i može biti jednako i za različite lotove različitih artikala.
@@ -66,10 +66,10 @@ U ovoj se sekciji prikazuju osnovni podaci o dokumentima na osnovu kojih je izvr
 
 ### Ostali ulazni dokumenti
 
-U ovoj se sekciji prikazuju osnovni podaci o ostalim dokumentima u kojima je lot eventualno korišćen, povezano sa dokumentom odabranim u gornjoj mreži.  
+U ovoj se sekciji prikazuju osnovni podaci o ostalim dokumentima u kojima je lot eventualno korišćen, povezano sa dokumentom odabranim u gornjoj tabeli.  
 Redovi se prikazuju kada je kretanje lota nasleđeno iz drugog dokumenta, odnosno kada se više dokumenata odnosi na iste redove kretanja lota.  
 Na primer, kretanja lota iz prijemnica mogu se naslediti u ulaznim računima.  
-U prvoj se mreži prikazuju glavni (izvorni) redovi kretanja lota koji potiču iz dokumenata, dok se u drugoj mreži prikazuju redovi kretanja lota iz dokumenata koji proizlaze iz reda odabranog u gornjoj mreži, odnosno nasleđeni redovi.
+U prvoj se tabeli prikazuju glavni (izvorni) redovi kretanja lota koji potiču iz dokumenata, dok se u drugoj tabeli prikazuju redovi kretanja lota iz dokumenata koji proizlaze iz reda odabranog u gornjoj tabeli, odnosno nasleđeni redovi.
 
 ### Izlaz
 
@@ -91,12 +91,12 @@ U ovoj se sekciji hronološkim redosledom prikazuju osnovni podaci o svim dokume
 
 ### Ostali izlazni dokumenti
 
-U ovoj se sekciji prikazuju osnovni podaci o ostalim dokumentima u kojima je lot eventualno korišćen, povezano sa dokumentom odabranim u gornjoj mreži.  
+U ovoj se sekciji prikazuju osnovni podaci o ostalim dokumentima u kojima je lot eventualno korišćen, povezano sa dokumentom odabranim u gornjoj tabeli.  
 Redovi se prikazuju kada je kretanje lota nasleđeno iz drugog dokumenta, odnosno kada se više dokumenata odnosi na iste redove kretanja lota.  
 Na primer, kretanja lotova materijala iz proizvodnog naloga mogu se naslediti u materijalima prijavljenih artikala, dok se kretanja lotova iz narudžbine kupca mogu naslediti u planu utovara, izlaznim otpremnicama ili izlaznim računima.  
-U prvoj se mreži prikazuju glavni (izvorni) redovi kretanja lota koji potiču iz dokumenata, dok se u drugoj mreži prikazuju redovi kretanja lota iz dokumenata koji proizlaze iz reda odabranog u gornjoj mreži, odnosno nasleđeni redovi.
+U prvoj se tabeli prikazuju glavni (izvorni) redovi kretanja lota koji potiču iz dokumenata, dok se u drugoj tabeli prikazuju redovi kretanja lota iz dokumenata koji proizlaze iz reda odabranog u gornjoj tabeli, odnosno nasleđeni redovi.
 
-**Tip dokumenta**: tip dokumenta u kojem se lot nalazi, povezano sa dokumentom odabranim u gornjoj mreži. To može biti izlazna otpremnica, izlazni račun, lista za izdavanje, otpremnica za spoljnu obradu ili povrat iz spoljne obrade.
+**Tip dokumenta**: tip dokumenta u kojem se lot nalazi, povezano sa dokumentom odabranim u gornjoj tabeli. To može biti izlazna otpremnica, izlazni račun, lista za izdavanje, otpremnica za spoljnu obradu ili povrat iz spoljne obrade.
 
 *Dvostrukim klikom na red dokumenta moguće je, u zavisnosti od prava korisnika, otvoriti povezani dokument samo za pregled.*
 

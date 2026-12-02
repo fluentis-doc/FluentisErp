@@ -152,7 +152,7 @@ Takođe treba imati u vidu da postoje i druga mesta na kojima se definišu centr
 
 ### Tabela automatskih podkonta (kartica Ostalo)
 
-U ovoj mreži moguće je definisati, za svaki podkonto koji će biti korišćen u računovodstvenom knjiženju unetom putem računovodstvenog šablona sa pridruženim drugim automatskim šablonom, specifičan podkonto koji će se koristiti u knjiženju povezanom sa tim drugim automatskim šablonom.
+U ovoj tabeli moguće je definisati, za svaki podkonto koji će biti korišćen u računovodstvenom knjiženju unetom putem računovodstvenog šablona sa pridruženim drugim automatskim šablonom, specifičan podkonto koji će se koristiti u knjiženju povezanom sa tim drugim automatskim šablonom.
 
 Na taj način moguće je dinamički menjati podkonta koja koristi drugi šablon, u zavisnosti od podkonta koji zamenjuje generički konto (obično definisan u šablonu glavnog knjiženja) u trenutku kreiranja računovodstvenog knjiženja putem programskih automatizama.
 

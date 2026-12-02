@@ -15,7 +15,7 @@ Na ovoj kartici korisnik ima mogućnost unosa filtera kako bi pronašao otpremni
 
 *Posebna dugmad*:
 
-> **Kreiraj račune iz otpremnice**: omogućava valorizaciju odabranih otpremnica u mreži, na osnovu parametara unetih na sledećoj kartici *Parametri*.  
+> **Kreiraj račune iz otpremnice**: omogućava valorizaciju odabranih otpremnica u tabeli, na osnovu parametara unetih na sledećoj kartici *Parametri*.  
 > **Otvori otpremnicu**: omogućava pregled i izmenu odabrane otpremnice.
 
 ### Parametri
@@ -60,7 +60,7 @@ Nakon odabira otpremnica (sa kartice *Valorizacija*) i podešavanja parametara, 
 
 Kao poslednja kartica dostupna je kartica za povrat, koja se može koristiti za filtriranje, pregled i poništavanje izvršenih operacija.
 
-Podaci u donjim prikazima, **Računi** i **Otpremnice**, odgovaraju odabranoj valorizaciji u gornjem prikazu (nakon filtriranja podataka). Pored toga, u ove dve mreže moguće je pregledati račun i pripadajuću otpremnicu dvostrukim klikom na odabrani red.
+Podaci u donjim prikazima, **Računi** i **Otpremnice**, odgovaraju odabranoj valorizaciji u gornjem prikazu (nakon filtriranja podataka). Pored toga, u ove dve tabele moguće je pregledati račun i pripadajuću otpremnicu dvostrukim klikom na odabrani red.
 
 *Posebna dugmad*:
 

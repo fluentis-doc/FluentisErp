@@ -24,7 +24,7 @@ Za novi zapis potrebno je unijeti najmanje obavezna polja koja zahtijeva program
 
 **Dupliciranje Kategorije dokumenata vanjskog podrijetla**
 
-Za dupliciranje postojeće *Kategorije dokumenta* u novu *Kategoriju dokumenta* potrebno je u mreži označiti *Kategoriju dokumenta* koju želite duplicirati i pritisnuti tipku **Dupliciraj**.   
+Za dupliciranje postojeće *Kategorije dokumenta* u novu *Kategoriju dokumenta* potrebno je u tablici označiti *Kategoriju dokumenta* koju želite duplicirati i pritisnuti tipku **Dupliciraj**.   
 Prikazat će se zahtjev za unos **Koda** i **Opisa** nove *Kategorije dokumenta* (oba podatka su obavezna).    
 Zatim pritisnite tipku **OK** za potvrdu ili **Otkaži** ako želite prekinuti postupak dupliciranja.
 

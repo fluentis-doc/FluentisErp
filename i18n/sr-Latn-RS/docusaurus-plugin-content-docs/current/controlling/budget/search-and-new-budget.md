@@ -44,7 +44,7 @@ Opcije za pretragu i unos novog **Konsolidovanog budžeta** omogućavaju kreiran
 
 3. Upravljati donjim tabelama u skladu sa odabranom vrstom podbudžeta.
 
-   Mreža u donjem levom delu sadrži detaljne vrednosti povezane sa odabranim podbudžetom. Dostupna polja zavise od vrste podbudžeta, pri čemu su zajednička polja *dugovanje*, *potraživanje*, *fiksni iznos* i *varijabilni iznos*. Procentualna valorizacija fiksnog i varijabilnog iznosa može se unapred definisati u kontnom planu, popunjavanjem polja *varijabilnost* na nivou podkonta ili kroz tabelu varijabilnosti podkonta po centru troška.
+   Tabela u donjem levom delu sadrži detaljne vrednosti povezane sa odabranim podbudžetom. Dostupna polja zavise od vrste podbudžeta, pri čemu su zajednička polja *dugovanje*, *potraživanje*, *fiksni iznos* i *varijabilni iznos*. Procentualna valorizacija fiksnog i varijabilnog iznosa može se unapred definisati u kontnom planu, popunjavanjem polja *varijabilnost* na nivou podkonta ili kroz tabelu varijabilnosti podkonta po centru troška.
 
 :::note Primer
 Ako je podbudžet definisan po podkontima, prikazuje se lista podkonta. Ako je definisan po centrima troška, prikazuju se podkonto i centar troška. Ako je definisan po centrima prihoda, prikazuju se podkonto i centar prihoda. Ako je definisan po modelima reklasifikacije, moguće je birati čvorove povezanog modela.
@@ -52,7 +52,7 @@ Ako je podbudžet definisan po podkontima, prikazuje se lista podkonta. Ako je d
 
 Nakon početka unosa detalja podbudžeta više nije moguće menjati povezani red u gornjoj tabeli.
 
-Mreža **desno** omogućava unos podataka po periodima. Kod ručnog unosa trenutno ne postoji automatska valorizacija niti provera usklađenosti između podataka unetih u levu i desnu tabelu.
+Tabela **desno** omogućava unos podataka po periodima. Kod ručnog unosa trenutno ne postoji automatska valorizacija niti provera usklađenosti između podataka unetih u levu i desnu tabelu.
 
 ### Procedure automatskog popunjavanja podbudžeta
 

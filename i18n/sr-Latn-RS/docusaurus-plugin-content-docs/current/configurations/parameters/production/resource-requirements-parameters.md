@@ -38,7 +38,7 @@ U ovom odeljku korisnik može da podesi vrstu zahteva za nabavku i vrstu naloga 
 
 ## Skladišta za planiranje naloga
 
-Mreža prikazuje spisak skladišta na kojima se mora proveravati raspoloživost. Taj spisak podešava se u obrascu *Izračunavanje raspoloživosti*, koji se nalazi među pomoćnim funkcijama poslovnog sistema.
+Tablica prikazuje spisak skladišta na kojima se mora proveravati raspoloživost. Taj spisak podešava se u obrascu *Izračunavanje raspoloživosti*, koji se nalazi među pomoćnim funkcijama poslovnog sistema.
 
 ## Parametri Gantta
 
@@ -52,8 +52,8 @@ U trenutnoj verziji proizvoda ova funkcionalnost može se aktivirati samo u post
 
 Moguće je aktivirati kontrolu izvodljivosti:
 
-- **Uzmi u obzir materijale**: omogućava dugme *Detalji izvodljivosti materijala* i polje *Izvodljivost materijala* u mreži aktivnih postupaka unutar okvira **Izračunavanje izvodljivosti primeniti u**.
-- **Uzmi u obzir prethodne faze**: omogućava dugme *Detalji izvodljivosti faza* i polje *Izvodljivost faza* u mreži aktivnih postupaka unutar okvira **Izračunavanje izvodljivosti primeniti u**.
+- **Uzmi u obzir materijale**: omogućava dugme *Detalji izvodljivosti materijala* i polje *Izvodljivost materijala* u tablici aktivnih postupaka unutar okvira **Izračunavanje izvodljivosti primeniti u**.
+- **Uzmi u obzir prethodne faze**: omogućava dugme *Detalji izvodljivosti faza* i polje *Izvodljivost faza* u tablici aktivnih postupaka unutar okvira **Izračunavanje izvodljivosti primeniti u**.
 
 ## Izračunavanje izvodljivosti primeniti u
 

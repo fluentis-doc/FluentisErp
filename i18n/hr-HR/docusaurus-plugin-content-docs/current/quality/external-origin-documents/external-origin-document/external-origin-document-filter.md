@@ -9,7 +9,7 @@ Filtar podataka omogućuje unos novih *Dokumenata vanjskog podrijetla* ili pretr
 
 ### ![](/img/neutral/common/search.png) Pretraga dokumenata vanjskog podrijetla
 
-Forma se sastoji od područja filtra i područja rezultata. Nakon što su postavljeni svi željeni filteri, dovoljno je kliknuti na gumb **Pretraži** kako bi se rezultati prikazali unutar rezultirajuće mreže.
+Forma se sastoji od područja filtra i područja rezultata. Nakon što su postavljeni svi željeni filteri, dovoljno je kliknuti na gumb **Pretraži** kako bi se rezultati prikazali unutar rezultirajuće tablice.
 
 ### ![](/img/neutral/common/new.png) Unos dokumenata vanjskog podrijetla  
 

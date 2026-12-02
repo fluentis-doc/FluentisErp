@@ -133,7 +133,7 @@ U slučaju da se Fast Start ne pokrene, potrebno je ručno popuniti sljedeće ta
      * Decimale, savjetuje se podešavanje na 2 mjesta
      * Euro - označiti samo za EUR
 
-    4. Opcionalna donja mreža, ali korisna za automatizaciju evidentiranja razlika u tečaju postavljanjem odgovarajućih knjigovodstvenih konta. 
+    4. Opcionalna donja tablica, ali korisna za automatizaciju evidentiranja razlika u tečaju postavljanjem odgovarajućih knjigovodstvenih konta. 
 
 
 </details>
@@ -177,7 +177,7 @@ U slučaju da se Fast Start ne pokrene, potrebno je ručno popuniti sljedeće ta
 
 Provjeriti prisutnost podataka u polju **Kod Javna uprave** za izradu elektroničkog računa.
 
-Paziti na povezivanje s tipovima efekata (donja desna mreža), inače neće pronaći zapise prilikom izrade efekata.
+Paziti na povezivanje s tipovima efekata (donja desna tablica), inače neće pronaći zapise prilikom izrade efekata.
 
 </details>
 
@@ -260,9 +260,9 @@ Paziti na povezivanje s tipovima efekata (donja desna mreža), inače neće pron
  
  ## Potrebno za računovodstvo i ispis bilance
 
-  1. Osigurati u mreži grupa barem 4 vrste Aktiva, Pasiva, Troškova i Prihoda.
+  1. Osigurati u tablici grupa barem 4 vrste Aktiva, Pasiva, Troškova i Prihoda.
   2. Planirati podgrupe (broj podrazina nije ograničen) i ispuniti polje Priroda grupe.
-  3. Definirati u donjoj mreži, za svaku grupu posljednje razine detalja, konta / podkonta. PAŽNJA: Za svaku grupu mora postojati barem jedan konto gdje će se zatim unijeti njezina podkonta.
+  3. Definirati u donjoj tablici, za svaku grupu posljednje razine detalja, konta / podkonta. PAŽNJA: Za svaku grupu mora postojati barem jedan konto gdje će se zatim unijeti njezina podkonta.
   4. NE unosi konta šifarnika (Kupci, Dobavljači, Agenti i BANKE) ovdje, već samo putem KONTAKATA.
   5. Osigurati sva potrebna konta (Bilanca stanja na kraju i početku godine, Račun dobiti i gubitka na kraju godine, Dobitak i gubitak prethodne godine, Rokovi i akontacije - s posebnim vrstama konta).
   6. Po želji, stvoriti grupu konta za upravljanje izvanbilančnim zapisa

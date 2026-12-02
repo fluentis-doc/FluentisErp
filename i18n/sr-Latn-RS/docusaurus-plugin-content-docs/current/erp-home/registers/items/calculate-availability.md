@@ -15,12 +15,12 @@ Prozor za obračun raspoloživosti otvara se putem menija **Početna > Artikli >
 
 Putem ove forme definišu se skladišta za koja se želi obračunavati raspoloživost, a koja će se zatim koristiti u formi [Analiza raspoloživosti](/docs/erp-home/registers/items/availability-analysis).
 
-Forma se sastoji od mreže u koju se unose **Skladište** i njegov **Naziv** za sva skladišta koja treba uključiti u obračun raspoloživosti. Dodavanjem ili uklanjanjem skladišta iz ove mreže, ono će automatski biti dodato ili uklonjeno i iz mreže skladišta u formi *Analiza raspoloživosti*.
+Forma se sastoji od tabele u koju se unose **Skladište** i njegov **Naziv** za sva skladišta koja treba uključiti u obračun raspoloživosti. Dodavanjem ili uklanjanjem skladišta iz ove tabele, ono će automatski biti dodato ili uklonjeno i iz tabele skladišta u formi *Analiza raspoloživosti*.
 
 U desnom delu moguće je definisati način obračuna **Fizičke raspoloživosti** i **Logičke raspoloživosti** za: kooperaciju, nabavku, prodaju, planiranu proizvodnju, oslobođenu proizvodnju i skladište. Moguće je odabrati jednu, više ili sve ponuđene opcije, pri čemu izbori za fizičku i logičku raspoloživost mogu biti različiti.
 
 Takođe je moguće definisati period koji sistem treba da uzme u obzir za obračun raspoloživosti unosom **Broja dana** od današnjeg datuma (odnosno datuma pokretanja analize raspoloživosti) do kojeg sistem treba da proverava raspoloživost u dokumentima.
 
-Trenutno se ovi parametri više ne koriste jer su njihove funkcionalnosti premeštene u formu **Analiza raspoloživosti**. Jedini deo koji je i dalje aktivan jeste mreža **Skladišta**.
+Trenutno se ovi parametri više ne koriste jer su njihove funkcionalnosti premeštene u formu **Analiza raspoloživosti**. Jedini deo koji je i dalje aktivan jeste tabela **Skladišta**.
 
 Nakon definisanja parametara moguće je pokrenuti [Analizu raspoloživosti](/docs/erp-home/registers/items/availability-analysis) putem izveštaja **Analiza raspoloživosti**.

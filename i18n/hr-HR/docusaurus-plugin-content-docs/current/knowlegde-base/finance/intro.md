@@ -53,7 +53,7 @@ Potvrđujem da se u filtrima, kada se navodi *od datuma razdoblja* i *do datuma 
 
 Što se tiče razdoblja nastanka troška ili prihoda, ispis kartice konta i općenito sustav nisu predviđeni za rad na taj način. Ispravniji je postupak izračunati zaključivanje konta za određeno razdoblje (**privremeno zaključavanje**) i izvršiti pripadajuća korektivna i dopunska knjiženja.
 
-Alternativno se može koristiti forma **Pregled konta**, u kojoj je putem *Object Navigatora* moguće dodati svojstva `FromAccrualDate` i `ToAccrualDate`, koja predstavljaju početni i završni datum razdoblja nastanka troška ili prihoda, te upotrijebiti filtar u prvom retku mreže detalja.
+Alternativno se može koristiti forma **Pregled konta**, u kojoj je putem *Object Navigatora* moguće dodati svojstva `FromAccrualDate` i `ToAccrualDate`, koja predstavljaju početni i završni datum razdoblja nastanka troška ili prihoda, te upotrijebiti filtar u prvom retku tablice detalja.
 
 Druga je mogućnost prilagoditi izvještaj i formu za njegovo pokretanje dodavanjem potrebnih filtara, polja i ostalih elemenata.
 
@@ -130,9 +130,9 @@ Razlog je taj što je u predlošcima obično aktivirana opcija koja predlaže br
 2. U tablici **Prodaja > Vrste računa** potrebno je provjeriti postoji li odgovarajuća vrsta te je, ako je potrebno, dodati. Polja **Kod** i **Opis** mogu se proizvoljno definirati, primjerice *Pojednostavljeno knjižno odobrenje za povrat PDV-a* ili *Knjižno odobrenje samo za PDV*. U polju **Priroda računa** OBAVEZNO je odabrati stavku ***Knjižno odobrenje samo za PDV***. U polju **Vrsta dokumenta** potrebno je odabrati vrstu definiranu u točki 1., dok se u polju **Predložak** odabire odgovarajući računovodstveni predložak, koji je potrebno kreirati ili odabrati u tablici **Administracija > Predlošci glavne knjige**, kako bi računovodstveno knjiženje odgovaralo predmetnoj situaciji. Primjerice, može se koristiti predložak namijenjen knjižnim odobrenjima s odgovarajućom shemom knjiženja.
 
 3. Kreirati novi dokument u modulu **Prodaja > Izlazni računi** koristeći vrstu računa kreiranu u točki 2.
-   - Posebna vrsta postavljena u polju **Priroda računa** iz točke 2. omogućuje unos isključivo redaka vrste *Napomena* u mreži **Artikli** dokumenta. U njih je moguće unijeti kratak opis izvršene korekcije, primjerice: „Dokument izdan u skladu s čl. 26., st. 3-bis, D.P.R. br. 633/1972, isključivo radi povrata PDV-a.”
+   - Posebna vrsta postavljena u polju **Priroda računa** iz točke 2. omogućuje unos isključivo redaka vrste *Napomena* u tablici **Artikli** dokumenta. U njih je moguće unijeti kratak opis izvršene korekcije, primjerice: „Dokument izdan u skladu s čl. 26., st. 3-bis, D.P.R. br. 633/1972, isključivo radi povrata PDV-a.”
    - Proširivanjem odjeljka *Vrsta reference* u *Zaglavlju* dokumenta moguće je, osim polja **Vrsta reference**, unijeti i detalje prethodnog računa koji se ispravlja.
-   - Kod ove posebne vrste knjižnog odobrenja vrijednostima se može upravljati isključivo u odjeljku **Sažetak**, odnosno u mreži *Sažetak PDV-a*, gdje se izravno unosi vrijednost u polje **PDV** s negativnim predznakom te odgovarajući kod PDV-a, primjerice 22 %, dok osnovica ostaje 0 jer je riječ o knjižnom odobrenju samo za PDV.
+   - Kod ove posebne vrste knjižnog odobrenja vrijednostima se može upravljati isključivo u odjeljku **Sažetak**, odnosno u tablici *Sažetak PDV-a*, gdje se izravno unosi vrijednost u polje **PDV** s negativnim predznakom te odgovarajući kod PDV-a, primjerice 22 %, dok osnovica ostaje 0 jer je riječ o knjižnom odobrenju samo za PDV.
 
 4. Generirati XML datoteku i poslati e-račun na uobičajeni način, prema uputama iz dokumentacije.
 
@@ -167,7 +167,7 @@ Razlog je taj što je u predlošcima obično aktivirana opcija koja predlaže br
 
 3. Kao što je navedeno u prethodnoj točki, potrebno je ručno izbrisati zapis iz forme **Periodična prijava PDV-a** za razdoblje koje je otključano. U toj se tablici pohranjuju podaci za upravljanje ručnim poljima obračuna, kao što su prijenos PDV kredita, kompenzacija i slično.
 
-4. Potrebno je vratiti brojač stranica i datum posljednjeg ispisa za PDV registar na kojem se ispisuju periodični obračuni, koji u bazi Fast Start obično ima kod `RIE`. U tablici **PDV registri** potrebno je pronaći registar koji se vraća u prethodno stanje, primjerice *RIE*, te za tekuću godinu u donjoj mreži detalja ručno ispraviti polja **Posljednja ispisana stranica** i **Datum posljednjeg ispisa**.
+4. Potrebno je vratiti brojač stranica i datum posljednjeg ispisa za PDV registar na kojem se ispisuju periodični obračuni, koji u bazi Fast Start obično ima kod `RIE`. U tablici **PDV registri** potrebno je pronaći registar koji se vraća u prethodno stanje, primjerice *RIE*, te za tekuću godinu u donjoj tablici detalja ručno ispraviti polja **Posljednja ispisana stranica** i **Datum posljednjeg ispisa**.
 
 5. Ako se periodični obračuni ispisuju kao nastavak redovnog PDV registra, primjerice registra izlaznih ili ulaznih računa, kao i u svim slučajevima kada je potrebno izmijeniti PDV knjiženja za koja su, osim konačnog obračuna, konačno ispisani i PDV registri, u tablici **PDV registri** potrebno je na traci izbornika kliknuti gumb **Poništi konačne ispise**. Prikazat će se skočni prozor u kojem je potrebno odabrati i potvrditi razdoblje te PDV registar koji se želi otključati.
 

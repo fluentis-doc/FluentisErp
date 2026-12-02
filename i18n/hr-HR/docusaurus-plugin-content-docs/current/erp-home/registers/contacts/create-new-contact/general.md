@@ -81,7 +81,7 @@ Ovdje je moguće unijeti alternativne adrese koje ovise o pridruženoj *Vrsti ad
 
 Najčešća namjena ove sekcije jest upravljanje e-mail adresama radi automatizacije slanja dokumenata, najčešće izvještaja i ispisa, putem tijekova (poslovnih procesa sa statusnim prijelazima unutar obrazaca), osobito kod masovnog slanja elektroničke pošte.
 
-*Primjer*: ako se u tablici odabere vrstu adrese „Komercijalno sjedište”, moguće je unijeti jednu ili više kontakt osoba iz prodajnog odjela kojima će se, primjerice, slati potvrde narudžbi putem e-maila. E-mail adresa unosi se u sekciju pored mreže, gdje je moguće evidentirati i telefonski broj kontakta te ostale matične podatke.
+*Primjer*: ako se u tablici odabere vrstu adrese „Komercijalno sjedište”, moguće je unijeti jednu ili više kontakt osoba iz prodajnog odjela kojima će se, primjerice, slati potvrde narudžbi putem e-maila. E-mail adresa unosi se u sekciju pored tablice, gdje je moguće evidentirati i telefonski broj kontakta te ostale matične podatke.
 
 U tom slučaju, prilikom unosa narudžbe, u kartici Sažeci, kada se odabere slanje potvrde narudžbe kupcu, otvorit će se pregled e-mail poruke u kojem će polje primatelja već biti automatski popunjeno podacima unesenima u ovoj sekciji, bez potrebe za ručnim unosom svaki put. Ovisno o vrsti adrese, moguće je definirati kome će se slati računi, narudžbe dobavljačima i drugi dokumenti.
 
@@ -136,13 +136,13 @@ Promjena naziva poslovnog partnera automatski će ažurirati opis povezanih kont
 Zbog toga je vođenje povijesti podataka posebno važno kako bi se osigurala sljedivost dokumenata i ostalih zapisa koji se referiraju na prethodne podatke poslovnog partnera.
 :::
 
-Na lijevoj strani forme nalazi se mreža zapisa u kojoj se evidentira datum promjene. Taj datum koristi se kao referenca za prikaz prethodnih ili novih podataka.
+Na lijevoj strani forme nalazi se tablica zapisa u kojoj se evidentira datum promjene. Taj datum koristi se kao referenca za prikaz prethodnih ili novih podataka.
 Na desnoj strani prikazuju se podaci kontakta koji će se automatski popuniti tijekom postupka arhiviranja povijesti. Nakon toga moguće je izmijeniti aktualne podatke u sekciji **Općenito**.
 
 #### Specifični gumbi
 
 **Arhiviraj podatke šifarnika**  
-Glavni gumb za pokretanje postupka arhiviranja (pohrane) podataka. Nakon pokretanja otvara se prozor u kojem je potrebno unijeti datum promjene (*Datum početka važenja*). Datum će se prikazati u lijevoj mreži, dok će se postojeći podaci kopirati na desnu stranu kako bi se mogli evidentirati i zatim ažurirati.
+Glavni gumb za pokretanje postupka arhiviranja (pohrane) podataka. Nakon pokretanja otvara se prozor u kojem je potrebno unijeti datum promjene (*Datum početka važenja*). Datum će se prikazati u lijevoj tablici, dok će se postojeći podaci kopirati na desnu stranu kako bi se mogli evidentirati i zatim ažurirati.
 
 **Izbriši arhivirano**  
 Briše datum završetka važenja i podatke unesene u desnom dijelu forme.

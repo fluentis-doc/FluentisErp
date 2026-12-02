@@ -52,11 +52,11 @@ Tablica omogućuje unos novih zapisa ili pretraživanje postojećih radi njihovo
 
 **Pretraživanje donošenih odluka**
 
-Forma se sastoji od područja za filtriranje i područja s rezultatima. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Pretraga** kako bi se rezultati prikazali u mreži s rezultatima.
+Forma se sastoji od područja za filtriranje i područja s rezultatima. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Pretraga** kako bi se rezultati prikazali u tabeli s rezultatima.
 
 **Unos donošenih odluka**
 
-Za unos novih *Donošenih odluka* potrebno je kliknuti u mreži na prvi prazan red ili pritisnuti tipku **Novi**.   
+Za unos novih *Donošenih odluka* potrebno je kliknuti u tabeli na prvi prazan red ili pritisnuti tipku **Novi**.   
 Za novi zapis moraju se unijeti barem obavezna polja koja program zahtijeva: **Šifra** i **Opis**.
 
 *Specifična polja*: 

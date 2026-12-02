@@ -5,7 +5,7 @@ sidebar_position: 1
 
 U ovom obrascu definiraju se politike popusta na temelju postavki unesenih u drugim obrascima u grupi **Upravljanje cijenama**. Za svaki red, politike popusta odabiru se prema prioritetu unesenom u tablici [Prioritet dodjele popusta](/docs/sales/price-control/priority).         
 
-U prvoj mreži nalaze se sljedeći stupci:     
+U prvoj tablici nalaze se sljedeći stupci:     
        
 **Konto/podkonto/opis**: sadrži podatke o korisniku politike popusta;        
 **Klasa/Artikl/opis**: sadrži artikl na koji se primjenjuje politika popusta;     

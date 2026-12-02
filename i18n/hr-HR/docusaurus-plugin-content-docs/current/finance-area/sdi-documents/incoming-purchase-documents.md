@@ -102,7 +102,7 @@ Ako je ovo prva faktura koju primate od ovog dobavljača i u njegovom šifarniku
 - **Vrsta prometa nabave**: opcionalno polje koje se može mijenjati i na razini pojedinačne stavke artikla.
 - **Jedinica mjere** koja će se koristiti u slučaju da nije navedena na stavci artikla.  
 - **Artikli**  prisutni na računu: ako je artikl kodificiran, Fluentis će pohraniti taj kod za njegovo prepoznavanje u budućim dokumentima. Ako artikl nije kodificiran, pohranit će se opisi stavki artikla (prvih 200 znakova).  
-- **Stopa PDV-a ili izuzeća**: unutar ove mreže bit će prikazana tablica PDV-a s postotkom koji je primijenio dobavljač ili priroda primijenjenog izuzeća.   
+- **Stopa PDV-a ili izuzeća**: unutar ove tablice bit će prikazana tablica PDV-a s postotkom koji je primijenio dobavljač ili priroda primijenjenog izuzeća.   
 
 Svaka od ovih vrsta podataka omogućava opciju spremanja odabrane postavke, kako bi je mogli ponovo koristiti za fakture koje će se kasnije primiti od istog dobavljača.
 

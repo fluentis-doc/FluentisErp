@@ -118,7 +118,7 @@ U proširivom odjeljku **Cijena** nalaze se:
 
 **Tip raspona**: u slučaju popusta označava cjenovni razred koji se primjenjuje.
 
-**Tablica popusta**: omogućuje konfiguraciju mreže popusta.
+**Tablica popusta**: omogućuje konfiguraciju tablice popusta.
 
 **Trošak materijala / Ukupni trošak**: polja se automatski izračunavaju na temelju podataka unesenih na kartici **Materijali**, ako je omogućena. Polje **Ukupni trošak** predstavlja zbroj vrijednosti **Trošak materijala** i **Trošak resursa**. Predložene vrijednosti korisnik može slobodno izmijeniti.
 
@@ -211,7 +211,7 @@ Ako resurs ima različite troškove za prekovremeni rad, rad blagdanima i sličn
 1. Je li datum početka unesen u retku projekta obuhvaćen kalendarom neradnih dana?
 > Ako jest, dodijelit će se vrijednost definirana za **Vrstu troška: Blagdan**. Korisnik će pritom dobiti obavijest sa zahtjevom za potvrdu.
 
-2. Ako datum početka nije obuhvaćen kalendarom neradnih dana, provjerava se mreža predviđenih radnih dana za resurs.
+2. Ako datum početka nije obuhvaćen kalendarom neradnih dana, provjerava se tablica predviđenih radnih dana za resurs.
 > Ako datum početka nije obuhvaćen ni neradnim ni radnim danima resursa, korisniku će biti ponuđeno ažuriranje troška označenog kao **Zadani trošak za neradni dan**, ako postoji. Ako takav trošak nije definiran, primijenit će se trošak **Prekovremeni rad**.
 
 3. Ako datum početka pripada redovnom radnom danu, provjerava se:
@@ -239,7 +239,7 @@ Datum se predlaže na temelju **Datuma početka**, ako je unesen na kartici **Pl
 
 **Vrsta zahtjeva za intervenciju**: omogućuje odabir povezane **vrste zahtjeva za intervenciju**, zajedno s njezinim svojstvima, kao što su opis i broj.
 
-Svaki redak ove mreže ulazi u izračun **Predviđenih dana** retka projekta, koji su prikazani u mreži redaka projekta.
+Svaki redak ove tablice ulazi u izračun **Predviđenih dana** retka projekta, koji su prikazani u tablici redaka projekta.
 Gumb na alatnoj traci ![](/img/it-it/project-management/projects/resources-navigator.png) **Navigator resursa** omogućuje provjeru raspoloživosti različitih resursa i rezervaciju termina. Otvara se zaseban prozor, a rezervirani datumi prenose se na karticu **Resursi** te utječu na izračun troškova projekta.
 Pomoću gumba ![](/img/neutral/common/new-visit-report.png) **Kreiranje zahtjeva za intervenciju** moguće je, nakon odabira resursa, izravno kreirati zahtjev za intervenciju povezan s projektom ili izvršiti njegovo vraćanje pomoću gumba **Poništi zahtjev za intervenciju**.
 

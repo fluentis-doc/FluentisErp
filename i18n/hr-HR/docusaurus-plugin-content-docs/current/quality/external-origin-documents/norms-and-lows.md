@@ -19,11 +19,11 @@ Upravljanje omogućuje unos novih zapisa ili pretraživanje postojećih radi nji
 
 ### ![](/img/neutral/common/search.png) Pretraga Normi i Zakona
 
-Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Pretraži** kako bi se rezultati prikazali unutar mreže rezultata.
+Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Nakon što se postave svi željeni filteri, dovoljno je kliknuti na tipku **Pretraži** kako bi se rezultati prikazali unutar tablice rezultata.
 
 ### ![](/img/neutral/common/new.png) Unos Normi i Zakona
 
-Da bi se unijele nove *Norme i zakoni*, potrebno je kliknuti na prvu praznu stavku u mreži ili pritisnuti tipku **Novo**.  
+Da bi se unijele nove *Norme i zakoni*, potrebno je kliknuti na prvu praznu stavku u tablici ili pritisnuti tipku **Novo**.  
 Za novi zapis potrebno je unijeti barem obavezna polja koja zahtijeva program: **Šifra** i **Opis**.
 
 

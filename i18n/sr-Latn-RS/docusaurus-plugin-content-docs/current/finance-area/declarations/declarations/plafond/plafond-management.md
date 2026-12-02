@@ -35,7 +35,7 @@ Potreba za unosom novog obračuna javlja se u slučaju promene metode obračuna,
 Ako postoji obračun plafona sa aktivnim ovim flagom, prilikom kreiranja elektronskog zapisa za slanje Poreskoj upravi koji se odnosi na [**Izjavu o nameri**](/docs/finance-area/declarations/declarations/intent-declaration), odgovarajuće polje će biti automatski popunjeno.
 :::
 
-2. Učitavanje istorijskih podataka za korišćenje: u detaljnoj mreži potrebno je uneti podatke za prethodnih dvanaest meseci u odnosu na početni datum obračuna.
+2. Učitavanje istorijskih podataka za korišćenje: u detaljnoj tabeli potrebno je uneti podatke za prethodnih dvanaest meseci u odnosu na početni datum obračuna.
 
 :::tip[Pažnja]
 U slučaju **kliznog** plafona, podaci se moraju unositi **mesec po mesec**, jer se svakog meseca iz obračuna izbacuje dvanaesti mesec koji izlazi iz perioda, a dodaju se novi podaci za tekući mesec.
@@ -59,4 +59,4 @@ Raspoloživa vrednost na početku meseca prikazuje se u odgovarajućoj koloni.
 | --- | --- |
 | **Novi plafon** | Postavlja kursor na novi red za unos podataka. |
 | **Obriši plafon** | Briše označeni red obračuna. Nije moguće obrisati međupodatke, već samo poslednji uneti zapis. |
-| **Predloži vrednosti** | Izvršava obračun za novi mesec i predlaže vrednosti u mreži. |
+| **Predloži vrednosti** | Izvršava obračun za novi mesec i predlaže vrednosti u tabeli. |

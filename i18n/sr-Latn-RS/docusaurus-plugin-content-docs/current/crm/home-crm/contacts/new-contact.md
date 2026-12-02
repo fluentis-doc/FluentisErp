@@ -224,7 +224,7 @@ U prozoru za unos nalaze se sledeća polja:
 U ovoj kartici moguće je pregledati priložene dokumente. Za prilaganje dokumenata moguće je postupiti na dva načina:
 
 - korišćenjem dugmeta Dokumenti na traci menija moguće je odabrati da li želite da priložite već registrovani dokument u Fluentisu ili da kreirate novi dokument za prilaganje;
-- korišćenjem desnog klika direktno u mreži i izborom opcije Priloži datoteku, prelazi se na kreiranje novog dokumenta koji će biti priložen.
+- korišćenjem desnog klika direktno u tabeli i izborom opcije Priloži datoteku, prelazi se na kreiranje novog dokumenta koji će biti priložen.
 
 ### 6. Komercijalna kategorija
 

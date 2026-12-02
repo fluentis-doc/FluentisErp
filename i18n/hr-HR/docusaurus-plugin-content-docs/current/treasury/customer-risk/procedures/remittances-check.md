@@ -10,7 +10,7 @@ Ovaj obrazac prikazuje detaljan pregled evidentiranih uplata (primitaka) koje su
 
 1. Po potrebi proširite sekciju filtera i obavezno unesite račun kupca čije uplate želite provjeriti
 2. Upotrijebite ostale filtere za pretraživanje relevantnih evidencija uplata
-3. Pritisnite gumb Pretraži i pregledajte rezultate u središnjoj mreži, dok se prosječne vrijednosti za cjelokupno stanje kupca prikazuju u donjem dijelu obrasca.
+3. Pritisnite gumb Pretraži i pregledajte rezultate u središnjoj tablici, dok se prosječne vrijednosti za cjelokupno stanje kupca prikazuju u donjem dijelu obrasca.
 
 ## Kako čitati i tumačiti rezultate
 
@@ -31,7 +31,7 @@ Dakle, polje **Valuta naplate** bit će jednako datumu knjiženja, dok će polja
 
 <details>
 
-  <summary>**Ostali podaci u detaljnoj mreži**: Kliknite za proširenje!</summary>
+  <summary>**Ostali podaci u detaljnoj tablici**: Kliknite za proširenje!</summary>
  
  - **Datum / Broj knjiženja**: Preuzeto iz zaglavlja knjiženja naplate kupca
  - **Opis uzroka**: knjigovodstveni razlog korišten u knjiženju naplate

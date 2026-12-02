@@ -34,7 +34,7 @@ U ovom slučaju nije potrebno pretraživanje ograničiti na jedan artikl, pa je 
 
 Nakon definiranja kriterija pretraživanja, klikom na gumb Traži na alatnoj vrpci, procedura u tablici prikazuje sve sastavnice koje odgovaraju zadanim kriterijima pretraživanja.
 
-U mreži rezultata prikazuju se klasa, šifra, opis i varijanta prototipa te svih njegovih komponenti.
+U tablici rezultata prikazuju se klasa, šifra, opis i varijanta prototipa te svih njegovih komponenti.
 
 Odaberite jednu od prikazanih sastavnica ili odaberite kombinacijom *CTRL + klik* mišem popis osnovnih sastavnica na kojima želite izvršiti postupak Unos.
 

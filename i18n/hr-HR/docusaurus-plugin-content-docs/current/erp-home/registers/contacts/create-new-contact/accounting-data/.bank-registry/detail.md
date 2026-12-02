@@ -5,7 +5,7 @@ sidebar_position: 2
 
 U prvoj Kartici mogu se navesti određeni opći podaci koje primjenjuju banke: ‘provizije po transakciji' (koristi se kod knjiženja efekata), za ‘maksimalno prekoračenje' (ne koristi se automatski), ‘razne naknade' (ne koristi se automatski), ‘Za nepodmireno' (ne koristi se automatski).
 
-U mrežama **Aktivna/Pasivna** nalaze se rasponi aktivnih/pasivnih kamatnih stopa koje treba primijeniti.
+U tablicama **Aktivna/Pasivna** nalaze se rasponi aktivnih/pasivnih kamatnih stopa koje treba primijeniti.
 
 **Datum**: datum stupanja na snagu raspona;
 

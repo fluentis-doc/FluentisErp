@@ -99,7 +99,7 @@ U svakom slučaju, otvaranje otvorenih stavki za konta koja nisu povezana sa ši
 
 **Unos troškova / Opis**: padajući izbornik povezan s tablicom [Elementi potrošnje](/docs/configurations/tables/finance/charge-item); omogućuje povezivanje s određenim statističkim podacima korisnim u upravljanju kontrolom.
 
-**Varijabilnost**: ovo polje, povezano s mrežama koje se nalaze s desne strane obrasca, *Dodjela Cdc* i *Varijabilnost Cdc* (potrebne za unos veza između konta i poslovnih centara kako bi se automatski raspodijelili knjigovodstveni pokreti na centre) posebno **se mijenja kada je knjigovodstveni pokret povezan s više od jednog poslovnog centra.**.  Kao i istoimeno polje u tablici Varijabilitet Cdc, prihvaća postotnu vrijednost koja **određuje je li trošak fiksan** (varijabilnost 0%) ili potpuno **varijabilan trošak** (varijabilnost 100%) ili djelomično varijabilan (npr. 70%). Pogledati donju sliku za ispravno popunjavanje.
+**Varijabilnost**: ovo polje, povezano s tablicama koje se nalaze s desne strane obrasca, *Dodjela Cdc* i *Varijabilnost Cdc* (potrebne za unos veza između konta i poslovnih centara kako bi se automatski raspodijelili knjigovodstveni pokreti na centre) posebno **se mijenja kada je knjigovodstveni pokret povezan s više od jednog poslovnog centra.**.  Kao i istoimeno polje u tablici Varijabilitet Cdc, prihvaća postotnu vrijednost koja **određuje je li trošak fiksan** (varijabilnost 0%) ili potpuno **varijabilan trošak** (varijabilnost 100%) ili djelomično varijabilan (npr. 70%). Pogledati donju sliku za ispravno popunjavanje.
 
 BILJEŠKA: Ne treba ih zamijeniti s poljem Postotak (prisutnim u tablici Atribucija Cdc) koje služi za označavanje postotka knjigovodstvenog pokreta koji treba dodati tom centru (primjerice, trošak podijeljen između dva centra podjednako ili 50% ili 70% i 30%).
 
@@ -159,7 +159,7 @@ Također treba imati na umu da postoje dodatna mjesta na kojima se definiraju ce
 
 ### Tablica Automatskih podkonta (tab Ostali)
 
-U ovoj mreži moguće je definirati, za svaki podkonto koji će biti korišten u računovodstvenom knjiženju unesenom putem računovodstvenog predloška s pridruženim drugim automatskim predloškom, specifičan podkonto koji će se koristiti u knjiženju povezanom s tim drugim automatskim predloškom.
+U ovoj tablici moguće je definirati, za svaki podkonto koji će biti korišten u računovodstvenom knjiženju unesenom putem računovodstvenog predloška s pridruženim drugim automatskim predloškom, specifičan podkonto koji će se koristiti u knjiženju povezanom s tim drugim automatskim predloškom.
 
 Na taj način moguće je dinamički mijenjati podkonta koja koristi drugi predložak, ovisno o podkontu koji zamjenjuje generički konto (obično definiran u predlošku glavnog knjiženja) u trenutku kreiranja računovodstvenog knjiženja putem programskih automatizama.
 

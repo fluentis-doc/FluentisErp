@@ -66,7 +66,7 @@ Flag **Privremeno**: omogućuje generiranje tečajne razlike kao privremeni rač
 
 U kartici *Poništavanje* knjiženja korekcije tečaja moguće je pregledati i vratiti rezultat obavljenih knjiženja na temelju postavljenih filtera (Od datuma/Do datuma, račun).
 
-**Povrati usklađenje**: Tipka za brisanje odabranih operacija regulacije u mreži rezultata. 
+**Povrati usklađenje**: Tipka za brisanje odabranih operacija regulacije u tablici rezultata. 
 </details>
 
 :::danger[Pažnja]

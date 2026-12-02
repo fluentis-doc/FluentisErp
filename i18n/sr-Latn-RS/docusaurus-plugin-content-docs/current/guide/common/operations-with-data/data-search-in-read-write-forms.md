@@ -20,7 +20,7 @@ Kriterijum pretraživanja, u slučaju unosa više od jedne ključne reči, može
 
 Da biste saznali na kojim poljima dokumenta se vrši pretraga, možete pristupiti *Object navigatoru* (sa desne strane) i klikom desnim tasterom miša odabrati opciju *Detalji*. 
 
-U prozoru koji se otvori ponovo odaberite objekat i klikom desnim tasterom miša odaberite *Uredi standardne objekte*. Zatim odaberite karticu *Modeli pretraživanja* u mreži dole levo.   
+U prozoru koji se otvori ponovo odaberite objekat i klikom desnim tasterom miša odaberite *Uredi standardne objekte*. Zatim odaberite karticu *Modeli pretraživanja* u tabeli dole levo.   
 
 :::
 

@@ -18,7 +18,7 @@ Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Na
 
 #### Unos razina ocjene kompetencija 
 
-Za unos novih *Razine ocjene kompetencija* potrebno je kliknuti na prvu praznu liniju u mreži ili pritisnuti gumb **Novo**.   
+Za unos novih *Razine ocjene kompetencija* potrebno je kliknuti na prvu praznu liniju u tablici ili pritisnuti gumb **Novo**.   
 Za novi zapis potrebno je unijeti barem obavezna polja koja zahtijeva program: **Šifra** i **Opis**.
 
 #### Specifična polja 

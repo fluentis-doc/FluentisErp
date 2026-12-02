@@ -69,7 +69,7 @@ Kada je opcija *Zadato* aktivirana, sistem najpre traži važeći cenovnik zadat
 
 **Ponovni obračun troškovnog mesta/profitnog mesta (CDC/CDP)**: ako je faktura kreirana iz prodajne narudžbine pomoću odgovarajućeg postupka, aktiviranjem ove opcije sistem će ponovo obračunati troškovna i profitna mesta na fakturi, ne uzimajući u obzir vrednosti definisane u prodajnoj narudžbini. Ako opcija nije aktivirana, sistem neće ponovo obračunavati ove podatke, već će zadržati vrednosti unete u prodajnoj narudžbini.
 
-**Prikaz mreže za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje prodajnih otpremnica omogućava se prikaz u obliku mreže.
+**Prikaz tabele za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje prodajnih otpremnica omogućava se prikaz u obliku tabele.
 
 **Prikaz stabla za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje prodajnih otpremnica omogućava se prikaz u obliku stabla.
 

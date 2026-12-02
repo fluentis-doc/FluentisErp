@@ -56,7 +56,7 @@ Korisnik ima pristup tipki ***Ažuriraj stavku*** koji omogućuje da se usklade 
 Korisnik može dohvatiti željena stanja konta iz bočne ploče *Zapis* kako bi se uključila među dostupna sredstva. Ova ploča prikazuje *Prikaz računa*, s redovima pojedinosti različitih kretanja: : odabirom retka i pritiskom na tipku ***Kreiranje iz zapisa*** Fluentis će uzeti konto i umetnuti redak sa <u>stanjem do danas</u>, <u>**a ne s iznosom određenog odabranog kretanja**</u>.
 Također je moguće ručno unijeti evidenciju dostupnosti ili prebrisati valutu i/ili iznos u eurima.
 
-:::note OSTALA MREŽNA POLJA
+:::note OSTALA TABLIČNA POLJA
 
 **Globalna kreditna linija**: : to je glavna postavka iz šifarnika banke
 

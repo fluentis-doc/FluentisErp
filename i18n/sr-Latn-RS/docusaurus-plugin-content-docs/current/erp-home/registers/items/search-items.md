@@ -8,12 +8,12 @@ sidebar_position: 1
 :::important Čemu služi
 Filter matičnih podataka artikala u Fluentisu predstavlja ključnu funkcionalnost koja omogućava pretraživanje, pregled i upravljanje artiklima unutar sistema.
 
-Organizovan je kroz dio za unos kriterijuma pretrage i mrežu rezultata te omogućava ciljano pretraživanje pomoću različitih parametara kao što su šifra, klasa, robna kategorija ili dobavljač.
+Organizovan je kroz dio za unos kriterijuma pretrage i tabelu rezultata te omogućava ciljano pretraživanje pomoću različitih parametara kao što su šifra, klasa, robna kategorija ili dobavljač.
 
 Moguće su i napredne pretrage, na primjer za pronalaženje artikala koji se ukidaju ili su arhivirani, čime se povećava efikasnost upravljanja skladištem.
 :::
 
-Omogućava pretraživanje svih artikala radi njihovog pregleda, izmjene i eventualnog brisanja ili unosa novog artikla. Prozor se sastoji od područja za filtriranje i mreže rezultata.
+Omogućava pretraživanje svih artikala radi njihovog pregleda, izmjene i eventualnog brisanja ili unosa novog artikla. Prozor se sastoji od područja za filtriranje i tabele rezultata.
 
 Pomoću filtera moguće je prikazati:
 
@@ -30,7 +30,7 @@ Sekcija **Lotovi i serijski brojevi** omogućava filtriranje samo artikala koji 
 
 Detaljna objašnjenja pojedinačnih oznaka i opcija biće obrađena u dokumentaciji pojedinih kartica artikla, gdje su opisane njihove funkcionalnosti i karakteristike.
 
-Nakon postavljanja željenih filtera dovoljno je kliknuti dugme **Traži** kako bi se rezultati prikazali u mreži rezultata.
+Nakon postavljanja željenih filtera dovoljno je kliknuti dugme **Traži** kako bi se rezultati prikazali u tabeli rezultata.
 
 Za otvaranje detalja artikla dovoljno je odabrati željeni red i dvaput kliknuti mišem ili koristiti dugmad:
 

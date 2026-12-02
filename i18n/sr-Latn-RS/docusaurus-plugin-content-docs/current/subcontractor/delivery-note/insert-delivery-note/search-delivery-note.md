@@ -5,9 +5,9 @@ sidebar_position: 2
 
 Obrazac se otvara putem putanje **Podizvođač > Otpremnica > Otpremnica**.
 
-Obrazac za pretragu dokumenata omogućava pretraživanje svih dokumenata radi pregleda, izmene, brisanja ili unosa novog dokumenta; prozor se sastoji od oblasti za filtriranje i mreže rezultata.
+Obrazac za pretragu dokumenata omogućava pretraživanje svih dokumenata radi pregleda, izmene, brisanja ili unosa novog dokumenta; prozor se sastoji od oblasti za filtriranje i tabele rezultata.
 
-Nakon što se postave svi željeni filteri, dovoljno je kliknuti na dugme **Pretraži** u *traci menija* kako bi se rezultati prikazali u mreži rezultata.
+Nakon što se postave svi željeni filteri, dovoljno je kliknuti na dugme **Pretraži** u *traci menija* kako bi se rezultati prikazali u tabeli rezultata.
 
 Za otvaranje detalja dokumenta dovoljno je odabrati ga i dvaput kliknuti mišem ili kliknuti na dugme **Izmeni** (omogućava ulazak u detalje i uređivanje) ili na dugme **Prikaži** (omogućava pregled, ali bez mogućnosti uređivanja).
 

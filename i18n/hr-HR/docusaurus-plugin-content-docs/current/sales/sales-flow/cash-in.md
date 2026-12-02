@@ -18,7 +18,7 @@ U donjem dijelu KARTICE Plaćanja unesite vrstu plaćanja ANT (avans) umjesto vr
 Spremam narudžbu.
                
 Idem u odjeljak sažetaka, dolje otvaram odjeljak “sažetak rokova”.  
-Odabirem redak u mreži. U traci izbornika koristim tipku za kreiranje predujma.
+Odabirem redak u tablici. U traci izbornika koristim tipku za kreiranje predujma.
                
 Otvara se prozor za "kreiranje avansa" gdje označavam vrstu dokumenta (GEN za ostati generički) i unosim opis, na primjer "narudžba ... avansno plaćanje".
                 
@@ -47,7 +47,7 @@ Moguće je da se pojavi greška. Treba provjeriti je li u “tipu fakture” koj
 Na traci izbornika koristite postupak Ispunjavanje prema narudžbama kupaca.
 Odaberite narudžbu i napravite Prijenos pritiskom na tipku na traci izbornika.
 Spremite.  
-Prebacujem se u karticu Artikli i provjeravam da li je u mreži artikala u polju Fakturirano u nabavi upisan odgovarajući račun; inače će se pojaviti greška na kraju.  
+Prebacujem se u karticu Artikli i provjeravam da li je u tablici artikala u polju Fakturirano u nabavi upisan odgovarajući račun; inače će se pojaviti greška na kraju.  
 Na vrhu trake izbornika pojavljuje se tipka Upravljanje avansima. Ako ne bude vidljiva, zatvorite karticu fakture i ponovno otvorite.  
 U obrascu Upravljanje avansima, prebacite se na karticu Storno avansa.
 Odaberite redak od interesa i pritisnite tipku Kreiraj storno na traci izbornika.  

@@ -14,7 +14,7 @@ Fluentis je povezan s bazama sustava VIES, koje je omogućila Europska unija, pa
 
 <details>
 
-  <summary>2. Je li moguće proizvoljno obojiti ćelije u mrežama za pretraživanje ako sadrže određenu vrijednost?</summary>
+  <summary>2. Je li moguće proizvoljno obojiti ćelije u tablicama za pretraživanje ako sadrže određenu vrijednost?</summary>
 
 Da, ova je funkcionalnost dostupna putem opcije **Conditional Formatting**. Za odabir boje koja će se dodijeliti ćeliji koja sadrži određenu vrijednost, potrebno je postaviti pokazivač na zaglavlje stupca, a zatim kliknuti desnom tipkom miša i odabrati **Conditional Formatting > Manage Rules**. U prikazanoj formi potrebno je odabrati **New Rule**, čime se otvara forma **New Formatting Rule**.
 
@@ -31,7 +31,7 @@ Za svaku vrijednost koju stupac može sadržavati potrebno je kreirati novo prav
 
   <summary>3. Je li moguće korisniku sakriti određenu vrstu računa?</summary>
   
-Da, pomoću <b>Ograničenja</b>. Ona sprječavaju korisnike u kreiranju, prikazivanju ili izmjeni određenih vrsta dokumenata. U nastavku je prikazan primjer kako korisniku onemogućiti korištenje vrste računa s kodom `FVITDIF`. Podsjećamo da je Ograničenje potrebno dodati i u korisnikov profil Arm, u odgovarajućoj mreži.            
+Da, pomoću <b>Ograničenja</b>. Ona sprječavaju korisnike u kreiranju, prikazivanju ili izmjeni određenih vrsta dokumenata. U nastavku je prikazan primjer kako korisniku onemogućiti korištenje vrste računa s kodom `FVITDIF`. Podsjećamo da je Ograničenje potrebno dodati i u korisnikov profil Arm, u odgovarajućoj tablici.            
 
 
 ![](/img/it-it/sales/sales-invoices/search-sales-invoices/restriction.png)

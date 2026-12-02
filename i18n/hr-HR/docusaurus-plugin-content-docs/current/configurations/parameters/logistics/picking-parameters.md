@@ -29,13 +29,13 @@ Ako je za artikle potrebno posebno upravljanje, moguće je aktivirati opciju **U
 
 U odjeljku **Upravljanje lotovima i serijskim brojevima** moguće je aktivirati sljedeće zastavice:
 
-**Upravljanje lotovima / serijskim brojevima**: omogućuje upravljanje lotovima i serijskim brojevima putem odgovarajućih mreža.
+**Upravljanje lotovima / serijskim brojevima**: omogućuje upravljanje lotovima i serijskim brojevima putem odgovarajućih tablica.
 
-**Prijedlog lotova / serijskih brojeva**: ako je aktivirano, prilikom promjene količine u retku Pickinga automatski se predlažu lotovi u odgovarajućoj mreži, ako se artikl prati po lotovima s metodom izdavanja FIFO ili prema datumu isteka.
+**Prijedlog lotova / serijskih brojeva**: ako je aktivirano, prilikom promjene količine u retku Pickinga automatski se predlažu lotovi u odgovarajućoj tablici, ako se artikl prati po lotovima s metodom izdavanja FIFO ili prema datumu isteka.
 
 **Automatsko skladišno kretanje prilikom potvrde**: ako je aktivirano, u obrascima *Upravljanje provjerom* i *Potvrda Pickinga* automatski se evidentira izlaz robe iz retka. U tom slučaju nije potrebno zasebno provoditi postupak [Izlaz robe nakon provjere](/docs/logistics/picking/unload-check-row-management). Ako zastavica nije aktivirana, provodi se provjera, ali bez skladišnog kretanja, koje je potrebno naknadno evidentirati putem postupka [Izlaz robe nakon provjere](/docs/logistics/picking/unload-check-row-management).
 
-**Prikaz mreže za realizaciju**: ako je aktivirano, omogućuje prikaz u obliku mreže u obrascu za realizaciju Pickinga.
+**Prikaz tablice za realizaciju**: ako je aktivirano, omogućuje prikaz u obliku tablice u obrascu za realizaciju Pickinga.
 
 **Prikaz stabla za realizaciju**: ako je aktivirano, omogućuje prikaz u obliku stabla u obrascu za realizaciju Pickinga.
 

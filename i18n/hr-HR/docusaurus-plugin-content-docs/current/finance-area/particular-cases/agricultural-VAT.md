@@ -42,7 +42,7 @@ Ako se evidentiraju i unutarzajedničke nabave koje podliježu posebnom postupku
 - **Poljoprivredna unutarzajednička nabava**,
 - odgovarajući prijenos PDV-a za poljoprivredni postupak.
 
-Kod takvih nabava pretporez ostaje **100 % nepriznat**, dok se na izlaznoj strani obračunava PDV koji se mora platiti. Promjena PDV stope može se automatski primijeniti konfiguriranjem **automatske PDV stope** u PDV mreži, na isti način kao kod mješovitog reverse charge postupka.
+Kod takvih nabava pretporez ostaje **100 % nepriznat**, dok se na izlaznoj strani obračunava PDV koji se mora platiti. Promjena PDV stope može se automatski primijeniti konfiguriranjem **automatske PDV stope** u PDV tablici, na isti način kao kod mješovitog reverse charge postupka.
 
 ### Rezultat u obračunu PDV-a
 

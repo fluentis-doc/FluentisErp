@@ -3,7 +3,7 @@ title: Izvoz platnih lista
 sidebar_position: 3
 ---
 
-Klikom na gumb **Izvoz** izvozi se pojedina odabrana obračunska lista, dok je odabirom više redaka u mreži za pretraživanje moguće izvršiti skupni izvoz u jednu datoteku.
+Klikom na gumb **Izvoz** izvozi se pojedina odabrana obračunska lista, dok je odabirom više redaka u tablici za pretraživanje moguće izvršiti skupni izvoz u jednu datoteku.
 
 Konfiguracija izlaznih zapisa provodi se na sljedećoj putanji:
 

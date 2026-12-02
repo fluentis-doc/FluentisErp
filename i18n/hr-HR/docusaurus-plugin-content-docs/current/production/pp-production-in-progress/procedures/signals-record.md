@@ -52,7 +52,7 @@ Sekcija *Sažetak* omogućuje pregled i vraćanje već izvršenih knjiženja, uz
 #### Specifični gumbi
 
 - **Brisanje zapisa signalizacije**: vraća sve prijave obuhvaćene odabranim knjiženjem.
-- **Povrati signalizaciju**: vraća samo prijavu koju je korisnik odabrao u mreži ispod, bez utjecaja na ostale prijave.
+- **Povrati signalizaciju**: vraća samo prijavu koju je korisnik odabrao u tablici ispod, bez utjecaja na ostale prijave.
 
 ## Sažetak i dodatne informacije
 

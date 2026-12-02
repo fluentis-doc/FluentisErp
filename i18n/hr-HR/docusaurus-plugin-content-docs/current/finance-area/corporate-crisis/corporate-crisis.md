@@ -65,7 +65,7 @@ Podaci koji se koriste za provjere dolaze iz:
 
 Prije svega, u tablici **Poduzeće** potrebno je definirati **gospodarski sektor** kojem poduzeće pripada: **Kartica Administrativne postavke > Polje Gospodarski sektor za krizu poduzeća**.
 
-Zatim je u **kontnom planu** potrebno **dodijeliti vrste konta za krizu poduzeća** (fiksna tablica) putem polja **Kriza poduzeća** koje se nalazi u mreži **Konta** (detalji kontnog plana).
+Zatim je u **kontnom planu** potrebno **dodijeliti vrste konta za krizu poduzeća** (fiksna tablica) putem polja **Kriza poduzeća** koje se nalazi u tablici **Konta** (detalji kontnog plana).
 
 Moguće vrste su:
 

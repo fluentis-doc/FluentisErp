@@ -8,7 +8,7 @@ Iz ovog obrasca moguće je dobiti ispis obrađenih i u sustavu pohranjenih anali
 
 Moguće je postaviti sljedeće filtere:
 
-- koje vrste tokova uključiti u ispis, tako da se deaktivira oznaka **Svi tipovi toka** i odaberu željene vrste u mrežnom prikazu
+- koje vrste tokova uključiti u ispis, tako da se deaktivira oznaka **Svi tipovi toka** i odaberu željene vrste u tabličnom prikazu
  
 - 6 referentnih datuma za izračun, mijenjanjem odgovarajućih polja u sekciji **Sažetak do slijedećih dospjelosti**
 

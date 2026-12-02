@@ -13,7 +13,7 @@ U zaglavlju se nalaze sledeća polja:
 **Godina/Datum/Redni broj**: ova polja se automatski popunjavaju prema povezanoj numeraciji i datumu naloga;
 **Detalj tipa perioda**: ovaj podatak je ključan kako bi se naznačilo koji detalji perioda (preuzeti iz tabele [Tip perioda](/docs/configurations/tables/crm/sales-forecast/period-type)) treba da budu uzeti u obzir;
 
-Na donjoj kartici **Podaci** moguće je uvoziti dokumentaciju korišćenjem dugmadi na alatnoj traci. Kartica sadrži tri mreže, od kojih je svaka namenjena različitoj vrsti dokumenata: Fakture, Porudžbine i Prilike.
+Na donjoj kartici **Podaci** moguće je uvoziti dokumentaciju korišćenjem dugmadi na alatnoj traci. Kartica sadrži tri tabele, od kojih je svaka namenjena različitoj vrsti dokumenata: Fakture, Porudžbine i Prilike.
 
 Postoje određeni uslovi za uvoz faktura i porudžbina:
 

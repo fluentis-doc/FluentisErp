@@ -177,7 +177,7 @@ Za završetak postupka potrebno je kliknuti na gumb **Izvršenje**, čime će se
 
 *Postupak ukratko*:  
 
-Za dobavljača i sve druge filtre unesene u odjeljku Filter (**1**), u mreži će se prikazati redak za svaku narudžbu koja je ispisana, potvrđena, a još nije izvršena, ili je djelomično izvršena.
+Za dobavljača i sve druge filtre unesene u odjeljku Filter (**1**), u tablici će se prikazati redak za svaku narudžbu koja je ispisana, potvrđena, a još nije izvršena, ili je djelomično izvršena.
 
 :::note NAPOMENA
 Postupak preuzima sve podatke prisutne u narudžbenici i kao rezultat toga primjenjuju se uvjeti kupnje prisutni u narudžbenici, čak i ako su se od tada promijenili.
@@ -279,7 +279,7 @@ Ako navedeni parametar nije aktivan, popusti na poreznu osnovicu automatski će 
 
 #### Poseban gumb
 
-> **Izbriši zadane rabate**: omogućuje brisanje odabranog popusta iz odgovarajuće mreže.
+> **Izbriši zadane rabate**: omogućuje brisanje odabranog popusta iz odgovarajuće tablice.
 
 ### 3.4 Podaci o artiklu  
 
@@ -325,7 +325,7 @@ Prikazuje pojedinosti o mogućem **Dokumenti u privitku** (naziv, vrsta dokument
 
 ### 3.8 Odjeljak s vrijednostima
 
-Odjeljak prikazuje sažetak troškova koji doprinose formiranju konačne cijene odabranog artikla u mreži artikla.
+Odjeljak prikazuje sažetak troškova koji doprinose formiranju konačne cijene odabranog artikla u tablici artikla.
 
 **Jedinična cijena**: vrijednost polja Cijena;
 
@@ -391,9 +391,9 @@ U ovoj tablici prikazuju se rokovi dospijeća plaćanja izračunati na temelju u
 **Konačni popusti artikla**: Predstavlja vrijednost konačnih popusta izraženih u postocima na bruto iznos artikla.  
 **Iznos umanjen za ukupni popust**: *Neto iznos artikla - Ukupni konačni popusti*.  
 **Ukupno za stavke troškova**: Predstavlja vrijednost troškova unesenih u prethodnoj kartici kao artikli *Tipa troškovi*.  
-**Troškovi naplate**: Predstavlja zbroj unesenih troškova naplate u mreži *Troškovi*.  
-**Trošak ovjere**: Predstavlja zbroj unesenih troškova marke u mreži Troškovi.  
-**Ukupno troškovi/popusti/doplate**: Predstavlja vrijednost troškova unesenih u mreži *Troškovi*.  
+**Troškovi naplate**: Predstavlja zbroj unesenih troškova naplate u tablici *Troškovi*.  
+**Trošak ovjere**: Predstavlja zbroj unesenih troškova marke u tablici Troškovi.  
+**Ukupno troškovi/popusti/doplate**: Predstavlja vrijednost troškova unesenih u tablici *Troškovi*.  
 **Osnovica**: *Neto iznos artikla – Konačni popusti artikla + Ukupno za stavke troškova + Ukupno troškovi/popusti/doplate*.  
 **Porez**: Predstavlja zbroj vrijednosti sadržanih u sažecima PDV-a.  
 **Ukupno**: *Osnovica + PDV*.  

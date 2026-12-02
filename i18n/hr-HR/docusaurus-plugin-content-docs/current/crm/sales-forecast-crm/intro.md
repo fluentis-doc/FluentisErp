@@ -7,7 +7,7 @@ Modul prodajne prognoze (predviđanja prodaje) u sustavu Fluentis ERP pruža ala
 
 **Upravljanje prodajnim prognozama**      
 Ova funkcionalnost omogućuje kreiranje i upravljanje prodajnim prognozama putem izbornika Sales Forecast > Upravljanje prodajnim prognozama. Moguće je kreirati nove prognoze ili pregledavati postojeće, pri čemu se definira vrsta prognoze koja određuje vremensku podjelu (godišnju, mjesečnu ili drugu).       
-Prognoze se organiziraju hijerarhijski u stablo, gdje je prvi nivo označen kao Grupa, a sljedeći nivoi kao Detalj. Podaci o količinama i iznosima unose se na razini Detalja i automatski se raspoređuju prema definiranim vremenskim periodima. Podatkovna mreža podržava automatski izračun ukupnih vrijednosti i prosjeka.  
+Prognoze se organiziraju hijerarhijski u stablo, gdje je prvi nivo označen kao Grupa, a sljedeći nivoi kao Detalj. Podaci o količinama i iznosima unose se na razini Detalja i automatski se raspoređuju prema definiranim vremenskim periodima. Podatkovna tablica podržava automatski izračun ukupnih vrijednosti i prosjeka.  
 
 **Ispis zatvaranja prodajnih prognoza**       
 Ova funkcionalnost omogućuje usporedbu prognoza prodaje sa stvarnim podacima, uvozom dokumenata poput faktura, narudžbi i prilika. Uvezeni dokumenti moraju zadovoljavati određene uvjete (npr. podudaranje između klasa artikala i obitelji proizvoda) kako bi se ispravno povezali s prognozom.

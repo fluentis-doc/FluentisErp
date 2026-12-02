@@ -9,7 +9,7 @@ Za druge vrste fizičkih veličina, poput radnih sati strojeva ili sati rada zap
 tablica se može popunjavati putem ***procedure dohvata podataka iz proizvodnje***, koja za svaki period zbraja podatke iz proizvodnje ili sate rada na projektu. Dodatna mogućnost je učitavanje iz Excel tablice putem modela *PhysicalMovingControlling* koji je na zahtjev dostupan u ***Bizlinku***.
 
 
-Polja dostupna u gornjoj mreži:
+Polja dostupna u gornjoj tablici:
 
 - Referentno [***Područje***](/docs/controlling/controlling-parametrization/controlling-specific-settings/area-types-areas) podataka
 

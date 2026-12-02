@@ -53,11 +53,11 @@ Ako nakon unosa redaka artikla unesete novi popust u zaglavlju, taj se popust ne
 
 U ovom prozoru, koji se otvara pritiskom na gumb *Predviđene Isporuke* na traci izbornika, moguće je filtrirati narudžbe kontnog rada. 
 
-U donjoj mreži prikazuje se jedan redak za svaku narudžbu kontnog rada koja još nije potpuno ili djelomično ispunjena. Korisnik, dvostrukim klikom na redak narudžbe, može proširiti redove koji trebaju još biti vraćeni od podizvođača, može ih odabrati ili unijeti količinu na svakom od njih i pritisnuti gumb *Preuzimanje* kako bi prebacio količine odabranih artikala u mrežu kartice *Artikli* povrata kontnog rada.
+U donjoj tablici prikazuje se jedan redak za svaku narudžbu kontnog rada koja još nije potpuno ili djelomično ispunjena. Korisnik, dvostrukim klikom na redak narudžbe, može proširiti redove koji trebaju još biti vraćeni od podizvođača, može ih odabrati ili unijeti količinu na svakom od njih i pritisnuti gumb *Preuzimanje* kako bi prebacio količine odabranih artikala u tablicu kartice *Artikli* povrata kontnog rada.
 
 *Posebni gumbi*:  
 > **Traži naloge**: omogućuje primjenu filtara za pretraživanje cijele baze podataka unesenih narudžbi Podizvođača koje još nisu ispunjene ili su samo djelomično ispunjene;    
-> **Nabava**: pokreće postupak koji prenosi odabrane artikle u mrežu kartice Artikli Isporuke podizvođača iz donje mreže;    
+> **Nabava**: pokreće postupak koji prenosi odabrane artikle u tablicu kartice Artikli Isporuke podizvođača iz donje tablice;    
 > **Prisilno izvršenje narudžbe**: pokreće postupak koji prisilno označava ispunjenom liniju narudžbe kontnog rada koju korisnik prenosi;   
 > **Označi sve**: omogućuje odabir svih redaka u desnom dijelu prozora gdje se prikazuju artikli za prijenos;    
 
@@ -81,7 +81,7 @@ Na ovoj kartici prikazuju se informacije koje se odnose na odabranu stavku, uklj
 
 ### 3.2 Lotovi / Serijski brojevi
 
-Na ovoj kartici je omogućeno postavljanje lotova ili serijskih brojeva za unos u skladište za odabrani redak u mreži, s količinom vraćenog artikla, u slučaju kada se vraćaju različiti lotovi ili serijski brojevi s istim redom povrata. Ovisno o tome je li artikl upravljan lotovima ili serijskim brojevima, aktivira se odgovarajuća mreža na ovoj kartici.  
+Na ovoj kartici je omogućeno postavljanje lotova ili serijskih brojeva za unos u skladište za odabrani redak u tablici, s količinom vraćenog artikla, u slučaju kada se vraćaju različiti lotovi ili serijski brojevi s istim redom povrata. Ovisno o tome je li artikl upravljan lotovima ili serijskim brojevima, aktivira se odgovarajuća tablica na ovoj kartici.  
 
 :::note NAPOMENA 
 Zbroj količina različitih lotova/serijskih brojeva mora točno odgovarati količini vraćenog artikla na liniji.  
@@ -107,7 +107,7 @@ Na ovoj se kartici unose materijali koji nisu korišteni od strane podizvođača
 
 **Predložak**: u ovoj koloni prikazan je kod predložak za unos povrata, preuzet iz parametara radnog naloga, automatski se prikazuje samo ako je unesena količina vraćena za liniju materijala, i može se uređivati od strane korisnika. Ako materijali koje korisnik nije koristio budu odbačeni, tada predložak ne smije imati *protustavku*. Međutim, ako su materijali vraćeni, tada predložak mora imati protustavku u opterećenju kako bi se naznačilo gdje će se smjestiti vraćeni materijali.  
 
-**Učitaj lot**: u mreži, korisnik može naznačiti koje su partije materijala upotrijebile podizvođači. Prikazane su iste kolone i pravila za korištenje mreže kao i u tabu Lote\SB koji se nalazi u kartici *Artikli*.
+**Učitaj lot**: u tablici, korisnik može naznačiti koje su partije materijala upotrijebile podizvođači. Prikazane su iste kolone i pravila za korištenje tablice kao i u tabu Lote\SB koji se nalazi u kartici *Artikli*.
 
 ## **5. Sažeci**
 
@@ -145,8 +145,8 @@ Također postoji mogućnost unosa troškova koji se odnose samo na trenutni doku
 **Neto iznos artikala**: *Bruto iznos artikala * – *Ukupno primijenjeni popusti*;    
 **Ukupno konačnih popusta**: predstavlja vrijednost završnih popusta izraženih u postocima na bruto iznos artikala;  
 **Neto iznos završnih popusta**: *Neto iznos artikala* - *Ukupni završni popusti*;  
-**Naknade za naplatu**: predstavlja zbroj troškova naplate unesenih u mrežu *Troškovi*;  
-**Trošak ovjere**: predstavlja zbroj troškova pečata unesenih u mrežu *Troškovi*;   
+**Naknade za naplatu**: predstavlja zbroj troškova naplate unesenih u tablicu *Troškovi*;  
+**Trošak ovjere**: predstavlja zbroj troškova pečata unesenih u tablicu *Troškovi*;   
 **Oporezivi iznos**: *Neto iznos artikala* – *Završni popusti* + *Ukupno neizdvojene troškove* + *Ukupno izdvojene troškove*;  
 **Porez**: predstavlja zbroj vrijednosti sadržanih u sažecima PDV-a;  
 **Ukupno**: *Osnovica* + *PDV*.

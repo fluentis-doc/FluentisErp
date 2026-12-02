@@ -19,7 +19,7 @@ Forma se sastoji od područja za filtriranje i područja za prikaz rezultata. Na
 
 ### Unos Osnovnih vrsta tečajeva
 
-Za unos novih *Osnovnih vrsta tečajeva* potrebno je kliknuti na prvu praznu red u mreži ili pritisnuti tipku **Novo**.   
+Za unos novih *Osnovnih vrsta tečajeva* potrebno je kliknuti na prvu praznu red u tablici ili pritisnuti tipku **Novo**.   
 Za novi zapis obavezno je unijeti minimalno polja tražena od strane programa: **Šifra** i **Opis**.
 
 #### Specifična polja  

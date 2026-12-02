@@ -27,7 +27,7 @@ U slučaju da je postavljena *Ručna kalkulacija*, moguće je ručno unijeti pod
 
 Na ovoj kartici, sustav prikazuje zadanu postavku plaćanja unesenu u kartici predstavnika u **Popis plaćanja**, koja se ipak može mijenjati.
 
-U mreži **Popis dospijeća** dospijeća izračunavaju se odgovarajući rokovi dospijeća: napominjemo da će iznos dospijeća trebati ručno uskladiti s promjenama u obračunu, kako bi se podudarao s iznosom koji treba platiti.
+U tablici **Popis dospijeća** dospijeća izračunavaju se odgovarajući rokovi dospijeća: napominjemo da će iznos dospijeća trebati ručno uskladiti s promjenama u obračunu, kako bi se podudarao s iznosom koji treba platiti.
 
 #### Posebni gumbi
 

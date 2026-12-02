@@ -25,7 +25,7 @@ Popusti se mogu konfigurirati na više načina:
 
 - Vrsta plaćanja: Popusti povezani s vrstom plaćanja automatski se preuzimaju kada se u dokumentu odabere ili predloži određeni način plaćanja.
 
-- Tipologija cjenika: Popusti se mogu povezati sa svakim retkom u mreži cjenika unutar kartice kupca.
+- Tipologija cjenika: Popusti se mogu povezati sa svakim retkom u tablici cjenika unutar kartice kupca.
 
 - Cjenik artikala: Popusti se mogu definirati za svaki redak artikla u cjeniku, uključujući i razine po količini (količinski ili vrijednosni popusti).
 

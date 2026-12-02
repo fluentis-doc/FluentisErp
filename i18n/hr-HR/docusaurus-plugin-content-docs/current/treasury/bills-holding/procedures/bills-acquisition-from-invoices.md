@@ -25,7 +25,7 @@ Preporučuje se prvo knjiženje izdanih računa, a tek nakon toga knjiženje izd
 
 ### Prethodni
 
-Nakon izvršenja kreiranja, redci će nestati iz mreže, a rezultat će biti vidljiv u kartici **Vrati** unutar koje je moguće poništiti operaciju. 
+Nakon izvršenja kreiranja, redci će nestati iz tablice, a rezultat će biti vidljiv u kartici **Vrati** unutar koje je moguće poništiti operaciju. 
 Nije moguće poništiti kreiranje efekata ako su oni već računovodstveno evidentirani ili prikazani na popisu.
 
 

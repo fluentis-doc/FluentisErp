@@ -28,12 +28,12 @@ Na ovoj kartici moguće je odrediti parametre potrebne za kreiranje skladišnih 
 
 Kartica **Sažetak** omogućuje pregled provedenih operacija i, prema potrebi, njihovo poništavanje.
 
-Moguće je unijeti filtre kako bi se prikazale samo željene operacije. Odabirom retka u mreži rezultata moguće je pregledati pojedinosti, odnosno povezane dokumente slaganja robe i pripadajuća knjiženja, na karticama u donjem dijelu prozora.
+Moguće je unijeti filtre kako bi se prikazale samo željene operacije. Odabirom retka u tablici rezultata moguće je pregledati pojedinosti, odnosno povezane dokumente slaganja robe i pripadajuća knjiženja, na karticama u donjem dijelu prozora.
 
-Odabirom jednog ili više redaka u mreži rezultata i pritiskom na gumb *Izbriši označena razduženja* izbrisat će se kreirana skladišna knjiženja.
+Odabirom jednog ili više redaka u tablici rezultata i pritiskom na gumb *Izbriši označena razduženja* izbrisat će se kreirana skladišna knjiženja.
 
 *Posebni gumbi*:
-> **Izbriši označena razduženja**: briše knjiženja nastala iz redaka odabranih u mreži rezultata.  
+> **Izbriši označena razduženja**: briše knjiženja nastala iz redaka odabranih u tablici rezultata.  
 > **Povrati listu za slaganje**: briše knjiženja samo za odabrane stavke slaganja robe.  
 
 Za sve što u ovom dokumentu nije detaljno opisano u vezi sa zajedničkim funkcijama formi pogledajte [Funkcionalnosti, gumbi i zajednička polja](/docs/guide/common).

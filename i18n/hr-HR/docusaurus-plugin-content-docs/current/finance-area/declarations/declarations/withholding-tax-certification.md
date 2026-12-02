@@ -11,9 +11,9 @@ Iz ovog obrasca moguće je upravljati Jedinstvenim certifikatom odbitaka po osno
 
 Struktura obrasca, malo drugačija od ostatka aplikacije, predviđa izlaganje postojećih komunikacija i njihovih detalja sve u jednom prozoru.
 
-Tipka **Traži**, prisutan u traci izbornika, omogućuje pretraživanje već unesenih komunikacija koje će biti prikazane u gornjoj mreži Rezultat.
+Tipka **Traži**, prisutan u traci izbornika, omogućuje pretraživanje već unesenih komunikacija koje će biti prikazane u gornjoj tablici Rezultat.
 
-Odabirom komunikacije bit će vidljiv pregled pripadajućih detalja u središnjoj mreži Detalji. 
+Odabirom komunikacije bit će vidljiv pregled pripadajućih detalja u središnjoj tablici Detalji. 
 
 Dvojnim klikom na izjavu moguće je ući u njezinu izmjenu.
 

@@ -9,7 +9,7 @@ Međutim, ovdje se postavlja samo jedna vrsta plaćanja i jedno plaćanje (Poče
 
 **Konto plaćanja**: ovaj podkonto je povezan s knjiženjem stvorenim kako bi se pratilo usmjeravanje plaćanja/učinci u izvještajima o dospijeću i simulacijama novčanog tijeka.
 
-U donjoj mreži nalazi se popis alternativnih bankarskih podrški za agenta.
+U donjoj tablici nalazi se popis alternativnih bankarskih podrški za agenta.
 
 *Poseban gumb*:  
 

@@ -18,7 +18,7 @@ Odabirom opcije **Novi konsolidirani budžet** otvara se forma za unos ostvareni
 3. Spremiti zaglavlje s parametrima iz prethodnih koraka, a zatim redom odabrati pojedine *podbudžete* u gornjoj tablici;  
 4. Pritisnuti tipku **Izračunaj konsolidirani budžet** koja popunjava detaljne podatke u donjoj tablici za svaki podbudžet označen u gornjoj tablici.  
  
-U donjoj mreži, ovisno o vrsti pod-proračuna koja je valorizirana, imat ćemo stupce s ukupnim podacima proračuna i ukupnim podacima konačnog računa (one označene kao ***stvarno***), za procjenu odstupanja.
+U donjoj tablici, ovisno o vrsti pod-proračuna koja je valorizirana, imat ćemo stupce s ukupnim podacima proračuna i ukupnim podacima konačnog računa (one označene kao ***stvarno***), za procjenu odstupanja.
 
 :::note[Bilješka]
 Ako zatvaranje između godišnjih razdoblja (ili postavljeni kontrolni periodi) traje do 31.06., na primjer, automatski će se zbrojiti i procijeniti prvih 6 mjeseci proračuna.

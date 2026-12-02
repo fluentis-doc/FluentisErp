@@ -5,7 +5,7 @@ sidebar_position: 2
 
 Obrazac se nalazi u putanji **Nabava > Zahtjev za nabavom > Zahtjev za nabavom**.
 
-Omogućuje pretraživanje svih dokumenata s ciljem pregleda, uređivanja i eventualnog brisanja ili dodavanja novog dokumenta; prozor se sastoji od područja za filtriranje i rezultatske mreže.
+Omogućuje pretraživanje svih dokumenata s ciljem pregleda, uređivanja i eventualnog brisanja ili dodavanja novog dokumenta; prozor se sastoji od područja za filtriranje i rezultatske tablice.
 
 Nakon postavljanja svih željenih filtara, jednostavno kliknite na gumb **Traži** u *Ribbon traci* kako bi se prikazali rezultati unutar pregleda.
 

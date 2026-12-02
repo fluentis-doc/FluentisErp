@@ -15,6 +15,6 @@ Pogledati [Zajedničke funkcije](/docs/guide/common/operations-with-data/view-mo
 
 Glavni filteri uključuju **Vrstu prilike**, **Broj** prilike i **Kontakt** povezan s prilikom.
 
-**Rezultat u tabeli** prikazuje popis prilika koji odgovara gore navedenim podacima za filtriranje. Korisnik, nakon što specificira vrijednosti putem kojih želi izvršiti pretraživanje prilika, ako pritisne tipku ![Pretraži](/img/neutral/common/search.png) u pripadajućoj vrpci, dobit će popis željenih prilika u mreži rezultata. U mreži se mogu prikazati glavne značajke svake prilike.  
+**Rezultat u tabeli** prikazuje popis prilika koji odgovara gore navedenim podacima za filtriranje. Korisnik, nakon što specificira vrijednosti putem kojih želi izvršiti pretraživanje prilika, ako pritisne tipku ![Pretraži](/img/neutral/common/search.png) u pripadajućoj vrpci, dobit će popis željenih prilika u tablici rezultata. U tablici se mogu prikazati glavne značajke svake prilike.  
 
 

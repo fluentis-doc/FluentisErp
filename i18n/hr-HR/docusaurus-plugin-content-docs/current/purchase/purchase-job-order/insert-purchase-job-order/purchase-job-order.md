@@ -113,7 +113,7 @@ Ovdje se nudi informacija unesena u *Šifarnik subjekta > kartica Dodatni podaci
 
 ## **3. Artikli**
 
-Za unos novog artikla u mrežu, dovoljno je postaviti se na redak kako biste ispunili razne podatke ili koristiti tipku *Novi artikl* prisutan na traci izbornika.
+Za unos novog artikla u tablicu, dovoljno je postaviti se na redak kako biste ispunili razne podatke ili koristiti tipku *Novi artikl* prisutan na traci izbornika.
 
 Podaci se unose [ručno](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection), uz upotrebu [pomoći na polju](/docs/guide/common/operations-with-data/manual-entry-or-help-and-data-selection) ili mogu biti predloženi iz povezanih procedura.
 
@@ -228,9 +228,9 @@ Također postoji mogućnost unosa troškova koji se odnose samo na korišteni do
 - **Konačni popusti artikala**: predstavlja vrijednost konačnih popusta izraženu u postotku na bruto iznos artikala.  
 - **Iznos umanjen za ukupni popust**: *Neto iznos artikala* - *Ukupno konačnih popusta*.    
 - **Ukupno za stavke troškova**: predstavlja vrijednost troškova unesenih u prethodnu karticu kao artikli tipa *Trošak*.
-- **Troškovi naplate**: predstavlja zbroj troškova naplate unesenih u mrežu *Troškovi*.
-- **Trošak ovjere**: predstavlja zbroj troškova takse unesenih u mrežu *Troškovi*.
-- **Ukupno troškovi/popusti/doplate**: predstavlja ukupnu vrijednost troškova unesenih u mrežu *Troškovi*.
+- **Troškovi naplate**: predstavlja zbroj troškova naplate unesenih u tablicu *Troškovi*.
+- **Trošak ovjere**: predstavlja zbroj troškova takse unesenih u tablicu *Troškovi*.
+- **Ukupno troškovi/popusti/doplate**: predstavlja ukupnu vrijednost troškova unesenih u tablicu *Troškovi*.
 - **Osnovica**: *Neto iznos artikala* – *Konačni popusti* + *Ukupno troškovi* + *Ukupno troškovi/popusti/doplate*.
 - **PDV**: predstavlja zbroj vrijednosti sadržanih u sažecima PDV-a.
 - **Ukupno**: *Osnovica* + *PDV*.

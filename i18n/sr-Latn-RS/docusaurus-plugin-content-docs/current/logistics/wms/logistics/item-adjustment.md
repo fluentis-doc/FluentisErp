@@ -4,14 +4,14 @@ sidebar_position: 4
 ---
 
 :::important Čemu služi
-Funkcionalnost **korekcije artikla** koristi se za ispravljanje zaliha artikala u skladištu i omogućava operateru sprovođenje pozitivnih ili negativnih korekcija. Putem preglednog interfejsa operater može pronaći artikl koji želi korigovati, pregledati povezane podatke i direktno u mreži izmeniti količinu. Potvrdom izmene sistem automatski generiše korektivna skladišna knjiženja, čime se obezbeđuje tačno ažuriranje stanja zaliha.
+Funkcionalnost **korekcije artikla** koristi se za ispravljanje zaliha artikala u skladištu i omogućava operateru sprovođenje pozitivnih ili negativnih korekcija. Putem preglednog interfejsa operater može pronaći artikl koji želi korigovati, pregledati povezane podatke i direktno u tabeli izmeniti količinu. Potvrdom izmene sistem automatski generiše korektivna skladišna knjiženja, čime se obezbeđuje tačno ažuriranje stanja zaliha.
 :::
 
 Ova procedura koristi se za kreiranje pozitivnih ili negativnih korekcija artikla.
 
-Obrazac sadrži mrežu čije se kolone menjaju u zavisnosti od filtera korišćenih tokom pretrage.
+Obrazac sadrži tabelu čije se kolone menjaju u zavisnosti od filtera korišćenih tokom pretrage.
 
-Na primer, ako se očita samo šifra lokacije, pritiskom na dugme **Traži** u donjoj mreži prikazaće se rezultati pretrage sa sledećim kolonama:
+Na primer, ako se očita samo šifra lokacije, pritiskom na dugme **Traži** u donjoj tabeli prikazaće se rezultati pretrage sa sledećim kolonama:
 
 > **Artikl**: prikazuje šifru artikla;  
 > **Merna jedinica**: prikazuje mernu jedinicu artikla;  
@@ -22,7 +22,7 @@ Na primer, ako se očita samo šifra lokacije, pritiskom na dugme **Traži** u d
 > **Opis artikla**: prikazuje opis artikla;  
 > **Napomena**: obrazloženje koje će biti sačuvano na generisanom skladišnom knjiženju.
 
-S druge strane, ako se očita artikl koji treba korigovati, pritiskom na dugme **Traži** u donjoj mreži prikazaće se rezultati pretrage sa sledećim kolonama:
+S druge strane, ako se očita artikl koji treba korigovati, pritiskom na dugme **Traži** u donjoj tabeli prikazaće se rezultati pretrage sa sledećim kolonama:
 
 > **Lokacija**: prikazuje lokaciju artikla;  
 > **Merna jedinica**: prikazuje mernu jedinicu artikla;  
@@ -38,9 +38,9 @@ Važno je napomenuti da će, ako je oznaka **Podrazumevano WMS** aktivna na kart
 Međutim, ako se artiklom upravlja po lotovima, vrednosti u poljima **Zaliha** i **Zaliha (FC)** biće prikazane u osnovnoj mernoj jedinici artikla, čak i kada je oznaka **Podrazumevano WMS** aktivna.
 :::
 
-Kako bi se mogla izvršiti korekcija, u mreži rezultata mora biti prikazan samo jedan zapis.
+Kako bi se mogla izvršiti korekcija, u tabeli rezultata mora biti prikazan samo jedan zapis.
 
-Nakon toga operater treba promeniti količinu ručno, direktnom izmenom vrednosti u mreži ili korišćenjem dugmadi **+** i **-**. Pritiskom na dugme **Potvrdi** sistem će kreirati odgovarajuća pozitivna ili negativna korektivna knjiženja.
+Nakon toga operater treba promeniti količinu ručno, direktnom izmenom vrednosti u tabeli ili korišćenjem dugmadi **+** i **-**. Pritiskom na dugme **Potvrdi** sistem će kreirati odgovarajuća pozitivna ili negativna korektivna knjiženja.
 
 Takođe je moguće odštampati etiketu artikla pomoću dugmeta **Štampa** ili pregledati njen izgled na terminalu putem dugmeta **Pregled**.
 

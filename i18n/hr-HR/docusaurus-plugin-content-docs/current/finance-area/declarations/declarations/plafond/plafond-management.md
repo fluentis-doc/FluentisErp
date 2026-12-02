@@ -36,7 +36,7 @@ Datum početka plafona: potrebno je unijeti mjesec i godinu početka plafona. Ak
 Ako postoji izračun plafona s ovom opcijom aktivnom, pri kreiranju elektroničkog zapisa za slanje Poreznoj upravi u vezi [**izjava o namjeri**](/docs/finance-area/declarations/declarations/intent-declaration) automatski će se popuniti odgovarajuće polje.
 :::
 
-2. Učitavanje povijesnih podataka za korištenje: u detaljnoj mreži potrebno je unijeti podatke za prethodnih dvanaest mjeseci u odnosu na početni datum izračuna.
+2. Učitavanje povijesnih podataka za korištenje: u detaljnoj tablici potrebno je unijeti podatke za prethodnih dvanaest mjeseci u odnosu na početni datum izračuna.
 
 :::tip[Pažnja]
 U slučaju **pomičnog** plafona, podaci se moraju unositi **mjesec po mjesec**, jer se svakog mjeseca odbacuje 12. mjesec koji izlazi iz razdoblja i dodaju se novi podaci za aktualni mjesec; 
@@ -60,7 +60,7 @@ Dostupna vrijednost na početku mjeseca prikazuje se u pripadajućem stupcu.
 | --- | --- |
 | **Novi plafon** | Postavlja kursor na novi redak za unos podataka. |
 | **Izbriši plafon** | Briše označeni redak izračuna. Nije moguće obrisati podatke, samo zadnji uneseni. |
-| **Predloži vrijednosti** | Izvršava izračun za novi mjesec i predlaže vrijednosti u mreži. |
+| **Predloži vrijednosti** | Izvršava izračun za novi mjesec i predlaže vrijednosti u tablici. |
 
 
 

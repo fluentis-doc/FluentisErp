@@ -91,14 +91,14 @@ Uvjeti za prikaz upozorenja da je artikl u gašenju u dokumentima, primjerice u 
 ## 3. **Administracija**
 
 Unutar ove kartice definiraju se poslovni centri (centri troška) i eventualni profitni centar artikla kako bi se, prilikom korištenja artikla u dokumentima, automatski prenijeli odabrani centri koji će se koristiti tijekom knjiženja.
-**Mreža poslovnih centara**: omogućuje povezivanje šifarnika artikla s jednim ili više poslovnih centara;  
+**Tablica poslovnih centara**: omogućuje povezivanje šifarnika artikla s jednim ili više poslovnih centara;  
 
 #### Polja tablice poslovnih centara  
 
 > **Broj**: označava broj retka;  
 > **Centar troška**: omogućuje odabir šifre centra troška;  
 > **Opis**: prikazuje opis centra troška;  
-> **Postotak**: označava postotak raspodjele između različitih centara troška unesenih u mrežu (ako postoji samo jedan centar, vrijednost je 100%);  
+> **Postotak**: označava postotak raspodjele između različitih centara troška unesenih u tablicu (ako postoji samo jedan centar, vrijednost je 100%);  
 > **Odjel**: omogućuje povezivanje centra troška s artiklom u odnosu na odabranu poslovnu *Diviziju*;  
 > **Datum početka / Datum završetka valjanosti**: omogućuju definiranje razdoblja valjanosti povezanosti;  
 > **Dimenzija**: omogućuje definiranje dimenzije poslovnog centra (za više informacija pogledati tablicu [Poslovni centri](/docs/configurations/tables/controlling/analytical-accounting/corporate-centers));  
@@ -182,7 +182,7 @@ Dvije vrste koje sustav podržava su:
 
 U **Fluentis ERP-u** ne postoje unaprijed definirani parametri koji određuju kako barkod mora biti postavljen da bi odgovarao standardima EAN13 i EAN128, ali je moguće primijeniti prilagođene algoritme koji slijede standard i provjeravaju ispravnost unesenog barkoda prema navedenim pravilima.  
 
-Forma se sastoji od mreže u koju se može unijeti **Novi** barkod pomoću gumba **Unesi** na ribbon traci ili izravno dodavanjem novog retka.  
+Forma se sastoji od tablice u koju se može unijeti **Novi** barkod pomoću gumba **Unesi** na ribbon traci ili izravno dodavanjem novog retka.  
 
 U polju **Vrsta barkoda** odabire se vrsta barkoda putem odgovarajućeg izbornika, dok se u polje **Barkod** unosi sam kod.
 
@@ -202,7 +202,7 @@ Precizno definiranje pakiranja vrlo je važno jer omogućuje automatsko generira
 Dodatno je moguće povezati specifične mjerne jedinice za volumen te definirati opis za kupca ili dobavljača, čime se omogućuje prilagođeno upravljanje prema potrebama pojedinog poslovnog partnera. Ova kartica predstavlja važan alat za optimizaciju logistike i upravljanje skladištem.
 :::
 
-Putem ove kartice definira se način pakiranja artikla određivanjem vrsta jedinica tereta koje ga čine. Struktura može biti hijerarhijska, jer je moguće definirati, primjerice, paletu kao način pakiranja koja sadrži određeni broj kutija, a svaka kutija određeni broj artikala. Definiranje pakiranja omogućuje sustavu automatsko kreiranje potrebnih jedinica tereta za otpremu prilikom pripreme narudžbe za isporuku. Prozor se sastoji od mreže unutar koje se unose sljedeće informacije:
+Putem ove kartice definira se način pakiranja artikla određivanjem vrsta jedinica tereta koje ga čine. Struktura može biti hijerarhijska, jer je moguće definirati, primjerice, paletu kao način pakiranja koja sadrži određeni broj kutija, a svaka kutija određeni broj artikala. Definiranje pakiranja omogućuje sustavu automatsko kreiranje potrebnih jedinica tereta za otpremu prilikom pripreme narudžbe za isporuku. Prozor se sastoji od tablice unutar koje se unose sljedeće informacije:
 
 **Vrsta jedinice tereta / Tip palete**: u ova se polja unosi vrsta jedinice tereta, odnosno vrsta ambalaže, te vrsta sadržaja odabirom željene stavke iz odgovarajućeg padajućeg izbornika; podaci dostupni u izbornicima prethodno su definirani u tablici [Vrste jedinica tereta/palete](/docs/configurations/tables/logistics/loading-unit-types);  
 **Količina**: u ovom se polju navodi količina koju ta jedinica tereta može sadržavati;  
@@ -261,14 +261,14 @@ Za više informacija pogledati dokumentaciju vezanu uz [Extra Data](/docs/config
 :::important[Čemu služi]
 Kartica Preferirani dobavljači unutar šifarnika artikala u Fluentisu ključna je funkcionalnost za upravljanje nabavom. Omogućuje precizno definiranje preferiranih dobavljača za svaki artikl, čime se olakšava proces nabave i osigurava odabir najprikladnijih dobavljača.
 Sučelje je podijeljeno na dva glavna dijela. Prvi dio odnosi se na opće informacije o dobavljačima, poput odabira zadanog dobavljača koji postaje glavni kanal nabave za predmetni artikl. Ovdje korisnici mogu definirati i važne parametre poput maksimalne količine za naručivanje, tolerancija količina i cijena te podataka vezanih uz narudžbe dobavljačima.
-Drugi dio sadrži detaljnu mrežu u koju je moguće unositi specifične informacije za svakog dobavljača, poput vremena nabave i dodatnih napomena.
+Drugi dio sadrži detaljnu tablicu u koju je moguće unositi specifične informacije za svakog dobavljača, poput vremena nabave i dodatnih napomena.
 :::
 
 U ovoj kartici moguće je definirati preferirane dobavljače za pojedini artikl te odrediti jednog zadanog dobavljača kako bi sustav uvijek predlagao narudžbu kod istog dobavljača.
 Prozor se sastoji od dvije cjeline:
 
 1. U prvom dijelu definiraju se opće informacije koje vrijede za sve preferirane dobavljače, ako su podaci zajednički:
-> - **Obvezno izvješće dobavljača**: ako je aktivno, artikl se može nabavljati isključivo od zadanog dobavljača navedenog u mreži drugog dijela ekrana;  
+> - **Obvezno izvješće dobavljača**: ako je aktivno, artikl se može nabavljati isključivo od zadanog dobavljača navedenog u tablici drugog dijela ekrana;  
 > - **Maksimalan broj linija dokaza**: najveći broj redaka narudžbe dobavljaču koji se može kreirati za određeni artikl/dobavljača dok je aktivna opcija **Blokiraj retke narudžbe**;  
 > - **Jedinica mjere nabave**: definira mjernu jedinicu za nabavu materijala;  
 > - **Maksimalna dobavljiva vrijednost**: definira najveću količinu koju je moguće naručiti od tog dobavljača za predmetni artikl;  
@@ -278,7 +278,7 @@ Prozor se sastoji od dvije cjeline:
 > - **% tolerancije prekoračene cijene**: definira dopušteno odstupanje dobavljačke cijene u odnosu na ugovorenu cijenu;  
 > - **Dopusti cijenu 0**: ako je aktivno, omogućuje izdavanje narudžbi dobavljaču s cijenom 0 za predmetni artikl.
 
-2. U drugom dijelu nalazi se mreža u kojoj se definiraju zadani i ostali dobavljači za nabavu artikla te podaci specifični za svakog dobavljača:
+2. U drugom dijelu nalazi se tablica u kojoj se definiraju zadani i ostali dobavljači za nabavu artikla te podaci specifični za svakog dobavljača:
 > - **Dobavljač**: unosi se konto/podkonto i naziv dobavljača;  
 > - **Zadano**: označava zadanog dobavljača kada postoji više dobavljača;  
 > - **Ekonomski lot**: definira minimalnu ekonomsku količinu i njezine višekratnike. Ako se koristi samo minimalna količina, preporučuje se postaviti *višekratnik* na 1;  
@@ -299,11 +299,11 @@ Ova se funkcionalnost ne koristi često jer je u svakoj formi dostupna funkcija 
 
 ## 15. **Dobavljački cjenici**
 
-U ovoj kartici prikazuju se svi dobavljački cjenici u kojima se artikl nalazi. Mreža je dostupna samo za pregled (*read only*).
+U ovoj kartici prikazuju se svi dobavljački cjenici u kojima se artikl nalazi. Tablica je dostupna samo za pregled (*read only*).
 
 ## 16. **Prodajni cjenici**
 
-U ovoj kartici prikazuju se svi kupčevi/prodajni cjenici u kojima se artikl nalazi. Mreža je dostupna samo za pregled (*read only*).
+U ovoj kartici prikazuju se svi kupčevi/prodajni cjenici u kojima se artikl nalazi. Tablica je dostupna samo za pregled (*read only*).
 
 ## 17. **Lotovi i serijski brojevi**
 
@@ -350,8 +350,8 @@ Ova kartica omogućuje povezivanje slobodnih napomena s artiklom.
 Ova kartica aktivira se samo ako je u zaglavlju artikla definirana [Konfiguracija](/docs/configurations/tables/CPQ/principal-configurations).
 Koristi se kada je potrebno upravljati matricama za kombiniranje atributa artikla te omogućuje definiranje svih mogućih kombinacija za određeni artikl.
 Prvi korak je dodjela jedinstvene vrijednosti **Šifra** te odabir **[Definicije matrice](/docs/configurations/tables/CPQ/matrices-definition)** (koja sadrži skup atributa koji će činiti matricu). Na temelju odabrane definicije, u karticama ispod bit će moguće odabrati samo one [Extra Data](/docs/configurations/utility/extra-data/extradata/search-extradata) vrijednosti koje su valjane za tu matricu.
-U sekciji *Dopuštene vrijednosti dimenzija* sljedeći korak je odabir pojedinačnih Extra Data atributa putem padajućeg izbornika **Atribut**. Nakon odabira atributa, u mreži *Dostupni rezultati* prikazuju se njegove vrijednosti (primjerice, ako odaberemo atribut Veličina, prikazat će se vrijednosti XS, S, M, L, XL itd.).
-Vrijednosti koje želimo učiniti dostupnima za matricu potrebno je premjestiti u mrežu *Dopuštene vrijednosti*, čime određujemo koje će se vrijednosti koristiti u kombinacijama matrice.
+U sekciji *Dopuštene vrijednosti dimenzija* sljedeći korak je odabir pojedinačnih Extra Data atributa putem padajućeg izbornika **Atribut**. Nakon odabira atributa, u tablici *Dostupni rezultati* prikazuju se njegove vrijednosti (primjerice, ako odaberemo atribut Veličina, prikazat će se vrijednosti XS, S, M, L, XL itd.).
+Vrijednosti koje želimo učiniti dostupnima za matricu potrebno je premjestiti u tablicu *Dopuštene vrijednosti*, čime određujemo koje će se vrijednosti koristiti u kombinacijama matrice.
 Nakon definiranja valjanih vrijednosti za svaki atribut, automatski se pojavljuju nove kartice – po jedna za svaku pomoćnu matricu te jedna kartica za kompletnu matricu koja objedinjuje sve pomoćne matrice i prikazuje sve moguće kombinacije.
 U karticama generiranim za pomoćne matrice potrebno je označiti valjane kombinacije vrijednosti. Za svaku kombinaciju potrebno je uključiti oznaku samo ako je kombinacija dopuštena.
 U kartici *Potpuna matrica* generira se jedinstvena matrica sa svim valjanim kombinacijama definiranim u prethodnim karticama.
@@ -440,7 +440,7 @@ U ovoj završnoj sekciji definira se eventualno jamstvo za materijal i broj dana
 
 U ovoj kartici moguće je dodavati i upravljati troškovima povezanim s artiklom, primjerice raznim naknadama, troškovima zbrinjavanja otpada i slično.
 Ti se troškovi prethodno definiraju u odgovarajućoj tablici **Troškovi**.
-Zaslon se sastoji od mreže u koju se unose troškovi koje želimo povezati s artiklom.
+Zaslon se sastoji od tablice u koju se unose troškovi koje želimo povezati s artiklom.
 
 **Vrsta**: putem padajućeg izbornika odabire se vrsta troška iz popisa prethodno definiranih troškova;  
 **Opis**: polje se automatski popunjava nakon odabira vrste troška te prikazuje njegov opis;  
@@ -480,18 +480,18 @@ Artikl se može koristiti u obje mjerne jedinice, uz definiranje odnosa između 
 Kartica Varijante u šifarniku artikala Fluentis omogućuje unos i upravljanje varijantama pojedinog artikla. Ova funkcionalnost posebno je korisna kada je potrebno kreirati novi artikl koji se od postojećeg razlikuje samo u manjoj karakteristici.
 U takvim slučajevima preporučuje se kreiranje varijante umjesto potpuno novog artikla, osobito kada osnovne karakteristike izvornog artikla ostaju nepromijenjene.
 Primjer ove funkcionalnosti nalazi se u modnoj industriji: može postojati artikl „majica“, a zatim se za njega definiraju varijante po veličini i boji, dok sve osnovne karakteristike artikla ostaju iste.
-Kartica se sastoji od dvije mreže. Prva sadrži podatke o varijantama kao što su šifra, opis, minimalna i maksimalna zaliha, točka naručivanja, dani zalihe, prosječni trošak i prodajna cijena. To su podaci koji razlikuju pojedinu varijantu od osnovnog artikla.
-U drugoj mreži moguće je, ako postoji, definirati i specifični barkod za pojedinu varijantu.
+Kartica se sastoji od dvije tablice. Prva sadrži podatke o varijantama kao što su šifra, opis, minimalna i maksimalna zaliha, točka naručivanja, dani zalihe, prosječni trošak i prodajna cijena. To su podaci koji razlikuju pojedinu varijantu od osnovnog artikla.
+U drugoj tablici moguće je, ako postoji, definirati i specifični barkod za pojedinu varijantu.
 Kartica Varijante predstavlja snažan alat za upravljanje manjim razlikama među sličnim artiklima te pojednostavljuje evidenciju i upravljanje zalihama.
 :::
 
 U ovoj kartici moguće je unositi i pregledavati varijante određenog artikla.
 Ponekad je novi artikl koji treba kreirati vrlo sličan već postojećem artiklu te se razlikuje samo u jednoj manjoj karakteristici koja nema značajan utjecaj na podatke u ostalim karticama artikla. U tom slučaju nije potrebno kreirati novi artikl, već samo novu varijantu postojećeg artikla.
 Primjer može biti modna industrija: definira se artikl *majica*, a zatim se kreiraju varijante prema veličini i boji, dok osnovne karakteristike artikla ostaju iste.
-Kartica se sastoji od dvije mreže.
-U prvoj mreži definiraju se varijante sa sljedećim podacima: šifra i opis, minimalna i maksimalna zaliha, točka naručivanja i pripadajući broj dana, broj dana zalihe, posljednji, prosječni i standardni trošak te prodajna cijena.
-Podaci prikazani u ovoj mreži jedini su podaci koji razlikuju varijantu od osnovnog artikla. Za sve ostale informacije koriste se podaci definirani u ostalim karticama artikla.
-U donjoj mreži moguće je, ako postoji, definirati i barkod specifičan za pojedinu varijantu.
+Kartica se sastoji od dvije tablice.
+U prvoj tablici definiraju se varijante sa sljedećim podacima: šifra i opis, minimalna i maksimalna zaliha, točka naručivanja i pripadajući broj dana, broj dana zalihe, posljednji, prosječni i standardni trošak te prodajna cijena.
+Podaci prikazani u ovoj tablici jedini su podaci koji razlikuju varijantu od osnovnog artikla. Za sve ostale informacije koriste se podaci definirani u ostalim karticama artikla.
+U donjoj tablici moguće je, ako postoji, definirati i barkod specifičan za pojedinu varijantu.
 
 ## 25. **Ikonice**
 

@@ -18,7 +18,7 @@ Obrazac se sastoji od područja za filtriranje i područja za rezultate. Kada su
 
 ### Unos kategorija tečajeva
 
-Za unos novih *Kategorija tečajeva* potrebno je kliknuti na prvi prazan red u mreži ili pritisnuti tipku **Novo**.   
+Za unos novih *Kategorija tečajeva* potrebno je kliknuti na prvi prazan red u tablici ili pritisnuti tipku **Novo**.   
 Za novi zapis obavezno je unijeti barem obavezna polja koja program zahtijeva: **Šifra** i **Opis**.
 
 #### Specifična polja

@@ -71,7 +71,7 @@ Na ovoj kartici dostupna su sledeća polja:
 
 **Grupisanje prema odredištu**: određuje da li će se narudžbine grupisati prema primaocu i odredištu prilikom razduživanja putem obrasca za pretraživanje narudžbina, pomoću dugmadi na traci sa alatkama *Razduživanje otpremnicama* ili *Razduživanje fakturama*.
 
-**Prikaz mreže za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje narudžbina kupaca omogućava se prikaz u obliku mreže.
+**Prikaz tabele za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje narudžbina kupaca omogućava se prikaz u obliku tabele.
 
 **Prikaz stabla za razduživanje**: ako je opcija aktivirana, u obrascu za razduživanje narudžbina kupaca omogućava se prikaz u obliku stabla.
 

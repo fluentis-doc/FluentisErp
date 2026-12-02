@@ -3,7 +3,7 @@ title: Pretraga sažetaka obračunskih lista
 sidebar_position: 1
 ---
 
-U ovoj mreži prikazani su svi obračuni obračunskih lista plaće za svakog zaposlenika, po mjesecima.
+U ovoj tablici prikazani su svi obračuni obračunskih lista plaće za svakog zaposlenika, po mjesecima.
 
 Uz standardne funkcionalnosti pretraživanja, uređivanja i brisanja, dostupna je i mogućnost **izvoza** podataka u izlazne zapise koje koriste softverska rješenja za obračun plaća.
 
