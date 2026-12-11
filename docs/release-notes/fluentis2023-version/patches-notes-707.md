@@ -6,6 +6,17 @@ keywords:
   - Civico
 ---
 
+### Patch 707.1-0092 - 11/12/2026
+
+> -	CRM - in fase di conversione contatto CRM a cliente, vengono importati nella nuova anagrafica sia l’Agente principale che le altre voci inserite nella tab Agenti (#TT05134/26)
+> -	FI - Contabilizzazione Fatture di acquisto: ottimizzazione codice per incremento performance nella procedura di contabilizzazione (#TT05237/26)
+> -	FI - corretto problema che non rendeva operativo il parametro generale di blocco della contabilizzazione fatture di acquisto sdi in data precedente alla data di ricezione sdi. Corretto, inoltre, bug in fase di selezione anagrafica per la contabilizzazione se il tipo conto selezionato è diverso da quello nella causale contabile, ripristinato messaggio utente (#TT02319/26)
+> -	PM - procedura creazione interventi da interventi pianificati, corretto caso per cui in assenza di configurazione Tipo intervento da utilizzare, veniva mostrata un’eccezione al posto di messaggio bloccante chiaro (#TT05091/26)
+> -	PR - Corretto Cash Flow ordini clienti in Split Payment. Il calcolo considera ora il solo imponibile, senza includere l’imposta (#TT04761/26)
+> -	SCM - L’allocazione delle fatture fornitore su fatture/bolle di consegna si fa esclusivamente sui documenti con data dopo ultima chiusura conti contabilizzata (#TT05257/26)
+> -	SD - Numerazione ddt di conto lavoro, ddt di vendita, corretto errore di numerazione nel caso in cui Progressione data numero sia attivo (#TT05130/26)
+> -	WM - Analisi disponibilità: Corretta lettura Giacenza operativa che ignorava quantità di lotti aperti movimentati con lotti chiusi (#TT05041/26)
+
 ### Patch 707.1-0091 - 27/11/2026
 
 > -	FI - webapi di import/export partite, per l’importazione è stata aggiunta la logica di ricercare la partita da aggiornare ricercando i soli riferimenti del documento (società, divisione, tipo documento, numero documento, data documento, scadenza).  
