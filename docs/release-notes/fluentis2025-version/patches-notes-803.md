@@ -11,7 +11,7 @@ sidebar_position: 1.2
 > - FI - Rimosso il messaggio di errore «Il totale dei pagamenti non può essere superiore al valore della partita» durante la modifica della descrizione dettaglio nella registrazione del pagamento percipiente (#TT04559/26).
 > - MES - Dichiarazioni di produzione: corretta anomalia su versione web che, all’inserimento di un ordine di produzione nella form di dichiarazione, non filtrava la relativa corretta fase da dichiarare (#TT05129/26)
 > - MES - Registrazione dichiarazioni di produzione: corretta anomalia su versione Web che, all’inserimento di una seconda riga di dichiarazione, mandava il sistema in errore (#TT05176/26)
-> - SH, SD: Fatturazione elettronica. Per supportare la fatturazione interna RSM implementato il tag <IdCodice> del gruppo <IdTrasmittente> in modo che risulti fisso (Ufficio Tributario) se il cliente ha nazione diversa da SM e pari al Codice Operatore Economico della società per clienti SM. Modifications inside form nomenclature can have impact on profiles (#TT05028/26)
+> - SH, SD: Fatturazione elettronica. Per supportare la fatturazione interna RSM implementato il tag <IdCodice> del gruppo `<IdTrasmittente>` in modo che risulti fisso (Ufficio Tributario) se il cliente ha nazione diversa da SM e pari al Codice Operatore Economico della società per clienti SM. Modifications inside form nomenclature can have impact on profiles (#TT05028/26)
 
 ### Patch 803.0041 - 27/11/2026
 
