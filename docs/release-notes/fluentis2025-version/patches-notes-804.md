@@ -6,35 +6,35 @@ sidebar_position: 1.1
 
 ### Patch 804.0035 - 11/12/2026
 
-> - Aggiornata la cartella di compilazione degli script per Linux
-> - CRM - Visit report - corretto caso di mancato salvataggio di eventuali modifiche applicate dall’utente nel template selezionato (#TT05140/26)
-> - Duplicazione Schema Importazione - Extension (#TT04829/26)
-> - Escluso il caricamento del magazzino 2D/3D nella parte Web (#TT05234/26)
+> - BZ - Aggiornata la cartella di compilazione degli script per Linux
+> - BZ - Duplicazione Schema Importazione - Extension (#TT04829/26)
+> - CRM- Visit report - corretto caso di mancato salvataggio di eventuali modifiche applicate dall’utente nel template selezionato (#TT05140/26)
 > - FI - Contabilizzazione Fatture di acquisto: ottimizzazione codice per incremento performance nella procedura di contabilizzazione (#TT05237/26)
 > - FI - corretto problema che non rendeva operativo il parametro generale di blocco della contabilizzazione fatture di acquisto SDI in data precedente alla data di ricezione SDI. Corretto, inoltre, bug in fase di selezione anagrafica per la contabilizzazione se il tipo conto selezionato è diverso da quello nella causale contabile, ripristinato messaggio utente (#TT02319/26)
 > - FI - Rimosso il messaggio di errore «Il totale dei pagamenti non può essere superiore al valore della partita» durante la modifica della descrizione dettaglio nella registrazione del pagamento percipiente (#TT04559/26)
-> - MES - Dichiarazioni di produzione: corretta anomalia su versione web che, all’inserimento di un ordine di produzione nella form di dichiarazione, non filtrava la relativa corretta fase da dichiarare (#TT05129/26)
-> - MES - Ordini di Produzione: all'interno della form di un singolo ordine, ampliata la dimensione del campo che contiene il numero ordine per evitare il troncamento del numero ordine al raggiungimento delle 5 cifre (#TT04929/26)
-> - MES - Registrazione dichiarazioni di produzione: corretta anomalia su versione Web che, all’inserimento di una seconda riga di dichiarazione, mandava il sistema in errore (#TT05176/26)
-> - MES - Registrazioni Dichiarazione di Produzione: ottimizzata la procedura di registrazione delle dichiarazioni di produzione per ridurre i timeout occasionali del sistema (#TT04856/26, #TT05202/26)
+> - MES- Dichiarazioni di produzione: corretta anomalia su versione web che, all’inserimento di un ordine di produzione nella form di dichiarazione, non filtrava la relativa corretta fase da dichiarare (#TT05129/26)
+> - MES- Ordini di Produzione: all'interno della form di un singolo ordine, ampliata la dimensione del campo che contiene il numero ordine per evitare il troncamento del numero ordine al raggiungimento delle 5 cifre (#TT04929/26)
+> - MES- Registrazione dichiarazioni di produzione: corretta anomalia su versione Web che, all’inserimento di una seconda riga di dichiarazione, mandava il sistema in errore (#TT05176/26)
+> - MES- Registrazioni Dichiarazione di Produzione: ottimizzata la procedura di registrazione delle dichiarazioni di produzione per ridurre i timeout occasionali del sistema (#TT04856/26, #TT05202/26)
 > - PM - stampa Gestione fatture di anticipo da progetto, corretti casi per cui alcuni valori venivano ripetuti nella sezione "Non fatturato" (#TT04919/26)
 > - PR - “Import movimenti Conto corrente, valorizzazione campo dei riferimenti “Rimessa non strutturata” (tag `<Ustrd>`) (#TT04591/26)
-> - SCM - Portafoglio ordini a quantità: ottimizzato risultato stampa con “Ordinamento Articolo” (#TT05223/26).
-> - SCM - L'allocazione delle fatture fornitore su fatture/bolle di consegna si fa esclusivamente sui documenti con data dopo ultima chiusura conti contabilizzata (#TT05257/26)
-> - SCS - Stampa rientri di lavoro: ottimizzata visualizzazione documentale su tipo e numero rientro (#TT05115/26)
+> - SCM- Portafoglio ordini a quantità: ottimizzato risultato stampa con “Ordinamento Articolo” (#TT05223/26).
+> - SCM- L'allocazione delle fatture fornitore su fatture/bolle di consegna si fa esclusivamente sui documenti con data dopo ultima chiusura conti contabilizzata (#TT05257/26)
+> - SCS- Stampa rientri di lavoro: ottimizzata visualizzazione documentale su tipo e numero rientro (#TT05115/26)
 > - SD - Conai in DDT: ottimizzato calcolo Conai all’evasione ordine cliente da nuovo DDT di vendita (#TT05262/26).
-> - SH, SD - Fatturazione elettronica: per supportare la fatturazione interna RSM implementato il tag `<IdCodice>` del gruppo `<IdTrasmittente>` in modo che risulti fisso (Ufficio Tributario) se il cliente ha nazione diversa da SM e pari al Codice Operatore Economico della società per clienti SM. Modifications inside form nomenclature can have impact on profiles ( #TT05028/26)
-> - Solved bug to compile Script with long code with Net Sdk project
+> - SD - Fatturazione elettronica: per supportare la fatturazione interna RSM implementato il tag `<IdCodice>` del gruppo `<IdTrasmittente>` in modo che risulti fisso (Ufficio Tributario) se il cliente ha nazione diversa da SM e pari al Codice Operatore Economico della società per clienti SM. Modifications inside form nomenclature can have impact on profiles ( #TT05028/26)
+> - SH - Solved bug to compile Script with long code with Net Sdk project
 > - WM - anagrafica serial numbers: ottimizzata visualizzazione per considerare i movimenti attivi (#TT04939/26)
+> - WM - Escluso il caricamento del magazzino 2D/3D nella parte Web (#TT05234/26)
 > - WM - Liste Trasferimento UDC: Corretto errore in cancellazione in presenza di extension su PickingItems (#TT04926/26)
-> - WMS - Gestione Spunta: corretto ricalcolo quantità impostando la quantità alternativa da tokenizer (#TT04897/26)
-> - WMS - Ricevimento merce: allargato codice articolo riducendo la classe e riorganizzando il layout (#TT04830/26)
-> - WMS - Visualizza Giacenza: implementata la ricerca sul campo articolo (#TT04556/25)
+> - WMS- Gestione Spunta: corretto ricalcolo quantità impostando la quantità alternativa da tokenizer (#TT04897/26)
+> - WMS- Ricevimento merce: allargato codice articolo riducendo la classe e riorganizzando il layout (#TT04830/26)
+> - WMS- Visualizza Giacenza: implementata la ricerca sul campo articolo (#TT04556/25)
 
 ### Patch 804.034 - 27/11/2026
 
 > -	FI - Webapi di import/export partite, per l’importazione è stata aggiunta la logica di ricercare la partita da aggiornare ricercando i soli riferimenti del documento (società, divisione, tipo documento, numero documento, data documento, scadenza).
-> -	MES - Registrazioni dichiarazioni di produzione: corretta anomalia su rollaback registrazione dichiarazione con stessa UDC di altra dichiarazione (#TT04941/26).
+> -	MES- Registrazioni dichiarazioni di produzione: corretta anomalia su rollaback registrazione dichiarazione con stessa UDC di altra dichiarazione (#TT04941/26).
 > -	MS - Sequenza fasi - TopDown grid: è stata invertita la posizione delle quantità visualizzate nell’expander posto nella parte inferiore della form. In particolare:
 >> - la Quantità impegno, precedentemente visualizzata nell’intestazione dell’expander e corrispondente alla somma delle Quantità impegno (Quantità alternativa) delle righe fase selezionate, è stata spostata all’interno dell’expander;
 >> - la Quantità, precedentemente visualizzata all’interno dell’expander e corrispondente alla somma delle Quantità (Quantità principale) delle righe fase selezionate, è stata spostata nella sua intestazione. (#TT04931/26) 
@@ -46,25 +46,25 @@ sidebar_position: 1.1
 
 ### Patch 804.033 - 23/11/2026
 
-> -	BizLink - Item_SalesPriceList: tolta l’obbligatorietà di campi non necessari e impostato il valore di default “None” sulla colonna “Tipo scaglione” (#TT04829/26).
+> -	BZ - Item_SalesPriceList: tolta l’obbligatorietà di campi non necessari e impostato il valore di default “None” sulla colonna “Tipo scaglione” (#TT04829/26).
 > -	CO - elaborazione periodi e procedura ‘Storico ammortamenti’ revisione calcolo residui e revisioni casi di vendita totale. (#TT04824/26)
-> -	CRM - invio e-mail da CRM, in caso di errore in invio causa indirizzo destinatario errato e simili, nel log di bizlink verrà visualizzata una riga con i dati del contatto-campagna da cui è stata inviata la e-mail, per facilitare i controlli (TT04881/26)
+> -	CRM- invio e-mail da CRM, in caso di errore in invio causa indirizzo destinatario errato e simili, nel log di bizlink verrà visualizzata una riga con i dati del contatto-campagna da cui è stata inviata la e-mail, per facilitare i controlli (TT04881/26)
 > -	FI - Corretta la stampa dei modelli Intrastat vendite e acquisti: i dati relativi alla Provincia di origine e al Paese di origine (colonne 14 e 15) vengono ora riportati nel report INTRA1 Bis. (#TT05049/26)
 > -	FI - Corretta la stampa Lista Partite: attivando il raggruppamento per scadenza, le partite vengono ora ordinate correttamente in ordine cronologico crescente (#TT05021/26)
 > -	FI - Movimenti contabili: migliorata la gestione dei filtri nella griglia dei risultati della ricerca dei movimenti contabili. Modifications inside form can have impact on profiles. (#TT05038/26).
 > -	FI - revisione assegnazione centro di costo negli ammortamenti cespiti (#TT04876/26)
-> -	FI- Ottimizzazione filtri di estrazione dati nella web api ExportLedgerAccounts (#TT03430/26)
-> -	MES - Manufacturing Execution System: Risolta anomalia che impediva il corretto rollback parziale di un singolo articolo quando più articoli venivano raggruppati in un unico ordine di conto lavoro. (#TT04660/26)
-> -	MES - MES Solution: nell’elenco delle “Fasi in lavorazione” e nell’elenco delle “Dichiarazioni precedenti” è stata aggiunta la colonna del riferimento del “Lotto articolo” prenotabile nell’Ordine di produzione associato. (#TT04973/26)
+> -	FI - Ottimizzazione filtri di estrazione dati nella web api ExportLedgerAccounts (#TT03430/26)
+> -	MES- Manufacturing Execution System: Risolta anomalia che impediva il corretto rollback parziale di un singolo articolo quando più articoli venivano raggruppati in un unico ordine di conto lavoro. (#TT04660/26)
+> -	MES- MES Solution: nell’elenco delle “Fasi in lavorazione” e nell’elenco delle “Dichiarazioni precedenti” è stata aggiunta la colonna del riferimento del “Lotto articolo” prenotabile nell’Ordine di produzione associato. (#TT04973/26)
 > -	MS - Generazione calendario capacità produttive: corretta l’anomalia che non considerava la Priorità per il calcolo disponibilità calendario tra Numero macchine e Numero operai. (#TT05000/26)
 > -	PM - corretto e migliorato funzionamento extradata nelle griglie di ricerca dell’area progetti, relativo a visualizzazione colonne con importi in valuta ed applicazione filtri (#TT01900/26)
 > -	PR - Corretto Cash Flow ordini clienti in Split Payment. Il calcolo considera ora il solo imponibile, senza includere l’imposta. (#TT04761/26)
 > -	Risolvere problema di valorizzazione bolle d'acquisto in fatture d’acquisto con lotti: il caso dei documenti di storno (TT04968/26)
-> -	SCM - Gestione serial number: ottimizzata procedura di salvataggio, carico e relativa valorizzazione documentale con lotti e serial number garantendo univocità nelle registrazioni di magazzino e nella relativa anagrafica evitando dupplicati (#TT04939/26).
-> -	SCM - Risolvere problema di valorizzazione bolle d'acquisto in fatture d’acquisto con lotti: il caso dei documenti di storno: #TT04968/26
-> -	SCS - Listini di conto lavoro: Ottimizzata procedura di aggiornamento listini fornitore per fase (#TT04697/26).
+> -	SCM- Gestione serial number: ottimizzata procedura di salvataggio, carico e relativa valorizzazione documentale con lotti e serial number garantendo univocità nelle registrazioni di magazzino e nella relativa anagrafica evitando dupplicati (#TT04939/26).
+> -	SCM- Risolvere problema di valorizzazione bolle d'acquisto in fatture d’acquisto con lotti: il caso dei documenti di storno: #TT04968/26
+> -	SCS- Listini di conto lavoro: Ottimizzata procedura di aggiornamento listini fornitore per fase (#TT04697/26).
 > -	SH - corretto e migliorato funzionamento extradata nelle griglie di ricerca dell’area progetti, relativo a visualizzazione colonne con importi in valuta ed applicazione filtri (#TT01900/26)
-> -	Solved problem for missing Blockly resource media
+> -	SH - Solved problem for missing Blockly resource media
 > -	WM - Calcolo pesi tab confezioni: ottimizzato calcolo peso totale considerando peso lordo, quantità e peso UDC anche in caso di variazioni di riga (#TT04795/26).
 
 ### Patch 804.032 - 16/11/2026
@@ -80,19 +80,19 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 > -	FI - Modello F24: corretta la descrizione del campo da "Spese bancarie" a "Banca di pagamento" in fase di contabilizzazione (#TT04880/26)
 > -	FI - Transformation per invio solleciti (#TT04485/26)
 > -	FI, PR - la data chiusura partita ora è impostata sulla base dell’ultima data registrazione dei pagamenti che hanno chiuso la partita, tranne che per le partite legate al giro del portafoglio effetti dove la data chiusura è impostata uguale alla data scadenza (#TT04623/26)
-> -	MES - Manufacturing Execution System: Corretta anomalia che causava l'errata evasione totale di una commessa di produzione a seguito della dichiarazione di produzione di un singolo semilavorato (#TT4807/26)
+> -	MES- Manufacturing Execution System: Corretta anomalia che causava l'errata evasione totale di una commessa di produzione a seguito della dichiarazione di produzione di un singolo semilavorato (#TT4807/26)
 > -	MS - AFCS: Affinato logica di deduzione lavorazioni attive quando viene importato lo stato della fabbrica (#TT04530/26)
 > -	MS - Dichiarazioni di produzione: Corretto calcolo pesi in creazione UDC (#TT04760/26)
 > -	MS - Schedulazione a capacità finita: corretta l’anomalia per cui il valore zero della “% di minimo livello occupazionale” veniva erroneamente interpretato come 100%. Questo comportamento determinava l’avvio della fase successiva di lavorazione, per il Centro di lavoro interessato, soltanto a partire dal primo giorno disponibile successivo, senza sfruttare la disponibilità di tempo residua nella giornata in cui si concludeva la fase precedente (#TT04637/26)
 > -	PM - corretto calcolo automatico della quota spesa cumulativa, in modo che nel caso di arrotondamenti, la somma dei singoli importi risulti sempre coincidente con l'importo spesa originario (#TT04884/26)
-> -	Risolto problema creazione nuovo script di tipo Algoritmico
-> -	SCM - Corretto un problema nel caricamento dei valori di inerenti al cliente nei DDT di acquisto (#TT04866/26)
-> -	SCM - Creazione automatica OF da RDA: ottimizzata procedura in presenza di anagrafica con dichiarazione d’intento (#TT04626/26).
-> -	SCM - Suddivisione quantità in più date consegna per ordini fornitori: allineato calcolo di quantità alternativa sulla base della quantità e del relativo fattore di conversione (#TT04781/26).
+> -	SCM- Corretto un problema nel caricamento dei valori di inerenti al cliente nei DDT di acquisto (#TT04866/26)
+> -	SCM- Creazione automatica OF da RDA: ottimizzata procedura in presenza di anagrafica con dichiarazione d’intento (#TT04626/26).
+> -	SCM- Suddivisione quantità in più date consegna per ordini fornitori: allineato calcolo di quantità alternativa sulla base della quantità e del relativo fattore di conversione (#TT04781/26).
 > -	SD - Articoli fittizi: ottimizzato scarico di articoli fittizi su DDT e fatture di vendita, (#TT04887/26)
 > -	SD - Evasione ordini clienti: ottimizzato schema di visualizzazione griglia evasione (#TT04838/26)
 > -	SD - Gestione Serial number: ottimizzata procedura di salvataggio e scarico serial number su DDT, picking e fatture di vendita in cui viene inserito manualmente il seriale (#TT04939/26).
 > -	SD - Abilitata modifica-sincronizzazione dati tra ordine cliente e progetto anche in presenza di commessa di produzione collegata all’ordine cliente (#TT04822/26)
+> -	SH - Risolto problema creazione nuovo script di tipo Algoritmico
 > -	SH - Fix BI module loading for PivotGrid entry point commands (#TT04319/26)
 > -	SH - Ottimizzazione ricalcolo tasse nei documenti di business quando la società ha la gestione tasse attiva (#TT04818/26)
 > -	SH - rilascio nuove aliquote iva con riferimenti normativi al DLgs 10 / 2026. La lista ha data fine validità 31/12/2000 per non essere subito visibile nei documenti, sarà quindi da attivare nel 2027 bloccando contestualmente le vecchie codifiche.
@@ -101,15 +101,15 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 > -	WM - Nuova UDC: Corretto mancato arrotondamento quantità alternativa ai decimali dell’unità di misura (#TT04611/26)
 > -	WM - Picking, Creazione DDT/fattura: Valorizzazione volume in dati articolo del DDT/della fattura anche per picking spuntati (#TT04605/26)
 > -	WM - Ottimizzata valorizzazione dell’utente di creazione da importazione WebApi in Warehouse Posting (#TT04860/26)
-> -	WMS - Gestione Spunta: Corretto algoritmo di spunta UDC completa in presenza di più righe con stesso articolo (#TT04708/26)
-> -	WMS - Ricevimento Merce: Corretto lock sporadico su tabella parametri DDT che bloccava la chiusura della form (#TT04928/26)
-> -	WMS - Ricevimento Merci - Valore in quantità automaticamente selezionato in entrata per agevolarne la sovrascrittura (#TT04714/26)
+> -	WMS- Gestione Spunta: Corretto algoritmo di spunta UDC completa in presenza di più righe con stesso articolo (#TT04708/26)
+> -	WMS- Ricevimento Merce: Corretto lock sporadico su tabella parametri DDT che bloccava la chiusura della form (#TT04928/26)
+> -	WMS- Ricevimento Merci - Valore in quantità automaticamente selezionato in entrata per agevolarne la sovrascrittura (#TT04714/26)
 
 ### Patch 804.031 - 06/11/2026
 
-> -	BIZ - Allineamento tecnico per Editor Documento BizLink
-> -	BIZ - Solved bug with Blockly Widget
-> -	BIZ - Updated default values for BizLink Folder Monitor
+> -	BZ - Allineamento tecnico per Editor Documento BizLink
+> -	BZ - Solved bug with Blockly Widget
+> -	BZ - Updated default values for BizLink Folder Monitor
 > -	CO - Registrazioni extracontabili di chiusura: miglioramento della gestione dei filtri nella griglia dei risultati della ricerca delle registrazioni extracontabili (#TT04576/26)
 > -	FI - ammortamento automatico all’interno del singolo cespite, risolto problema di ‘merge reference’ (#TT04833/26)
 > -	FI - stampa libro cespiti ammortizzabili, revisione gestione flag ‘Cessato’ (#TT04672/26)
@@ -119,9 +119,9 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 > -	PM - gestito correttamente aggiornamento flag "allegato" nei documenti di interventi-attività-note spese nel caso di inserimento allegati (#TT04562/26)
 > -	PM - Nota spese - corretto caso per cui il flag "allegato" non era aggiornato correttamente in base alla situazione reale (#TT04543/26)
 > -	PR - Corretta la gestione dell'IVA Reverse Charge nel Cash Flow degli ordini di conto lavoro, evitando l'inclusione dell' IVA nelle scadenze (#TT02377/26)
-> -	SCM - Importazione Prezzi Fornitore: Aggiunti filtri di ricerca per intervallo di data importazione, codice classe e codice articolo. Aggiunte le colonne: id per filtri specifichi sui record della tabella, un flag per ricercare tutti gli articoli già codificati in anagrafica articoli (#TT01969/26)
-> - SCM - Tipi R.d.A: ottimizzato cambio tipo R.d.A. a seguito di cambio dati nel documento (#TT04713/26).
-> -	SCS - Registrazione rientri conto lavoro: corretto il comportamento della registrazione di magazzino. In presenza della fase standard nel documento di rientro, la fase non viene più riportata nel movimento di magazzino quando il parametro generale "Giacenza per fase" non è abilitato (#TT04720/26)
+> -	SCM- Importazione Prezzi Fornitore: Aggiunti filtri di ricerca per intervallo di data importazione, codice classe e codice articolo. Aggiunte le colonne: id per filtri specifichi sui record della tabella, un flag per ricercare tutti gli articoli già codificati in anagrafica articoli (#TT01969/26)
+> - SCM- Tipi R.d.A: ottimizzato cambio tipo R.d.A. a seguito di cambio dati nel documento (#TT04713/26).
+> -	SCS- Registrazione rientri conto lavoro: corretto il comportamento della registrazione di magazzino. In presenza della fase standard nel documento di rientro, la fase non viene più riportata nel movimento di magazzino quando il parametro generale "Giacenza per fase" non è abilitato (#TT04720/26)
 > -	SD - Valorizzazione DDT di vendita: ottimizzata procedura di generazione fatture con molteplici righe aventi dichiarazione d’intento (#TT04715/26)
 > -	SD - Creazione fatture elettroniche, inserito blocco alla creazione quando l'aliquota iva non è valida alla data fattura (#TT004356/26)
 > -	SD - Fattura di vendita con flag scaricata attiva, la griglia di analitica ora è modificabile quando il movimento di magazzino collegato (via ddt/picking o fattura stessa) non ha una causale con flag di gestione Cdc impostato (#TT00045/26)
@@ -131,15 +131,15 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 > -	WM - Inventario LIFO: Corretta anomalia su scatti annuali che non stampava correttamente gli strati (#TT04518/26)
 > -	WM - Liste prelievo UDC - bug fix per cancellazione liste prelievo UDC vuote nel contesto custom (#TT004716/26)
 > -	WM - UM alternative in UDC: ottimizzato calcolo dei decimali su unità di misura alternativa nella gestione UDC (#TT04611/26).
-> -	WMS - Inventario: Corretto perdita focus su barcode in Conferma (#TT04598/26)
-> -	WMS - Widget ubicazioni: Corretto posizionamento lista di selezione che in alcuni formati di schermo finiva sopra il campo in input (#TT04693/26)
-> -	WMS - Ricevimento Merce: Corretto quantità errata caricata su modifica della quantità inserita per articoli gestiti a lotti (#TT04724/26)
+> -	WMS- Inventario: Corretto perdita focus su barcode in Conferma (#TT04598/26)
+> -	WMS- Widget ubicazioni: Corretto posizionamento lista di selezione che in alcuni formati di schermo finiva sopra il campo in input (#TT04693/26)
+> -	WMS- Ricevimento Merce: Corretto quantità errata caricata su modifica della quantità inserita per articoli gestiti a lotti (#TT04724/26)
 
 
 ### Patch 804.030 - 29/10/2026
 
 > -	BI - Cruscotti: Fixed checkbox selection in BI dashboard details after a grid refresh (#TT4104/26)
-> -	BIZ: aggiornati range di dati e descrizioni per una migliore comprensione delle colonne - Items (#TT04537/26)
+> -	BZ - aggiornati range di dati e descrizioni per una migliore comprensione delle colonne - Items (#TT04537/26)
 > -	CO - Ripresa dati da produzione, algoritmo di ripresa costi di progetto, revisione priorità di assegnazione conto e centro di costo (#TT04665/26)
 > -	FI - Gestione compensi: correzione del ricalcolo della quota Enasarco in fase di inserimento del compenso. Modifications inside Compenso form can have impact on profiles. ( TT04187/26).
 > -	FI - Migliorata la gestione dei tassi di cambio nella generazione automatica della partita di anticipo dagli ordini clienti, con corretto funzionamento dell'incasso e della fattura di acconto generati successivamente. ( TT01656/26)
@@ -151,8 +151,8 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 > -	MS - M.R.P.: la proposta del Reintegro scorta ora viene considerato solamente se l’articolo, nei propri Parametri MRP, ha una Politica di gestione a Scorta e il flag di Reintegro scorta minima è indicato (#TT04430/26)
 > -	MS - Pianificazione generale, M.R.P. e Completamento dati ordine: in presenza dello stesso materiale utilizzato in diverse fasi di lavorazione e riportato in più voci della Distinta Base, nell’Ordine pianificato e nell’Ordine di produzione il materiale veniva riportato una sola volta, con la quantità totale risultante dalla somma dei consumi, perdendo così il riferimento alle singole fasi di lavorazione (#TT04399/26)
 > -	PR - Risolto un problema nella procedura di contabilizzazione degli anticipi incassi che impediva il corretto riporto delle descrizioni dei movimenti contabili (#TT04632/26)
-> -	SCM - Supply Chain Management: corretta anomalia che permetteva di cancellare una riga lotto da un ricevimento merci già caricato a magazzino (#TT04295/26)
-> -	SCM - Ottimizzazione pulsante Anteprima di Stampa in Documenti Acquisto in Entrata, corretta anomalia inserimento “Data di Stampa, Utente di Stampa” (#TT04470/26 #TT04593/26)
+> -	SCM- Supply Chain Management: corretta anomalia che permetteva di cancellare una riga lotto da un ricevimento merci già caricato a magazzino (#TT04295/26)
+> -	SCM- Ottimizzazione pulsante Anteprima di Stampa in Documenti Acquisto in Entrata, corretta anomalia inserimento “Data di Stampa, Utente di Stampa” (#TT04470/26 #TT04593/26)
 > -	SD - Evasione forzata ordini clienti: allineati lo stato delle righe allo stato della testata in caso di modifica manuale (#TT04656/26)
 > -	SD - SalesOrder: corretta anomalia che non faceva creare un picking da un ordine cliente con almeno un tipo riga 2 “Articolo non codificato” (#TT04563/26)
 > -	SH - DocManager: Reduce barcode false positives with fallback decoding
@@ -161,33 +161,33 @@ Questa release include le attività preparatorie per l'entrata in vigore del nuo
 
 ### Patch 804.029 - 26/10/2026
 
-> -	BIZ - Solved problem to Create session for BizLink BinaryDocument
-> -	CRM - Offerte: Nell’help articoli abilitati i tab listini e documenti. Modifications inside SalesOffer object form and Item help can have impact on profiles(#TT03623/26)
+> -	BZ - Solved problem to Create session for BizLink BinaryDocument
+> -	CRM- Offerte: Nell’help articoli abilitati i tab listini e documenti. Modifications inside SalesOffer object form and Item help can have impact on profiles(#TT03623/26)
 > -	PM - Nota spese: corretto caso per cui attività ed interventi non erano apribili da pulsanti in ribbon bar se la nota spese era appena stata generate (#TT04560/26)
 > -	Risolto problema ovveride functions async
-> -	SCM - Fattura di acquisto da Valorizzazione DDT di acquisto: la modifica del prezzo sulla fattura aggiorna correttamente i documenti collegati e la struttura costi dei movimenti di magazzino generate (#TT03828/26)
-> -	SCM - Valorizzazione DDT di acquisto e di rientro: estesa possibilità di inserimento dei riferimenti a numero e data fattura (#TT04205/26).
-> -	SCS - Campi giacenza e disponibilità in evasione materiale su DDT: i dati presenti sono riferiti al magazzino da cui i materiali verranno scaricati. Tendenzialmente, il magazzino interno (#TT03693/26).
-> -	SCS - Dettaglio righe ordini conto lavoro, ripristinato il corretto aggiornamento delle date riga della funzione "Modifica consegna"(866/26)
-> -	SCS - Evasione Ordini: corretta un'anomalia nella procedura di selezione massiva e nella selezione delle righe evidenziate che, in determinate circostanze, non includeva correttamente tutti gli elementi previsti (#TT04544/26)
+> -	SCM- Fattura di acquisto da Valorizzazione DDT di acquisto: la modifica del prezzo sulla fattura aggiorna correttamente i documenti collegati e la struttura costi dei movimenti di magazzino generate (#TT03828/26)
+> -	SCM- Valorizzazione DDT di acquisto e di rientro: estesa possibilità di inserimento dei riferimenti a numero e data fattura (#TT04205/26).
+> -	SCS- Campi giacenza e disponibilità in evasione materiale su DDT: i dati presenti sono riferiti al magazzino da cui i materiali verranno scaricati. Tendenzialmente, il magazzino interno (#TT03693/26).
+> -	SCS- Dettaglio righe ordini conto lavoro, ripristinato il corretto aggiornamento delle date riga della funzione "Modifica consegna"(866/26)
+> -	SCS- Evasione Ordini: corretta un'anomalia nella procedura di selezione massiva e nella selezione delle righe evidenziate che, in determinate circostanze, non includeva correttamente tutti gli elementi previsti (#TT04544/26)
 
 ### Patch 804.028 - 23/10/2026
 
-> - MES - Dichiarazioni di produzione: API operation “Crea UDC”: è stata implementata la API operation CreateLoadingUnits che simula la pressione del pulsante “Crea UDC” presente nelle Dichiarazioni di produzione (#TT04338/26)
-> - MES - Dichiarazioni di produzione: tabulatore Scarti: attivata la gestione della dichiarazione multipla di Scarti con diverso magazzino e causale di destinazione (#TT03897/26)
-> - MES - Manufacturing Execution System: Corretta anomalia che non permetteva, in dichiarazione di produzione, la selezione multipla di lotti e serial number all’interno del tab materiali (#TT03999/26)
+> - MES- Dichiarazioni di produzione: API operation “Crea UDC”: è stata implementata la API operation CreateLoadingUnits che simula la pressione del pulsante “Crea UDC” presente nelle Dichiarazioni di produzione (#TT04338/26)
+> - MES- Dichiarazioni di produzione: tabulatore Scarti: attivata la gestione della dichiarazione multipla di Scarti con diverso magazzino e causale di destinazione (#TT03897/26)
+> - MES- Manufacturing Execution System: Corretta anomalia che non permetteva, in dichiarazione di produzione, la selezione multipla di lotti e serial number all’interno del tab materiali (#TT03999/26)
 > - MS - Eliminazione degli ordini pianificati: correzione di un bug tecnico relativo alla conversione tra oggetti standard e custom (#TT4505/26, #TT4506/26, #TT4509/26)
 > - MS - Pianificazione generale: se si settavano i giorni di anticipo per i materiali nei parametri di pianificazione, sui pianificati di livello superiore al primo la data fine era errata (#TT04541/26)
 > - PM/MAUI - Nota spese: corrette diverse casistiche relative al layout form (#TT03599/26)
-> - SDI - Documenti di acquisto in entrata: Creazione fattura di acquisto: Per le righe di spesa, sconto e abbuono (tipologie AC, AB e SC) presenti nel file XML, il sistema crea automaticamente delle righe di tipo 3 - Spese. Tali righe vengono generate utilizzando gli stessi parametri previsti per le righe articolo; in particolare, viene adottato il comportamento delle righe di tipo 2 oppure delle righe di tipo 1 qualora l'articolo risulti codificato e correttamente riconosciuto (#TT04047/26)
-> - WM - Registrazioni di magazzino: Corretta anomalia che permetteva erroneamente di modificare una variante di un articolo dopo aver effettuato la registrazione di magazzino (#TT04425/26)
-> - WMS - Gestione Spunta: Corretta sovrapposizione lista lotti a messaggio errore del barcode (#TT04556/26)
+> - SDI- Documenti di acquisto in entrata: Creazione fattura di acquisto: Per le righe di spesa, sconto e abbuono (tipologie AC, AB e SC) presenti nel file XML, il sistema crea automaticamente delle righe di tipo 3 - Spese. Tali righe vengono generate utilizzando gli stessi parametri previsti per le righe articolo; in particolare, viene adottato il comportamento delle righe di tipo 2 oppure delle righe di tipo 1 qualora l'articolo risulti codificato e correttamente riconosciuto (#TT04047/26)
 > - SH - Fixed a bug affecting the opening of Flows and Flow Operations, as well as the updating of Flows.
+> - WM - Registrazioni di magazzino: Corretta anomalia che permetteva erroneamente di modificare una variante di un articolo dopo aver effettuato la registrazione di magazzino (#TT04425/26)
+> - WMS- Gestione Spunta: Corretta sovrapposizione lista lotti a messaggio errore del barcode (#TT04556/26)
 
 
 ### Patch 804.027 - 20/10/2026
 
-> -	BIZLINK - Parser METEL: Rilasciato il supporto al nuovo tracciato METEL versione 022 per l'importazione dei listini. Questa versione mantiene la stessa struttura informativa già disponibile nel tracciato della versione 021, inclusa la gestione della famiglia sconti a 18 caratteri e non a 30 come da nuove specifiche della versione 022.  
+> -	BZ - Parser METEL: Rilasciato il supporto al nuovo tracciato METEL versione 022 per l'importazione dei listini. Questa versione mantiene la stessa struttura informativa già disponibile nel tracciato della versione 021, inclusa la gestione della famiglia sconti a 18 caratteri e non a 30 come da nuove specifiche della versione 022.  
 Sono ora disponibili tre parser distinti per l'importazione dei file listino METEL, in funzione della versione del tracciato e dei file con nomenclatura LSP e LSG. L'importazione può essere effettuata utilizzando la stessa cartella di input per tutte le versioni dei listini. Il parser corretto viene selezionato automaticamente in base al nome del file, tramite il riconoscimento della versione riportata prima dell'estensione .txt (ad esempio tramite il pattern (?i).*LS.*022\.txt$). È possibile personalizzare il nome del file, purché venga mantenuta l'indicazione della versione immediatamente prima dell'estensione. Ad esempio:
 >> - NomeFile021.txt → utilizza il parser METEL versione 021
 >> - NomeFile022.txt → utilizza il parser METEL versione 022
@@ -204,27 +204,27 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 > -	PM - nelle attività generate da intervento, le spese sostenute nella attività sono proposte uguali alle spese sostenute nell'intervento (#TT04382/26)
 > -	PR - importazione movimenti conto corrente da xml Sepa, gestione del tag ValDt mancante (#TT04491/26)
 > -	PR - nel file riba gli effetti ora vengono inseriti in ordine di debitore, data scadenza, anno e numero effetto (#TT04435/26)
-> -	SCM - Stato evasione ordine fornitore: ottimizzata gestione di un ordine forzatamente evaso che viene annullato (#TT04415/26).
-> -	SCM - Valorizzazione DDT di acquisto e di rientro: Ottimizzata gestione colonna “Tipo fattura” non valorizzata nei Tipi DDT di acquisto (#TT04400/26).
-> -	SCS - Scarico Automatico: implementato il parametro di carico scarico automatico che esegue lo scarico automatico per i DDT di consegna (#TT0610/26)
+> -	SCM- Stato evasione ordine fornitore: ottimizzata gestione di un ordine forzatamente evaso che viene annullato (#TT04415/26).
+> -	SCM- Valorizzazione DDT di acquisto e di rientro: Ottimizzata gestione colonna “Tipo fattura” non valorizzata nei Tipi DDT di acquisto (#TT04400/26).
+> -	SCS- Scarico Automatico: implementato il parametro di carico scarico automatico che esegue lo scarico automatico per i DDT di consegna (#TT0610/26)
 > -	SD - Fatture di vendita: Nel diagramma di evasione viene riportato anche il riferimento all’oggetto Intervento se la fattura nasce da una valorizzazione interventi (#TT02524/25)
 > -	SD - Duplica offerta - resa possibile variazione intestazione prima del salvataggio, i campi cliente e contatto crm saranno abilitati fino al salvataggio (#TT03140/26)
 > -	SD - WEB - inserimenti righe non codificate nelle offerte, risolto caso per cui nella modalità popup form non sempre si abilitava il campo UM (#TT04232/26)
 > -	SH - incrementato a 100 caratteri il campo Descrizione nella tabella Aliquote/ Modalità IVA (#TT04528/26)
 > -	WM - Registrazioni di magazzino: Corretta cancellazione extension movimenti in cancellazione righe (#TT04337/26)
-> -	WMS - Gestione Spunta: Corretto movimenti per lotti doppi su carico UDC in determinati contesti (#TT04523/26)
-> -	WMS - Widget ubicazioni: Corretta lista ubicazioni che non veniva caricata e widget che coprivano i messaggi di errore del barcode (#TT04496/26)
+> -	WMS- Gestione Spunta: Corretto movimenti per lotti doppi su carico UDC in determinati contesti (#TT04523/26)
+> -	WMS- Widget ubicazioni: Corretta lista ubicazioni che non veniva caricata e widget che coprivano i messaggi di errore del barcode (#TT04496/26)
 
 ### Patch 804.026 - 16/10/2026
 
-> -	ARM - fix unexpected shutdown when creating dictionary entries (TT04157/26)
-> -	BIZ - METEL Parser: Sono stati adeguati i parser di bizlink per la versione METEL 020 (file a 178 caratteri) e 021 (file a 234 caratteri) per importare la famiglia di sconto a 18 caratteri interamente nella categoria di sconto fornitore-acquisto-vendita (#TT1270/26)
-> -	BIZ - Solved bug to add missing usings on script editor
-> -	BIZ - Solved problem to show invalid methods name on Blockly widgets
-> -	BIZ - Updated logic for updating the 'release' field; fixed bug regarding source updates from Blockly.
-> -	BIZ - Risolto bug Form Designer per localizzazione colonne ComboBox
+> -	ARM- fix unexpected shutdown when creating dictionary entries (TT04157/26)
+> -	BZ - METEL Parser: Sono stati adeguati i parser di bizlink per la versione METEL 020 (file a 178 caratteri) e 021 (file a 234 caratteri) per importare la famiglia di sconto a 18 caratteri interamente nella categoria di sconto fornitore-acquisto-vendita (#TT1270/26)
+> -	BZ - Solved bug to add missing usings on script editor
+> -	BZ - Solved problem to show invalid methods name on Blockly widgets
+> -	BZ - Updated logic for updating the 'release' field; fixed bug regarding source updates from Blockly.
+> -	BZ - Risolto bug Form Designer per localizzazione colonne ComboBox
 > -	CO - Scritture di integrazione, revisione gestione FSPostingProfitCenter per valori int/smallint (#TT04455/26)
-> -	CPQ - Configuratore: Aggiunto il filtro per le risposte, aggiunto il supporto alla quantità ed ottimizzata la gestione dei valori consentiti.
+> -	CPQ- Configuratore: Aggiunto il filtro per le risposte, aggiunto il supporto alla quantità ed ottimizzata la gestione dei valori consentiti.
 > -	FI - Automatic closing - show erros on creating registrations (#TT04397/26, TT00585/26)
 > -	FI - contabilizzazione accrediti, revisione rollback con pulsante ‘rollback registrazione’ (#TT04068/26)
 > -	FI - Ottimizzata la gestione e migliorata la fluidità delle mappe nell’anagrafica contatti (#TT04293/26)
@@ -233,23 +233,23 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 > -	MS & MES - Controlli coerenza Centro di lavoro / Macchina: sono stati implementati i controlli di coerenza della Macchina selezionata rispetto al Centro di Lavoro indicato. Tali controlli, non bloccanti, vengono effettuati nelle gestioni: Centro di Lavoro, Fasi standard, Fasi Ciclo di lavoro, Fasi ordini pianificati, Sequenza fasi, Capacità Centri di lavoro, Generazione manuale tasks, Fasi ordini di produzione, in tutte le Dichiarazioni di produzione; nelle elaborazioni: Completamento dati ordine degli ordini pianificati e in quelli di produzione (#TT03486/26)  
 > -	PR - creazione file Sepa, revisione gestione del tag `<SvcLvl>` (service level) (#TT04464/26)
 > -	PR - pagamenti fornitori nella localizzazione USA, nascoste le colonne Cin-Abi-Iban. Modifications inside form vendor payment detail can have impact on profiles (#TT04401/26)
-> -	SCM - Modifica cambio, divisa, importo in fattura di acquisto: ottimizzata procedura che consente allineamento documentale su DDT e registrazione di magazzino (#TT04414/26).
-> -	SCM - Valorizzazione DDT di acquisto: ottimizzato calcolo del totale valorizzazione sulla base delle righe documento selezionate (#TT03788/26).
-> -	SCM - SD - Categorie di sconto: Ampliato il codice categoria di sconto a 20 caratteri e adeguate tutte le procedure che utilizzano il codice categoria di sconto (prezzi fornitore e importazione prezzi fornitore, abbinamento categorie sconto di acquisto e vendita con categoria di sconto fornitore) (#TT1270/26)
+> -	SCM- Modifica cambio, divisa, importo in fattura di acquisto: ottimizzata procedura che consente allineamento documentale su DDT e registrazione di magazzino (#TT04414/26).
+> -	SCM- Valorizzazione DDT di acquisto: ottimizzato calcolo del totale valorizzazione sulla base delle righe documento selezionate (#TT03788/26).
+> -	SCM- SD - Categorie di sconto: Ampliato il codice categoria di sconto a 20 caratteri e adeguate tutte le procedure che utilizzano il codice categoria di sconto (prezzi fornitore e importazione prezzi fornitore, abbinamento categorie sconto di acquisto e vendita con categoria di sconto fornitore) (#TT1270/26)
 > -	SD - Stampa ordine cliente: ottimizzato calcolo calcolato Totale merce (#TT04449/26)
 > -	SH - gestione contatti, aggiunto campo “email pec” nell’anagrafica principale, indirizzi alternativi e dati storici. Modifications inside form contact can have impact on profiles (#TT03973/26)
 > -	SH - Profili - Corretto bug di visualizzazione nei profili sulle grigle di ricerca (#TT02827/26)
 > -	SH - Workflow: activation conditions on extended (Custom) objects (TT04324/26)
 > -	WM - Distinta Base: Apertura da Menu contestuale con versione di default della distinta Pharma (#TT00931/26)
 > -	WM - LoadPlan: Risolta anomalia che, nei piani di carico, tab preparazione piani di carico, non permetteva di salvare correttamente modifiche sulla quantità nella colonna articoli (#TT04102/26)
-> -	WMS - Ricevimento merce: Cancellazione del DDT da oggetti bloccati in annullamento salvataggio (#TT04475/26)
-> -	WMS - Ricevimento Merce: Corretta gestione non coerente dei campi quantità alternativa (#TT04434/26)
+> -	WMS- Ricevimento merce: Cancellazione del DDT da oggetti bloccati in annullamento salvataggio (#TT04475/26)
+> -	WMS- Ricevimento Merce: Corretta gestione non coerente dei campi quantità alternativa (#TT04434/26)
 
 ### Patch 804.025 - 13/10/2026
 
 > -	ARM - Gestione Cicli: Errore chiave duplicata in workflow con script (#TT04246/26)
 > -	ARM - modifiche Workflow (#TT04103/26)
-> -	BizLink - SD: configurata nuova importazione da Excel per i DDT di vendita - SalesDeliveryNote (#TT04950/26)
+> -	BZ/SD: configurata nuova importazione da Excel per i DDT di vendita - SalesDeliveryNote (#TT04950/26)
 > -	Fast start IT: soluzione errori di fk su causali e tipi fatture di vendita in società successive alla prima
 > -	FI - contabilizzazione assestamenti con singola registrazione impostata, revisione gestione link tra movimenti analitica e giornale (#TT02507/26, #TT04169/26 )
 > -	FI - il salvataggio compensi professionisti con flag di calcolo manuale non aggiorna più erroneamente l’importo della ritenuta appena modificata (#TT04123/26)
@@ -270,7 +270,7 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 > -	MS - Gestione Cicli e Fasi di lavoro: sono stati aggiunti i nuovi filtri di ricerca per Macchina, Gruppo manodopera e Visualizza anche articoli archiviati per agevolare la ricerca delle fasi da manutenere (#TT04252/26)
 > -	PM - MAUI - introdotto blocco che impedisce di aggiungere allegati a righe non salvate di spese e servizi negli interventi (#TT03601/26)
 > -	PM - MAUI - ricerca attività, risolto caso per cui la colonna totale riportava tutti valori a 0 (#TT04243/26)
-> -	Risolto problema concorrenza esecuzione eventi da schedulatore e da UI (#TT04184/26)
+> -	SH - Risolto problema concorrenza esecuzione eventi da schedulatore e da UI (#TT04184/26)
 > -	SCM - Fatture di Acquisto - Articoli - Aggiornamento listini: nelle fatture di acquisto generate da righe provenienti da DDT di acquisto e da Rientri conto lavoro, il pulsante Aggiornamento listini viene ora correttamente abilitato sia per l'aggiornamento dei listini di acquisto sia dei listini di conto lavoro (#TT04082/26)
 > -	SCM -  Calcolo CONAI: ottimizzato calcolo nella procedura di valorizzazione DDT di Acquisto (#TT04208/26)
 > -	SCM - Ottimizzata chiamata WebApi di importazione DDT di acquisto nella sezione MaturityDate all’interno dei Lotti (#TT04294/26)
@@ -283,8 +283,8 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 
 ### Patch 804.024 - 05/10/2026
 
-> -	ARM - Gestione Cicli: Errore chiave duplicata in workflow con script (#TT04246/26)
-> -	BIZ - Solved problem with enum list in excel import
+> -	ARM- Gestione Cicli: Errore chiave duplicata in workflow con script (#TT04246/26)
+> -	BZ - Solved problem with enum list in excel import
 > -	CO - creazione budget per centri di costo, (#TT040760/26)
 > -	CO - nella procedura di Contabilizzazione rimanenze all’interno delle chiusure infrannuali sono stati aggiunti i parametri di ripresa da anagrafica articolo, storicizzazione inventario, da Storicizzazione. **Attenzione! Questa modifica può impattare sui profili** (#TT04214/26)
 > -	FI - Corretti i parametri di contabilizzazione relativi ai pagamenti dei compensi (#TT04081/26)
@@ -350,11 +350,11 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 
 ### Patch 804.022 - 21/09/2026
 
-> -	ARM - Corretta visualizzazione degli stati di workflow se soggetti a personalizzazioni (#TT03985/26)
-> -	BIZ - Ottimizzazione del salvataggio degli schemi di importazione Excel customizzati (#TT03944/26 / #TT03784/26)
+> -	ARM- Corretta visualizzazione degli stati di workflow se soggetti a personalizzazioni (#TT03985/26)
+> -	BZ - Ottimizzazione del salvataggio degli schemi di importazione Excel customizzati (#TT03944/26 / #TT03784/26)
 > -	CO - revisione calcolo comparazione riclassificazioni su dati del controlling con modelli che hanno nodi di tipo ‘somma dei figli’ con formula null (#TT03629/26)
-> -	CPM - conto in marginalità di vendita prodotto (#TT03252/26)
-> -	CPQ - Corretto problema di duplicazione distinte nella configurazione anche quando non richiesto. Corretto problema di duplicazione di alcuni tipi di Extra Data. Risolto problema di generazione Ri. Ba. per prototipi figli in configurazione.
+> -	CPM- conto in marginalità di vendita prodotto (#TT03252/26)
+> -	CPQ- Corretto problema di duplicazione distinte nella configurazione anche quando non richiesto. Corretto problema di duplicazione di alcuni tipi di Extra Data. Risolto problema di generazione Ri. Ba. per prototipi figli in configurazione.
 > -	FI - corretto bug nel calcolo utilizzo fidi che non rappresentava correttamente le partite nate da registrazioni contabili provvisorie successivamente convertite in registrazioni definitive ( Fluentis.FluentisErp.Core.PM.Projects.ReadWrite.Algorithms TT03522/26)
 > -	FI - creazione registrazioni da file Sdi, revisione gestione segni per note di credito che nel file Sdi sono negatiFluentis.FluentisErp.Core.PM.Projects. ReadWrite.AlgorithmsTTporto della data nella procedura “Calcola piano di ammortamento” (#TT03990/26)
 > -	FI - Giroconto partite: Revisionata la procedura di giroconto partite per gestire correttamente i casi in cui viene inserita direttamente la data di scadenza nella partita, anziché la soluzione di pagamento (#TT03729/26)
@@ -363,24 +363,24 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 > -	FI - Risolto un problema nella creazione automatica del riepilogo Intrastat Vendite che causava un errore dopo la selezione di una fattura di vendita (#TT04004/26)
 > -	PM - calcolo SAL di progetto - codici PRCC006/ PRCC008/ SLSP006/ SLSP007 relativi alle spese o sconti finali nelle fatture di acquisto e vendita. Corretto caso per cui i valori venivano moltiplicati per ogni riga fattura invece di essere ripartiti in base al valore economico della riga fattura/wbs (#TT03943/26)
 > -	PM - progetti - corretto caso in cui nella tab riepiloghi i campi Totale imponibile attivo, totale IVA attivo, Totale attivo non si aggiornavano (#TT03589/26)
-> -	SCM - Storno DDT e relativa valorizzazione: modificata logica di storno DDT con quantità negative considerando anche disponibilità di lotti e serial number (#TT03277/26)
-> -	SCS - Valorizzazione rientro c/lavoro: ottimizzata procedura di creazione fattura da rientro con lotti e serial number (#TT03926/26)
+> -	SCM- Storno DDT e relativa valorizzazione: modificata logica di storno DDT con quantità negative considerando anche disponibilità di lotti e serial number (#TT03277/26)
+> -	SCS- Valorizzazione rientro c/lavoro: ottimizzata procedura di creazione fattura da rientro con lotti e serial number (#TT03926/26)
 > -	SD - Pesi e volumi: ottimizzato allineamento dati tra tab Articoli e tab Trasorto per i campi pesi e volumi in DDT, fatture di vendita ed ordini clienti. **Attenzione! Questa modifica può impattare sui profili** (#TT03961/26)
 > -	SD - Stampa bilancino di fatturazione: revisione del report con visualizzazione delle spese di incasso associate alle scadenze delle fatture (#TT03671/26)
 > -	SD - Implementati serial number nelle chiamate WebApi DDT e SalesInvoice (#TT03919/26)
 > -	SD - Implementato lo scarico automatico da WebApi per DDT e Fatture di Vendita (#TT03821/26)
 > -	SH - rilascio prima versione fast start per localizzazione FR. Allineamento tecnico fast start IT, SM, CH, US, ES (#TT03941/26)
 > -	WM - Spedizioni: Valorizzazione destinatario e destinazione da Ordini Cliente (#TT04186/25)
-> -	WMS - Ricevimento Merce: Aggiunto nuovo algoritmo customizzabile AfterPrintFormIsClosed (#TT03721/26)
-> -	WMS - Ricevimento Merce: Ricalcolo totali nel caso di aggiornamento riga DDT da quantità cumulativa UDC (#TT03725/26)
+> -	WMS- Ricevimento Merce: Aggiunto nuovo algoritmo customizzabile AfterPrintFormIsClosed (#TT03721/26)
+> -	WMS- Ricevimento Merce: Ricalcolo totali nel caso di aggiornamento riga DDT da quantità cumulativa UDC (#TT03725/26)
 > -	WMS Maui - Spunta Picking: Migliorata gestione del layout in form di ricerca (#TT03762/26)
 
 ### Patch 804.0021 - 11/09/2026
 
-> -	ARM - Ensure Role Rights cleanup before Role deletion
-> -	BIZ - Corretto il recupero del file XML da inviare a Bizlink nei casi di rigenerazione del tracciato.
-> -	BIZ - Quando, per lo stesso documento (fattura di vendita o integrazione fattura di acquisto), viene generato più volte il file XML destinato a Bizlink, il sistema ora utilizza il file presente nella DocumentAttachment anziché quello registrato nel log, garantendo l'invio della versione più aggiornata del documento (#TT03858/26)
-> -	MES - Manufacturing Execution System: corretta anomalia in dichiarazione di produzione che, inserito un Serial Number nel tab materiali, non riportava in automatico il Lotto associato (#TT03616/26)
+> -	ARM- Ensure Role Rights cleanup before Role deletion
+> -	BZ - Corretto il recupero del file XML da inviare a Bizlink nei casi di rigenerazione del tracciato.
+> -	BZ - Quando, per lo stesso documento (fattura di vendita o integrazione fattura di acquisto), viene generato più volte il file XML destinato a Bizlink, il sistema ora utilizza il file presente nella DocumentAttachment anziché quello registrato nel log, garantendo l'invio della versione più aggiornata del documento (#TT03858/26)
+> -	MES- Manufacturing Execution System: corretta anomalia in dichiarazione di produzione che, inserito un Serial Number nel tab materiali, non riportava in automatico il Lotto associato (#TT03616/26)
 > -	MS - AFCS. Il prelievo parziale di un componente è inibito se non c'è almeno un ordine di produzione attivo per lo stesso (#TT03865/26)
 > -	MS - AFCS. Il tab degli errori e warnings in importazione ha ora delle colonne che permettono di filtrare in base al tipo di messaggio (#TT03473/26)
 > -	MS - AFCS. Ora sono possibili i prelievi parziali anche da magazzini alternativi (#TT03786/26)
@@ -389,7 +389,7 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 > -	PM - webapi importazione/update interventi - risolto caso per cui impostando una riga di progetto in testata intervento, veniva importato solo il progetto ma non la riga di progetto. In update intervento, risolto caso per cui dava messaggio di riga ID servizio non trovato nel caso di riga servizi con sconti (#TT03351/26)
 > -	QY - Reclami e Non conformità: sono stati creati i reports per elencare i soggetti coinvolti nei rispettivi documenti.
 > -	Risolto problema per Fiscalizzazione Croata per certificato non valido e estrazione info da FormattedNumber
-> -	SCS - Gestione conto logistico: Estesa possibilità di inserire le proprietà legate al Conto (Account) da object navigator su form “evasione da ordini” (#TT03752/26)
+> -	SCS- Gestione conto logistico: Estesa possibilità di inserire le proprietà legate al Conto (Account) da object navigator su form “evasione da ordini” (#TT03752/26)
 > -	SD - Modifica della logica di esportazione fatture elettroniche xml Localizzazione San Marino. Non viene più letto, nella tabella Aliquote e modalità IVA, il flag Repubblica di S. Marino (obsoleto) Per la gestione dell’IVA monofase verrà letto unicamente l’ISO code della nazione connessa ai codici iva (SM) e nel caso di IVA monofase a valore fisso il campo Valore fisso.(#TT03814/26)
 > -	SD - In sales invoice for croatian localization, removed POS register field requirement when using Fiscalization button. Now data is taken from the formatted number, that must be structured like invoiceN/N/N or invoiceN-N-N (#TT03751/26)
 > -	SH - MAUI - calendario generale, reso maggiormente evidente il mese su cui si sta lavorando, in modalità schermo verticale ed orizzontale (#TT03600/26)
@@ -404,19 +404,19 @@ Per garantire una corretta elaborazione del listino, il suffisso della versione 
 
 ### Patch 804.0020 - 07/09/2026
 
-> -	ARM - Ensure user form is read-only for non-admins
-> -	BIZ - Possibilità di modificare un documento di BizLink (#TT05240/25)
-> -	CPM - per la solution CPM, modifiche agli elementi di margine per aggiungere la ‘item nature’ e i link a query, datasource e script. Revisione della procedura di calcolo e della form di visualizzazione dei risultati dei margini (nuovi filtri, nuove colonne, griglia con i dettagli) (#TT03252/26)
-> -	CPQ - Importazioni Di.Ba. Nelle configurazioni principali. Aperura Di-Ba. Al termine di una configurazione.
+> -	ARM- Ensure user form is read-only for non-admins
+> -	BZ - Possibilità di modificare un documento di BizLink (#TT05240/25)
+> -	CPM- per la solution CPM, modifiche agli elementi di margine per aggiungere la ‘item nature’ e i link a query, datasource e script. Revisione della procedura di calcolo e della form di visualizzazione dei risultati dei margini (nuovi filtri, nuove colonne, griglia con i dettagli) (#TT03252/26)
+> -	CPQ- Importazioni Di.Ba. Nelle configurazioni principali. Aperura Di-Ba. Al termine di una configurazione.
 > -	FI - causali di contabilità, aggiunto flag di esclusione della Lipe (campo imponibile VP2) Il flag è attivo solo per causali con tipo movimento vendita (codici 11, 12, 13, 15, 18, 21, 29) **Attenzione! Questa modifica può impattare sui profili** (#TT03515/26)
 > -	FI - nuove api di contabilizzazione fatture di acquisto e vendita (#TT01389/26)
-> -	MES - Rilascio Ordini di produzione: sono state create le API operations per eseguire le procedure di Rilascio Ordini di produzione (ReleaseProductionOrders) e relativo Ripristino (RollbackProductionOrder) (#TT03613/26)
+> -	MES- Rilascio Ordini di produzione: sono state create le API operations per eseguire le procedure di Rilascio Ordini di produzione (ReleaseProductionOrders) e relativo Ripristino (RollbackProductionOrder) (#TT03613/26)
 > -	SD - Assegnazione Agenti: Aggiornamento massivo della "Data di fine validità" per clienti con lo stesso agente (#TT03724/26)
 > -	MS - M.R.P.: risolta l’eccezione che si verificava durante l’elaborazione di specifici articoli gestiti per Sito di produzione, in presenza di Siti produttivi non gestiti (#TT03673/26)
 > -	PM - Descrizione data storno fattura di acconto: aggiornata la descrizione della riga di storno, con data nel formato GG/MM/AAAA (#TT03667/26)
 > -	PR - corretto il calcolo delle scadenze nel cashflow per purchase demand, purchase order, sales order, subcontractor order, subcontractor return quando le condizioni di pagamento prevedono più righe con percentuale.(#TT03739/26)
 > -	Risolto problema di lettura della configurazione per HubSanMarino
-> -	SCM - Object navigator: estesa proprietà a standard per visualizzare anno e numero di commessa per gli articoli in conto lavoro (#TT03702/26)
+> -	SCM- Object navigator: estesa proprietà a standard per visualizzare anno e numero di commessa per gli articoli in conto lavoro (#TT03702/26)
 > -	SD - Ordini clienti: ottimizzata procedura creazione nuovo ordine cliente da ribbon menù (#TT03758/26)
 > -	SD - DDT e Fatture di Vendita: Migliorata gestione del campo colli: reimpostando il valore in riga a 0 viene ricalcolato al salvataggio mentre se messo a blank o a qualunque altro valore rimane tale (#TT03759/26)
 > -	SH - Pannelli contestuali: apertura delle form ora considera la verticalizzazione (#TT00931/26)
@@ -580,7 +580,7 @@ Regole applicate:
 
 ### Patch 804.009 - 24/07/2026
 
-> -	Bizlink - Import Excel Movimenti Contabili: corretto il tracciato di import Excel per il riporto delle date di competenza economica (#TT03076/26)
+> -	BZ - Import Excel Movimenti Contabili: corretto il tracciato di import Excel per il riporto delle date di competenza economica (#TT03076/26)
 > -	Add configuration for Office365 two factor autentication
 > -	Aggiunta sezione Class Context negli script del configuratore
 > -	CO - nella procedura Valorizzazione acquisti e vendite dentro le Chiusure infrannuali, modifica della gestione analitica per la dimensione progetti (#TT03218/26)
