@@ -4,6 +4,33 @@ sidebar_label: 🔧 Patch Notes v804
 sidebar_position: 1.1
 ---
 
+### Patch 804.0035 - 11/12/2026
+
+> - Aggiornata la cartella di compilazione degli script per Linux
+> - CRM - Visit report - corretto caso di mancato salvataggio di eventuali modifiche applicate dall’utente nel template selezionato (#TT05140/26)
+> - Duplicazione Schema Importazione - Extension (#TT04829/26)
+> - Escluso il caricamento del magazzino 2D/3D nella parte Web (#TT05234/26)
+> - FI - Contabilizzazione Fatture di acquisto: ottimizzazione codice per incremento performance nella procedura di contabilizzazione (#TT05237/26)
+> - FI - corretto problema che non rendeva operativo il parametro generale di blocco della contabilizzazione fatture di acquisto SDI in data precedente alla data di ricezione SDI. Corretto, inoltre, bug in fase di selezione anagrafica per la contabilizzazione se il tipo conto selezionato è diverso da quello nella causale contabile, ripristinato messaggio utente (#TT02319/26)
+> - FI - Rimosso il messaggio di errore «Il totale dei pagamenti non può essere superiore al valore della partita» durante la modifica della descrizione dettaglio nella registrazione del pagamento percipiente (#TT04559/26)
+> - MES - Dichiarazioni di produzione: corretta anomalia su versione web che, all’inserimento di un ordine di produzione nella form di dichiarazione, non filtrava la relativa corretta fase da dichiarare (#TT05129/26)
+> - MES - Ordini di Produzione: all'interno della form di un singolo ordine, ampliata la dimensione del campo che contiene il numero ordine per evitare il troncamento del numero ordine al raggiungimento delle 5 cifre (#TT04929/26)
+> - MES - Registrazione dichiarazioni di produzione: corretta anomalia su versione Web che, all’inserimento di una seconda riga di dichiarazione, mandava il sistema in errore (#TT05176/26)
+> - MES - Registrazioni Dichiarazione di Produzione: ottimizzata la procedura di registrazione delle dichiarazioni di produzione per ridurre i timeout occasionali del sistema (#TT04856/26, #TT05202/26)
+> - PM - stampa Gestione fatture di anticipo da progetto, corretti casi per cui alcuni valori venivano ripetuti nella sezione "Non fatturato" (#TT04919/26)
+> - PR - “Import movimenti Conto corrente, valorizzazione campo dei riferimenti “Rimessa non strutturata” (tag `<Ustrd>`) (#TT04591/26)
+> - SCM - Portafoglio ordini a quantità: ottimizzato risultato stampa con “Ordinamento Articolo” (#TT05223/26).
+> - SCM - L'allocazione delle fatture fornitore su fatture/bolle di consegna si fa esclusivamente sui documenti con data dopo ultima chiusura conti contabilizzata (#TT05257/26)
+> - SCS - Stampa rientri di lavoro: ottimizzata visualizzazione documentale su tipo e numero rientro (#TT05115/26)
+> - SD - Conai in DDT: ottimizzato calcolo Conai all’evasione ordine cliente da nuovo DDT di vendita (#TT05262/26).
+> - SH, SD - Fatturazione elettronica: per supportare la fatturazione interna RSM implementato il tag `<IdCodice>` del gruppo `<IdTrasmittente>` in modo che risulti fisso (Ufficio Tributario) se il cliente ha nazione diversa da SM e pari al Codice Operatore Economico della società per clienti SM. Modifications inside form nomenclature can have impact on profiles ( #TT05028/26)
+> - Solved bug to compile Script with long code with Net Sdk project
+> - WM - anagrafica serial numbers: ottimizzata visualizzazione per considerare i movimenti attivi (#TT04939/26)
+> - WM - Liste Trasferimento UDC: Corretto errore in cancellazione in presenza di extension su PickingItems (#TT04926/26)
+> - WMS - Gestione Spunta: corretto ricalcolo quantità impostando la quantità alternativa da tokenizer (#TT04897/26)
+> - WMS - Ricevimento merce: allargato codice articolo riducendo la classe e riorganizzando il layout (#TT04830/26)
+> - WMS - Visualizza Giacenza: implementata la ricerca sul campo articolo (#TT04556/25)
+
 ### Patch 804.034 - 27/11/2026
 
 > -	FI - Webapi di import/export partite, per l’importazione è stata aggiunta la logica di ricercare la partita da aggiornare ricercando i soli riferimenti del documento (società, divisione, tipo documento, numero documento, data documento, scadenza).
