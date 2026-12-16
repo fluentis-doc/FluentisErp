@@ -7,6 +7,10 @@ La procedura **Creazione listini avanzata** permette di creare nuovi listini, co
 Condizione necessaria per far comparire gli articoli in questa griglia, è l'esistenza di una [**Formula di aggiornamento politiche prezzi sconti**](/docs/sales/price-control/formulas) che abbia un listino di destinazione ed un listino di origine; l'articolo, inoltre, deve far parte del listino di origine.
 A partire dagli articoli del listino di origine, Fluentis applicherà la formula e creerà il listino di destinazione.
 
+:::note
+Per il corretto funzionamento della procedura, è necessario che la Formula di aggiornamento politiche prezzi sconti sia agganciata all’anagrafica articolo all’interno della tab Costi.
+:::
+
 La griglia di ricerca è di sola lettura e presenta i seguenti campi:       
 **Classe, Articolo, Descrizione articolo**: in questi campi viene riportato l'articolo di listino;       
 **Formule di calcolo**: in questo campo è presente la Formula codificata nella relativa tabella;       
