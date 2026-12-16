@@ -42,7 +42,13 @@ I registri creati dal Fast Start sono già pronti per gestire
 
 :::important[Aggiornamento]
 Dalla versione 805 è presente la tipologia specifica **Registro riepilogativo** per stampare la liquidazione iva periodica e gestire tutte le opzioni specifiche collegate.
+
+In particolare permette di identificare il sezionale sul quale si stampa la Liquidazione iva periodica, in modo da poterlo escludere dalla procedura di [**stampa massiva**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print) dei sezionali iva ordinari.
+
 Questa tipologia gestisce anche la proposta automatica del registro corrispondente nella form di lancio della stampa *Liquidazione iva periodica*.
+
+E' presente inoltre un nuovo campo **Stampa** per associare un tabulato di stampa specifico per ogni registro iva, tabulato che sarà utilizzato anche, in automatico, nel processo di stampa massiva.
+
 :::
 
 **Controllo protocolli**: l'impostazione di questo flag blocca la possibilità di stampare in definitivo un registro che abbia buchi nei protocolli o incongruenze nell'ordinamento degli stessi.

@@ -3,7 +3,7 @@ title: Registri iva
 sidebar_position: 9
 ---
 
-La stampa dei registri IVA deve essere effettuata singolarmente per ogni registro: non è consentita la stampa complessiva di tutti i registri del periodo.
+La stampa dei registri IVA deve essere effettuata singolarmente per ogni registro: non è consentita la stampa complessiva di tutti i registri del periodo. Se si desidera eseguire una stampa massiva è possibile utilizzare l'apposita funzionalità, [**vedere qui**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print)
 
 **Periodo IVA**: All'apertura della maschera questo potrà essere il mese precedente all'attuale nel caso di periodo mensile oppure il trimestre nel caso in cui la periodicità della liquidazione impostata nei parametri di contabilità sia appunto trimestrale;
 
