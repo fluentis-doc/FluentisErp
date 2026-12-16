@@ -43,7 +43,7 @@ La causale utilizzata dovrà essere una causale di scarico con una causale di ca
 | WM | Fluentis.FluentisErp.Mvvm.WM.Views | MoveItem |
 
 :::note Nota
-Se nei [Parametri Magazzino Carico/Scarico per utente](/docs/configurations/parameters/general-parameters/deliverynotes-grouping) è associato per quell’utente un solo magazzino viene proposto di default quello, altrimenti se ce ne sono associati più di uno, di default non ne viene proposto nessuno e l’utente può scegliere solamente tra uno di quelli inseriti.
+Se nei [Parametri Magazzino Carico/Scarico per utente](/docs/configurations/parameters/general-parameters/deliverynotes-grouping) è associato per l’utente un solo magazzino (causale) questo viene proposto di default ma sarà possibile selezionarne uno (una) diverso, se ne sono associati più d'uno non viene proposto nulla e l’utente potrà scegliere solamente tra quelli configurati. Se nei parametri non vi sono magazzini (causali) associati all'utente non verrà proposto nulla e sarà possibile selezionare un qualunque valore fra quelli disponibili.
 :::
 
 Per tutte le informazioni su come codificare i barcode da leggere nel campo **Codice barcode** consultare la pagina relativa al [Barcode tokenizer](/docs/configurations/tables/general-settings/barcode-tokenizer).
