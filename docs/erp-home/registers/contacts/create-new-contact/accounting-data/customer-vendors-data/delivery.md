@@ -11,6 +11,23 @@ Per ogni destinatario si può collegare la **Zona** e la **Zona consegna** di ri
 
 **Elenco destinazioni**:  nella griglia si inseriscono le N possibili destinazioni in capo a quel destinatario, che a loro volta possono avere un valore di *default* da proporre, un *automezzo* di default, un *tipo di UDC* (unità di carico), una *zona consegna* e un *vettore*. Si può quindi creare una *triangolazione*: vendo al soggetto dell'anagrafica e consegno ad un magazzino particolare di un destinatario terzo.
 
+**Pulsante Nuovo Destinatario/Nuova destinazione:** 
+
+In questa sezione è possibile inserire un nuovo destinatario, un nuovo destinatario che corrisponde alla destinazione o una nuova destinazione per l’anagrafica di riferimento. 
+A seconda del flag vengono richiesti i Dati anagrafici, i Dati fiscali, i Dati di recapito e altri dati della sezione Varie. 
+
+A seconda del flag iniziale ci possono essere 3 casi: 
+
+-Inserimento nuovo destinatario: è possibile inserire i dati di riferimento e, al salvataggio, il flag si sposta su Destinazione. A quel punto per quel destinatario è possibile impostare una destinazione che può essere uguale o diversa (l’importante è che il campo Destinatario sulla destra abbia il riferimento corretto).  
+
+-Inserimento nuovo destinatario e destinazione: è possibile inserire lo stesso riferimento a destinatario e destinazione allo stesso momento. Al salvataggio il flag si sposta su Destinazione per inserire un’altra destinazione (l’importante è che il campo Destinatario sulla destra abbia il riferimento corretto).  
+
+-Inserimento nuova destinazione: è possibile inserire i dati di riferimento (dovendo scegliere obbligatoriamente il Destinatario) e, al salvataggio, il flag si sposta su Destinazione per provare ad inserirne una aggiuntiva. 
+
+:::danger[Attenzione]
+Se si ha terminato il processo di inserimento, e si sono già salvati i dati con il relativo pulsante “Salva”, per uscire dalla form è necessario chiudere la tab e cliccare su “no” alla conferma del salvataggio. Se invece si clicca si, il sistema creerà una destinazione con i dati attualmente presenti per il destinatario di riferimento. 
+:::
+
 Nella sezione inferiore si possono definire il **Tipo di spedizione** (via terra/mare/tir ecc.) ed eventuali note, il tipo di *imballaggio* ed eventuali *note*, e le condizioni di resa nel campo *porto* ed eventuali *note* (tutti i campi note se compilati verranno riportati nei documenti di spedizione);
 
 Nella sezione **Zone Consegna**  ci sono elementi di default validi per il cliente quali:
