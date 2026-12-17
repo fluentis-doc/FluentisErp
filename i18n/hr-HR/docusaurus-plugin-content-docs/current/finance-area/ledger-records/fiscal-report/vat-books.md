@@ -3,7 +3,7 @@ title: Knjige PDV-a
 sidebar_position: 9
 ---
 
-Ispis knjiga PDV-a mora se provoditi pojedinačno za svaku knjigu računa: nije dopušten ukupni ispis svih knjiga za razdoblje.  
+Ispis knjiga PDV-a mora se provoditi pojedinačno za svaku knjigu računa: nije dopušten ukupni ispis svih knjiga za razdoblje. Ako želite izvršiti masovni ispis, možete koristiti odgovarajuću funkcionalnost, [**pogledajte ovdje**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print).  
 
 **Period ispisa**: odabir mjeseca za koji se želi pregledati ispis;
 

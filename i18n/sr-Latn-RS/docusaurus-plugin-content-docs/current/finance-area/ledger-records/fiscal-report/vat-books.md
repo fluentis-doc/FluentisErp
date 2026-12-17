@@ -3,7 +3,7 @@ title: Knjige PDV-a
 sidebar_position: 9
 ---
 
-Štampanje PDV registara vrši se pojedinačno za svaki PDV registar. Nije moguće izvršiti jedinstvenu štampu svih registara za izabrani obračunski period.
+Štampanje PDV registara vrši se pojedinačno za svaki PDV registar. Nije moguće izvršiti jedinstvenu štampu svih registara za izabrani obračunski period. Ako želite da izvršite masovnu štampu, možete koristiti odgovarajuću funkcionalnost, [**pogledajte ovde**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print).
 
 **Period štampe**: izbor meseca za koji se želi izvršiti pregled ili štampa registra.
 

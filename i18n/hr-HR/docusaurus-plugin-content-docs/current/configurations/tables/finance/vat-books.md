@@ -45,7 +45,11 @@ Registri koje stvara Fast Start već su pripremljeni za upravljanje sljedećim v
 :::important[Ažuriranje]
 Od verzije 805 dostupna je posebna vrsta **Zbirni registar (knjiga)**, namijenjena ispisu periodičnog obračuna PDV-a i upravljanju svim povezanim posebnim opcijama.
 
+Posebno omogućuje određivanje posebnog PDV registra na kojem se ispisuje Periodični obračun PDV-a, kako bi ga se moglo izuzeti iz postupka [**masovnog ispisa**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print) redovnih PDV registara.
+
 Ova vrsta omogućuje i automatsko predlaganje odgovarajućeg registra u obrascu za pokretanje ispisa *Periodični obračun PDV-a*.
+
+Dodatno je dostupno novo polje **Ispis** za povezivanje određenog obrasca ispisa sa svakim PDV registrom. Taj će se obrazac automatski koristiti i u postupku masovnog ispisa.
 :::
 
 **Provjera protokola**: aktiviranjem ove oznake blokira se konačni ispis registra ako postoje praznine u numeriranju protokola ili nepravilnosti u njihovu redoslijedu.

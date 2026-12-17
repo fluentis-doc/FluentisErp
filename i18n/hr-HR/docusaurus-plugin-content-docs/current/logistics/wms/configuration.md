@@ -13,7 +13,7 @@ Ako se klijentsko okruženje ažurira, nije potrebno ponovno instalirati aplikac
 
 **Konfiguracija u WPF-u**
 
-- **Izbornik/Korisnik**: stvaranje prilagođenog *Izbornika* u kojem se prikazuju samo obrasci koje treba koristiti. Korisnik WMS-a mora imati označenu oznaku za  *Fluentis WMS rješenje*.
+- **Izbornik/Korisnik**: Moguće je izraditi prilagođeni *izbornik* u kojem će se prikazivati samo obrasci koje je potrebno koristiti, a koji se temelji na standardnom izborniku *Fluentis WMS*. Da bi korisnik mogao pristupiti WMS-u, mora imati aktiviranu oznaku na rješenju *Fluentis WMS*.
 
 - **Parametri skladišta za unos/iznos po korisniku**: ovi parametri služe za postavljanje ograničenja za korisnike i mogu se postaviti u tablici [Parametri skladišta za unos/iznos po korisniku](/docs/configurations/parameters/general-parameters/deliverynotes-grouping) koja se nalazi u *Postavke > Opći parametri*. Ako ti parametri nisu postavljeni, korisnik može obavljati operacije premještanja na bilo kojem skladištu, ali to podrazumijeva odabir skladišta u pojedinim obrascima s odgovarajućom uzrokom. Ova operacija nije ispravna i nije upravljiva od strane operatera. U ovim parametrima moguće je navesti za svaki obrazac i svakog operatera, skladište i zadanu uzroku koja će biti automatski unesena prilikom otvaranja obrasca.       
 
@@ -21,9 +21,9 @@ Ako se klijentsko okruženje ažurira, nije potrebno ponovno instalirati aplikac
 
 - **Alternativna J.M. - Zadano WMS-u**: samo za obrasce *Utovar artikla*, *Istovar artikla*, *Premještanje artikla*, *Korekcija artikla*, *Zaliha* i *Inventar*, uvedena je mogućnost manipuliranja robom putem Alternativne J.M.. Konfiguracija se postiže aktiviranjem oznake  *Zadano WMS-u* u kartici [Alternativna J.M.](/docs/erp-home/registers/items/create-new-item) u *Šifraniku Artikla*. U navedenim obrascima prikazuje se samo Alternativna J.M. u polju Mjerna jedinica, a stvorene manipulacije imaju Alternativnu Mjernu jedinicu i količinu Alternativne J.M. popunjenu prema faktoru pretvorbe.
 
-- **Obrasci u WPF-u**: za pristup obrascima u WPF-u potrebno je imati F21-WMS rješenje na korisniku. 
+- **Lokacije**: WMS po svojoj prirodi pretpostavlja da se skladištem upravlja pomoću lokacija. Ako lokacije još nisu definirane, potrebno je izraditi barem jednu. Ta se lokacija može povezati sa svim predlošcima ako želite da se njome automatski upravlja u ERP-u.
 
-- **Licenca WMS**: WMS ima posvećene licence. Na kartici Licenca u wpf-u moguće je provjeriti broj licenci posvećenih WMS-u. Licenca se koristi od strane korisnika koji koristi F21-WMS rješenje. Dakle, ako se pristupi putem mobilnog uređaja, ili putem wpf-a s tim rješenjem.
+- **WMS licence**: WMS ima namjenske licence. Na kartici *Licenca* u WPF-u moguće je provjeriti broj licenci namijenjenih za *Fluentis WMS*. Licencu zauzimaju korisnici koji koriste rješenje WMS, neovisno o platformi koju upotrebljavaju (MAUI, WPF ili web).
 
 
 

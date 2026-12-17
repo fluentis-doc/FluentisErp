@@ -7,6 +7,9 @@ Postupak **Napredan unos cjenika** omogućuje izradu novih cjenika primjenom *Fo
 Uvjet za prikaz artikala u ovoj tablici jest postojanje [**Formule za ažuriranje politika cijena i popusta**](/docs/sales/price-control/formulas) koja ima definirani cjenik odredišta i cjenik izvora; artikl mora pripadati cjeniku izvora te u šifarniku artikla u kartici *Troškovi* imati označenu spomenutu formulu u polju *Formule za ažuriranje politika cijena i popusta*
 Na temelju artikala iz cjenika izvora, Fluentis primjenjuje formulu i kreira cjenik odredišta.  
 
+:::note
+Za ispravno funkcioniranje postupka potrebno je da formula za ažuriranje pravila cijena i popusta bude povezana sa šifarnikom artikala na kartici Troškovi.
+:::
 
 Tablica za pretraživanje služi samo za pregled podataka i sadrži sljedeća polja:
 

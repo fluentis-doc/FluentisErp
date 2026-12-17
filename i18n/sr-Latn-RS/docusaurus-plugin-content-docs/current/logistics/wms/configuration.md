@@ -13,7 +13,7 @@ Ako se klijentsko okruženje ažurira, nije potrebno ponovo instalirati aplikaci
 
 **Konfiguracija u WPF-u**
 
-- **Meni/Korisnik**: kreiranje prilagođenog *Menija* u kojem se prikazuju samo forme koje treba koristiti. WMS korisnik mora imati aktiviranu oznaku za *Fluentis WMS rešenje*.
+- **Meni/Korisnik**: Moguće je kreirati prilagođeni *meni* u kojem će se prikazivati samo obrasci koje je potrebno koristiti, a koji se zasniva na standardnom meniju *Fluentis WMS*. Da bi korisnik mogao da pristupi WMS-u, mora imati aktiviranu oznaku za rešenje *Fluentis WMS*.
 
 - **Parametri skladišta za ulaz/izlaz po korisniku**: ovi parametri služe za postavljanje ograničenja za korisnike i mogu se definisati u tabeli [Parametri skladišta za ulaz/izlaz po korisniku](/docs/configurations/parameters/general-parameters/deliverynotes-grouping), koja se nalazi u *Podešavanja > Opšti parametri*. Ako ti parametri nisu definisani, korisnik može obavljati operacije premeštanja na bilo kom skladištu, ali to podrazumeva izbor skladišta u pojedinim formama zajedno sa odgovarajućim predloškom. Takav način rada nije preporučljiv niti ga operater može jednostavno kontrolisati. U ovim parametrima moguće je za svaku formu i svakog operatera definisati skladište i podrazumevani predložak koji će se automatski predlagati prilikom otvaranja forme.
 
@@ -21,6 +21,6 @@ Ako se klijentsko okruženje ažurira, nije potrebno ponovo instalirati aplikaci
 
 - **Alternativna JM – Podrazumevano za WMS**: samo za forme *Utovar artikla*, *Istovar artikla*, *Premeštanje artikla*, *Korekcija artikla*, *Zaliha artikla* i *Inventar* uvedena je mogućnost upravljanja robom putem alternativne merne jedinice. Konfiguracija se vrši aktiviranjem oznake *Podrazumevano za WMS* na kartici [Alternativne merne jedinice](/docs/erp-home/registers/items/create-new-item) u *Šifarniku artikala*. U navedenim formama prikazivaće se samo alternativna merna jedinica u polju **Merna jedinica**, dok će kreirana skladišna kretanja imati popunjena polja **Alternativna merna jedinica** i **Alternativna količina** prema definisanom faktoru konverzije.
 
-- **Forme u WPF-u**: za pristup formama u WPF-u korisnik mora imati dodeljeno rešenje **F21-WMS**.
+- **Lokacije**: WMS po svojoj prirodi podrazumeva da se skladištem upravlja pomoću lokacija. Ako lokacije još nisu definisane, potrebno je kreirati barem jednu. Ta lokacija može se povezati sa svim šablonima ako želite da se njome automatski upravlja u ERP-u.
 
-- **WMS licenca**: WMS koristi namenske licence. Na kartici **Licenca** u WPF-u moguće je proveriti broj licenci dodeljenih WMS-u. Licencu koristi svaki korisnik kojem je dodeljeno rešenje **F21-WMS**, bez obzira pristupa li sistemu putem mobilnog uređaja ili putem WPF aplikacije.
+- **WMS licence**: WMS ima namenski definisane licence. Na kartici *Licenca* u WPF-u moguće je proveriti broj licenci namenjenih za *Fluentis WMS*. Licencu zauzimaju korisnici koji koriste WMS rešenje, nezavisno od platforme koju upotrebljavaju (MAUI, WPF ili web).

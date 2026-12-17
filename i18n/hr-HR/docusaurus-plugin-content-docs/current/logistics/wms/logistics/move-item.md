@@ -49,7 +49,7 @@ Predložak skladišta koji se koristi mora biti predložak izlaza robe s definir
 | WM | Fluentis.FluentisErp.Mvvm.WM.Views | MoveItem |
 
 :::note Napomena
-Ako je u [Parametrima ulaza/izlaza robe po korisniku](/docs/configurations/parameters/general-parameters/deliverynotes-grouping) za korisnika povezano samo jedno skladište, ono će biti automatski predloženo. Ako je povezano više skladišta, nijedno neće biti predloženo te će korisnik moći odabrati samo jedno od definiranih skladišta.
+Ako je u [parametrima Skladište ulaza/izlaza po korisniku](/docs/configurations/parameters/general-parameters/deliverynotes-grouping) korisniku pridruženo samo jedno skladište (predložak), ono će biti predloženo kao zadano, ali će ga biti moguće promijeniti i odabrati drugo. Ako mu je pridruženo više skladišta, neće biti predloženo nijedno, a korisnik će moći odabrati samo jedno od konfiguriranih skladišta. Ako u parametrima korisniku nije pridruženo nijedno skladište (predložak), neće biti predložena nikakva vrijednost te će biti moguće odabrati bilo koju od dostupnih vrijednosti.
 :::
 
 Za sve informacije o načinu kodiranja barkodova koji se očitavaju u polju **Barkod**, pogledajte dokumentaciju za [Tokenizer barkodova](/docs/configurations/tables/general-settings/barcode-tokenizer).

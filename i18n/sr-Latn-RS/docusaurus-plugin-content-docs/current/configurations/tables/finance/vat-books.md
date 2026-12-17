@@ -45,7 +45,10 @@ Registri koje kreira Fast Start već su pripremljeni za upravljanje sledećim vr
 :::important[Ažuriranje]
 Od verzije 805 dostupna je posebna vrsta **Zbirni registar (knjiga)**, namenjena štampanju periodičnog obračuna PDV-a i upravljanju svim povezanim posebnim opcijama.
 
+Posebno omogućava određivanje posebnog PDV registra na kojem se štampa Periodični obračun PDV-a, kako bi se mogao izuzeti iz postupka [**masovne štampe**](/docs/finance-area/ledger-records/fiscal-report/massive-vat-books-print).
+
 Ova vrsta omogućava i automatsko predlaganje odgovarajućeg registra u obrascu za pokretanje štampanja *Periodičnog obračuna PDV-a*.
+Dodatno je dostupno novo polje **Štampa** za povezivanje određenog obrasca štampe sa svakim PDV registrom. Taj obrazac će se automatski koristiti i u postupku masovne štampe.
 :::
 
 **Provera protokola**: aktiviranjem ove oznake blokira se konačno štampanje registra ako postoje praznine u numerisanju protokola ili nepravilnosti u njihovom redosledu.
