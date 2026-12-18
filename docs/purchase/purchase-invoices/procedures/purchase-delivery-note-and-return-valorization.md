@@ -41,6 +41,7 @@ A differenza delle due procedure analoghe [Valorizzazione DDT di acquisto](/docs
 *Tipo fattura*
 
 - **Tipo fattura**: indica il tipo di fattura da creare. La procedura è fatta per raggruppare in ***un'unica fattura*** DDT di acquisto e rientri di conto lavoro. In questo caso, verrà ereditato il ***solo*** tipo documento che viene selezionato nei parametri della procedura (nel documento poi saranno visualizzati i rispettivi riferimenti a seconda delle modalità prescelte).
+
 - **Ordina DDT per numero documento fornitore**: se settato permette di inserire i rientri all’interno delle fatture riepilogative ordinandoli per *numero documento*. In alternativa i rientri saranno ordinati per data documento.  
 
 *Riferimenti rientro*
