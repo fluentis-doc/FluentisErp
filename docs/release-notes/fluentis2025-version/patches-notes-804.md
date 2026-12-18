@@ -4,6 +4,32 @@ sidebar_label: 🔧 Patch Notes v804
 sidebar_position: 1.1
 ---
 
+### Patch 804.0036 - 17/12/2026
+
+> -	Arm - Implementation for export document (#TT04787/26)
+> -	BZ - Schemi importazione Excel: Riallineamento e aggiunta dei nuovi schemi “WarehousePosting (Batch&SN)” e “ItemLocation”.
+> -	FI - Contabilizzazione pagamenti fornitori: rivista la logica di gestione e ripartizione della quota INPS in fase di generazione della registrazione contabile (TT04809/26)
+> -	FI - Corretta anomalia gestione flag "Operazioni incrementali" ed "Escludi" nella procedura di Ammortamento cespiti (#TT05319/26)
+> -	FI - Correzione calcolo Interessi Trimestrali nella Liquidazione IVA periodica (Pro-Rata) (#TT05154/26)
+> -	FI - Migliorata la gestione delle registrazioni contabili contenenti cespiti (#TT05081/26, TT05252/26)
+> -	FI - revisione controllo data ricezione SDI per formato data (#TT05383/26)
+> -	FI - tipi ritenuta professionisti, escluso il filtro per divisione attiva (#TT05424/26)
+> -	Fixed a script compilation bug in a cluster configuration
+> -	MES - Registrazioni dichiarazioni di produzione: corretta anomalia che non faceva registrare una dichiarazione di produzione in presenza di quantità da consumare e da produrre espresse in un’unità di misura che prevede zero decimali (#TT04825/26)
+> -	MS - MRP: corretta anomalia su visualizzazione elaborazione MRP versione WEB, che non permetteva di selezionare in modo corretto i filtri della griglia degli articoli e la presenza della barra di scorrimento (#TT05348/26)
+> -	PR - Modificata la procedura di contabilizzazione degli incassi anticipi per evitare errori nel controllo del Rif. doc. partita (8) quando il campo “Dettaglio movimento” della causale contabile non è valorizzato (#TT05313/26)
+> -	SCM - Anomalia in funzione "Duplica e Manutenzione Listini Fornitori" (TT05282/26)
+> -	SCM-SCS-SD-Gestione tasse nei documenti di acquisto/vendita, il TaxAmount viene ora salvato a zero invece che NULL nel caso in cui non siano state individuate tasse da applicare. Modifications inside object forms SalesDeliveryNote, SalesInvoice, SalesOrder, SalesOffer, Pos, SubcontractorDeliveryNote, Projects, WorkReports, PurchaseJobOrder, Nir, PurchaseDeliveryNotes, PurchaseInvoices,PurchaseOffersRequests,
+> -	SCS - Rientri: corretta l'anomalia che, se attivata la gestione dei "Movimenti per fase standard", non proponeva la Fase lavorata nei lotti di carico (#TT05208/26)
+> -	SD - Esplosione distinta base in ordine cliente: Ottimizzata formula di numerazione in caso di esplosione del primo livello di distinta (#TT05391/26)
+> -	SD - Ordini clienti: Esteso layout campo “Annotazioni cliente” per scrivere su più righe come nelle offerte di vendita. Modifications inside object forms SalesOrder can have impact on profiles (#TT05225/26)
+> -	SD - Testata DDT: estesa visibilità di codice destinazione in testata DDT con la possibilità di modifica direttamente dal menù a tendina.Modifications inside object forms SalesDeliveryNote can have impact on profiles (#TT05302/26)
+> -	SD - Allineamento logica report Stampa Liquidazione provvigioni che presentava dati non allineati alla maschera della liquidazione in presenza contemporaneamente di fatture tutte comprese nella liquidazione e fatture comprese in più liquidazioni diverse (#TT05378/26)
+> -	SH - nei contatti, ora anche in uscita dal campo ‘codice fiscale’ viene verificato se il valore inserito è già presente in altro contatto (#TT05400/26)
+> -	WM - Analisi Disponibilità: nella versione web, corretta anomalia che non permetteva l'apertura del menu contestuale tramite tasto destro in alcuni contesti (#TT05228/26)
+> -	WMS - Spunta picking: Aggiunta funzione e parametro picking “Abilita tokenizer ubicazione di carico in spunta WMS”. Modifications inside form Parameters Picking can have impact on profiles (#TT05265/26)
+> -	PurchaseOrders, SubcontractorOrders, SubcontractorReturns can have impact on profiles (#TT05333/26)
+
 ### Patch 804.0035 - 11/12/2026
 
 > - BZ - Aggiornata la cartella di compilazione degli script per Linux
