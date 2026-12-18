@@ -4,6 +4,16 @@ sidebar_label: 🔧 Patch Notes v803
 sidebar_position: 1.2
 ---
 
+### Patch 803.0043 - 17/12/2026
+
+> - FI - Corretta anomalia gestione flag "Operazioni incrementali" ed "Escludi" nella procedura di Ammortamento cespiti (#TT05319/26)
+> - FI - revisione controllo data ricezione SDI per formato data (#TT05383/26)
+> - MES - Registrazioni dichiarazioni di produzione: corretta anomalia che non faceva registrare una dichiarazione di produzione in presenza di quantità da consumare e da produrre espresse in un’unità di misura che prevede zero decimali (#TT04825/26)
+> - PR - Modificata la procedura di contabilizzazione degli incassi anticipi per evitare errori nel controllo del Rif. doc. partita (8) quando il campo “Dettaglio movimento” della causale contabile non è valorizzato (#TT05313/26)
+> - SD - Esplosione distinta base in ordine cliente: Ottimizzata formula di numerazione in caso di esplosione del primo livello di distinta (#TT05391/26)
+> - SD - Testata DDT: estesa visibilità di codice destinazione in testata DDT con la possibilità di modifica direttamente dal menù a tendina. Modifications inside object forms SalesDeliveryNote can have impact on profiles (#TT05302/26)
+
+
 ### Patch 803.0042 - 10/12/2026
 
 > - FI - Contabilizzazione Fatture di acquisto: ottimizzazione codice per incremento performance nella procedura di contabilizzazione (#TT05237/26)
