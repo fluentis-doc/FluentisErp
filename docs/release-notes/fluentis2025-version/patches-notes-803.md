@@ -13,7 +13,6 @@ sidebar_position: 1.2
 > - SD - Esplosione distinta base in ordine cliente: Ottimizzata formula di numerazione in caso di esplosione del primo livello di distinta (#TT05391/26)
 > - SD - Testata DDT: estesa visibilità di codice destinazione in testata DDT con la possibilità di modifica direttamente dal menù a tendina. Modifications inside object forms SalesDeliveryNote can have impact on profiles (#TT05302/26)
 
-
 ### Patch 803.0042 - 10/12/2026
 
 > - FI - Contabilizzazione Fatture di acquisto: ottimizzazione codice per incremento performance nella procedura di contabilizzazione (#TT05237/26)
