@@ -352,6 +352,12 @@ import SalesTabDiscount from './../../../import/sections/sales-tab-discount.md'
 
 <SalesTabDiscount />
 
+:::note[NOTA]
+La gestione standard degli acconti tramite la maschera dedicata prevede l'utilizzo dei tipi riga 6 e 7 per le fatture di vendita e non contempla il caso particolare dello **storno dell'acconto mediante nota di accredito**. In quest'ultima situazione, per garantire la corretta gestione degli importi e dei relativi segni, è necessario utilizzare il **tipo riga 2** sia per la fattura di acconto originaria sia per la successiva nota di accredito. 
+L'utilizzo dei tipi riga 6 e 7 non consente quindi di gestire correttamente questa casistica. La chiusura dell'eventuale residuo di acconto rimasto aperto dovrà pertanto essere effettuata manualmente, utilizzando sempre il **tipo riga 2**, in modo da poter imputare correttamente l'importo residuo nella fattura. 
+Se la fattura di acconto è già andata allo SDI bisogna intervenire da Database per cambiare il tipo riga dell'acconto in modo da farla rientrare nella casistica sopra descritta. 
+:::
+
 ### 3.2 Dati articolo
 
 - **Variante**: contiene l'eventuale variante dell'articolo;    
